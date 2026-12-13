@@ -1,0 +1,5 @@
+source,target,row_links
+##TempAdvancedFreightBuffer,Final_FreightComplexityReport,61
+Orders,vw_NonLinearFreightMetrics,360
+Table_USA_HeavyFreight,##TempAdvancedFreightBuffer,61
+vw_NonLinearFreightMetrics,Table_USA_HeavyFreight,61

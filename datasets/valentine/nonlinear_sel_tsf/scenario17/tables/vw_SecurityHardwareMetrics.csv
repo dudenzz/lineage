@@ -1,0 +1,10 @@
+ProductID,ProductName,SupplierID,UnitPrice,AuthenticityScore,EntropyFactor
+4,Chef Anton's Cajun Seasoning,2,22.0000,6.49,82.40
+5,Chef Anton's Gumbo Mix,2,21.3500,6.23,81.79
+6,Grandma's Boysenberry Spread,3,25.0000,7.71,85.03
+7,Uncle Bob's Organic Dried Pears,3,30.0000,9.87,88.88
+8,Northwoods Cranberry Sauce,3,40.0000,14.55,95.17
+11,Queso Cabrales,5,21.0000,6.10,81.45
+12,Queso Manchego La Pastora,5,38.0000,13.57,94.03
+65,Louisiana Fiery Hot Pepper Sauce,2,21.0500,6.11,81.50
+66,Louisiana Hot Spiced Okra,2,17.0000,4.58,77.28

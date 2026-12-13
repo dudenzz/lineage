@@ -1,0 +1,4 @@
+source,target,row_links
+Customers,Table_MarketAdjustedLogisticsLedger,27
+Orders,Table_MarketAdjustedLogisticsLedger,27
+Shippers,Table_MarketAdjustedLogisticsLedger,27

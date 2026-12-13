@@ -1,0 +1,5 @@
+source,target,row_links
+##TempTerritoryBuffer,Final_TerritoryAssignmentReport,19
+Table_Region1_Territories,##TempTerritoryBuffer,19
+Territories,vw_TerritoryMirror,53
+vw_TerritoryMirror,Table_Region1_Territories,19

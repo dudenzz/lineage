@@ -1,0 +1,31 @@
+StorageID,OriginalProductID,ProductName,UnitsInStock,RefrigerationCost,SpoilagePremium
+1,1,Chai,39,22.80,3.40
+2,2,Chang,17,18.40,3.45
+3,9,Mishi Kobe Niku,29,20.80,7.35
+4,10,Ikura,31,21.20,4.05
+5,11,Queso Cabrales,22,19.40,3.55
+6,12,Queso Manchego La Pastora,86,32.20,4.40
+7,13,Konbu,24,19.80,2.80
+8,18,Carnarvon Tigers,42,23.40,5.63
+9,24,Guaraná Fantástica,20,19.00,2.73
+10,33,Geitost,112,37.40,2.63
+11,34,Sasquatch Ale,111,37.20,3.20
+12,35,Steeleye Stout,20,19.00,3.40
+13,36,Inlagd Sill,112,37.40,3.45
+14,38,Côte de Blaye,17,18.40,15.68
+15,39,Chartreuse verte,69,28.80,3.40
+16,40,Boston Crab Meat,123,39.60,3.42
+17,41,Jack's New England Clam Chowder,85,32.00,2.98
+18,43,Ipoh Coffee,17,18.40,4.80
+19,46,Spegesild,95,34.00,3.10
+20,54,Tourtière,21,19.20,2.87
+21,55,Pâté chinois,115,38.00,3.70
+22,58,Escargots de Bourgogne,62,27.40,3.16
+23,59,Raclette Courdavault,79,30.80,5.25
+24,60,Camembert Pierrot,19,18.80,4.20
+25,67,Laughing Lumberjack Lager,52,25.40,3.20
+26,69,Gudbrandsdalsost,26,20.20,4.30
+27,71,Flotemysost,26,20.20,3.58
+28,73,Röd Kaviar,101,35.20,3.25
+29,75,Rhönbräu Klosterbier,125,40.00,2.89
+30,76,Lakkalikööri,57,26.40,3.40

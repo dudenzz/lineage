@@ -1,0 +1,4 @@
+source,target,row_links
+Customers,Table_UniversalCompanyRegistry,91
+Shippers,Table_UniversalCompanyRegistry,3
+Suppliers,Table_UniversalCompanyRegistry,29

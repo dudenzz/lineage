@@ -1,0 +1,28 @@
+AuditLineID,CustomerID,OrderID,EmployeeID,CompanyName,ShipCountry,EmployeeTitle
+1,BERGS,10384,3,Berglunds snabbköp,Sweden,Sales Representative
+2,BERGS,10444,3,Berglunds snabbköp,Sweden,Sales Representative
+3,BERGS,10445,3,Berglunds snabbköp,Sweden,Sales Representative
+4,BERGS,10524,1,Berglunds snabbköp,Sweden,Sales Representative
+5,BERGS,10572,3,Berglunds snabbköp,Sweden,Sales Representative
+6,BERGS,10626,1,Berglunds snabbköp,Sweden,Sales Representative
+7,BERGS,10672,9,Berglunds snabbköp,Sweden,Sales Representative
+8,BERGS,10689,1,Berglunds snabbköp,Sweden,Sales Representative
+9,BERGS,10733,1,Berglunds snabbköp,Sweden,Sales Representative
+10,BERGS,10778,3,Berglunds snabbköp,Sweden,Sales Representative
+11,BERGS,10837,9,Berglunds snabbköp,Sweden,Sales Representative
+12,BERGS,10875,4,Berglunds snabbköp,Sweden,Sales Representative
+13,BERGS,10924,3,Berglunds snabbköp,Sweden,Sales Representative
+14,FOLKO,10264,6,Folk och fä HB,Sweden,Sales Representative
+15,FOLKO,10434,3,Folk och fä HB,Sweden,Sales Representative
+16,FOLKO,10703,6,Folk och fä HB,Sweden,Sales Representative
+17,FOLKO,10762,3,Folk och fä HB,Sweden,Sales Representative
+18,FOLKO,10774,4,Folk och fä HB,Sweden,Sales Representative
+19,FOLKO,10880,7,Folk och fä HB,Sweden,Sales Representative
+20,FOLKO,10902,1,Folk och fä HB,Sweden,Sales Representative
+21,FOLKO,10980,4,Folk och fä HB,Sweden,Sales Representative
+22,FOLKO,10993,7,Folk och fä HB,Sweden,Sales Representative
+23,SANTG,10387,1,Santé Gourmet,Norway,Sales Representative
+24,SANTG,10520,7,Santé Gourmet,Norway,Sales Representative
+25,SANTG,10639,7,Santé Gourmet,Norway,Sales Representative
+26,SANTG,10831,3,Santé Gourmet,Norway,Sales Representative
+27,SANTG,10909,1,Santé Gourmet,Norway,Sales Representative

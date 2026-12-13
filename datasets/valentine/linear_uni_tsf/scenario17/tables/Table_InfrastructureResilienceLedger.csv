@@ -1,0 +1,12 @@
+EntryID,AssetType,SourcePKID,IdentifierLabel,ResilienceMetric
+1,LogisticsResilience,1,Speedy Express,88.50
+2,LogisticsResilience,2,United Package,88.50
+3,LogisticsResilience,3,Federal Shipping,88.50
+4,StorageImpact,11,Queso Cabrales,55.50
+5,StorageImpact,25,NuNuCa Nuß-Nougat-Creme,55.50
+6,StorageImpact,27,Schoggi Schokolade,55.50
+7,StorageImpact,40,Boston Crab Meat,55.50
+8,StorageImpact,50,Valkoinen suklaa,55.50
+9,StorageImpact,56,Gnocchi di nonna Alice,55.50
+10,StorageImpact,64,Wimmers gute Semmelknödel,55.50
+11,StorageImpact,70,Outback Lager,55.50

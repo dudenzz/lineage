@@ -1,0 +1,287 @@
+InsuranceID,AssetCategory,SourcePKID,AssetDescriptor,CoverageValue
+1,InStockInventory,4,Chef Anton's Cajun Seasoning,25.3000
+2,InStockInventory,5,Chef Anton's Gumbo Mix,24.5525
+3,InStockInventory,6,Grandma's Boysenberry Spread,28.7500
+4,InStockInventory,7,Uncle Bob's Organic Dried Pears,34.5000
+5,InStockInventory,8,Northwoods Cranberry Sauce,46.0000
+6,InStockInventory,9,Mishi Kobe Niku,111.5500
+7,InStockInventory,10,Ikura,35.6500
+8,InStockInventory,11,Queso Cabrales,24.1500
+9,InStockInventory,12,Queso Manchego La Pastora,43.7000
+10,InStockInventory,14,Tofu,26.7375
+11,InStockInventory,17,Alice Mutton,44.8500
+12,InStockInventory,18,Carnarvon Tigers,71.8750
+13,InStockInventory,20,Sir Rodney's Marmalade,93.1500
+14,InStockInventory,22,Gustaf's Knäckebröd,24.1500
+15,InStockInventory,26,Gumbär Gummibärchen,35.9145
+16,InStockInventory,27,Schoggi Schokolade,50.4850
+17,InStockInventory,28,Rössle Sauerkraut,52.4400
+18,InStockInventory,29,Thüringer Rostbratwurst,142.3585
+19,InStockInventory,30,Nord-Ost Matjeshering,29.7735
+20,InStockInventory,32,Mascarpone Fabioli,36.8000
+21,InStockInventory,37,Gravad lax,29.9000
+22,InStockInventory,38,Côte de Blaye,303.0250
+23,InStockInventory,43,Ipoh Coffee,52.9000
+24,InStockInventory,51,Manjimup Dried Apples,60.9500
+25,InStockInventory,53,Perth Pasties,37.7200
+26,InStockInventory,55,Pâté chinois,27.6000
+27,InStockInventory,56,Gnocchi di nonna Alice,43.7000
+28,InStockInventory,59,Raclette Courdavault,63.2500
+29,InStockInventory,60,Camembert Pierrot,39.1000
+30,InStockInventory,61,Sirop d'érable,32.7750
+31,InStockInventory,62,Tarte au sucre,56.6950
+32,InStockInventory,63,Vegie-spread,50.4850
+33,InStockInventory,64,Wimmers gute Semmelknödel,38.2375
+34,InStockInventory,65,Louisiana Fiery Hot Pepper Sauce,24.2075
+35,InStockInventory,69,Gudbrandsdalsost,41.4000
+36,InStockInventory,71,Flotemysost,24.7250
+37,InStockInventory,72,Mozzarella di Giovanni,40.0200
+38,InTransitGoods,10249,Toms Spezialitäten,111.6100
+39,InTransitGoods,10251,Victuailles en stock,141.3400
+40,InTransitGoods,10258,Ernst Handel,240.5100
+41,InTransitGoods,10260,Ottilies Käseladen,155.0900
+42,InTransitGoods,10265,Blondel père et fils,155.2800
+43,InTransitGoods,10267,Frankenversand,308.5800
+44,InTransitGoods,10269,White Clover Markets,104.5600
+45,InTransitGoods,10270,Wartian Herkku,236.5400
+46,InTransitGoods,10274,Vins et alcools Chevalier,106.0100
+47,InTransitGoods,10275,Magazzini Alimentari Riuniti,126.9300
+48,InTransitGoods,10280,Berglunds snabbköp,108.9800
+49,InTransitGoods,10281,Romero y tomillo,102.9400
+50,InTransitGoods,10282,Romero y tomillo,112.6900
+51,InTransitGoods,10284,Lehmanns Marktstand,176.5600
+52,InTransitGoods,10288,Reggiani Caseifici,107.4500
+53,InTransitGoods,10290,Comércio Mineiro,179.7000
+54,InTransitGoods,10296,LILA-Supermercado,100.1200
+55,InTransitGoods,10309,Hungry Owl All-Night Grocers,147.3000
+56,InTransitGoods,10317,Lonesome Pine Restaurant,112.6900
+57,InTransitGoods,10323,Königlich Essen,104.8800
+58,InTransitGoods,10324,Save-a-lot Markets,314.2700
+59,InTransitGoods,10327,Folk och fä HB,163.3600
+60,InTransitGoods,10330,LILA-Supermercado,112.7500
+61,InTransitGoods,10331,Bon app',110.1900
+62,InTransitGoods,10343,Lehmanns Marktstand,210.3700
+63,InTransitGoods,10349,Split Rail Beer & Ale,108.6300
+64,InTransitGoods,10351,Ernst Handel,262.3300
+65,InTransitGoods,10355,Around the Horn,141.9500
+66,InTransitGoods,10358,La maison d'Asie,119.6400
+67,InTransitGoods,10362,Bon app',196.0400
+68,InTransitGoods,10364,Eastern Connection,171.9700
+69,InTransitGoods,10371,La maison d'Asie,100.4500
+70,InTransitGoods,10379,Que Delícia,145.0300
+71,InTransitGoods,10382,Ernst Handel,194.7700
+72,InTransitGoods,10388,Seven Seas Imports,134.8600
+73,InTransitGoods,10390,Ernst Handel,226.3800
+74,InTransitGoods,10395,HILARION-Abastos,284.4100
+75,InTransitGoods,10397,Princesa Isabel Vinhos,160.2600
+76,InTransitGoods,10401,Rattlesnake Canyon Grocery,112.5100
+77,InTransitGoods,10404,Magazzini Alimentari Riuniti,255.9700
+78,InTransitGoods,10405,LINO-Delicateses,134.8200
+79,InTransitGoods,10406,Queen Cozinha,208.0400
+80,InTransitGoods,10408,Folies gourmandes,111.2600
+81,InTransitGoods,10409,Océano Atlántico Ltda.,129.8300
+82,InTransitGoods,10415,Hungry Coyote Import Store,100.2000
+83,InTransitGoods,10418,QUICK-Stop,117.5500
+84,InTransitGoods,10420,Wellington Importadora,144.1200
+85,InTransitGoods,10421,Que Delícia,199.2300
+86,InTransitGoods,10422,Franchi S.p.A.,103.0200
+87,InTransitGoods,10426,Galería del gastronómo,118.6900
+88,InTransitGoods,10428,Reggiani Caseifici,111.0900
+89,InTransitGoods,10430,Ernst Handel,558.7800
+90,InTransitGoods,10437,Wartian Herkku,119.9700
+91,InTransitGoods,10443,Reggiani Caseifici,113.9500
+92,InTransitGoods,10445,Berglunds snabbköp,109.3000
+93,InTransitGoods,10446,Toms Spezialitäten,114.6800
+94,InTransitGoods,10452,Save-a-lot Markets,240.2600
+95,InTransitGoods,10457,Königlich Essen,111.5700
+96,InTransitGoods,10460,Folk och fä HB,116.2700
+97,InTransitGoods,10462,Consolidated Holdings,106.1700
+98,InTransitGoods,10466,Comércio Mineiro,111.9300
+99,InTransitGoods,10469,White Clover Markets,160.1800
+100,InTransitGoods,10472,Seven Seas Imports,104.2000
+101,InTransitGoods,10475,Suprêmes délices,168.5200
+102,InTransitGoods,10492,Bottom-Dollar Markets,162.8900
+103,InTransitGoods,10497,Lehmanns Marktstand,136.2100
+104,InTransitGoods,10500,La maison d'Asie,142.6800
+105,InTransitGoods,10502,Pericles Comidas clásicas,169.3200
+106,InTransitGoods,10507,Antonio Moreno Taquería,147.4500
+107,InTransitGoods,10509,Blauer See Delikatessen,100.1500
+108,InTransitGoods,10513,Die Wandernde Kuh,205.6500
+109,InTransitGoods,10515,QUICK-Stop,304.4700
+110,InTransitGoods,10520,Santé Gourmet,113.3700
+111,InTransitGoods,10522,Lehmanns Marktstand,145.3300
+112,InTransitGoods,10527,QUICK-Stop,141.9000
+113,InTransitGoods,10531,Océano Atlántico Ltda.,108.1200
+114,InTransitGoods,10533,Folk och fä HB,288.0400
+115,InTransitGoods,10535,Antonio Moreno Taquería,115.6400
+116,InTransitGoods,10537,Richter Supermarkt,178.8500
+117,InTransitGoods,10541,Hanari Carnes,168.6500
+118,InTransitGoods,10544,Lonesome Pine Restaurant,124.9100
+119,InTransitGoods,10549,QUICK-Stop,271.2400
+120,InTransitGoods,10552,HILARION-Abastos,183.2200
+121,InTransitGoods,10556,Simons bistro,109.8000
+122,InTransitGoods,10559,Blondel père et fils,108.0500
+123,InTransitGoods,10560,Frankenversand,136.6500
+124,InTransitGoods,10562,Reggiani Caseifici,122.9500
+125,InTransitGoods,10566,Blondel père et fils,188.4000
+126,InTransitGoods,10567,Hungry Owl All-Night Grocers,133.9700
+127,InTransitGoods,10569,Rattlesnake Canyon Grocery,158.9800
+128,InTransitGoods,10575,Morgenstern Gesundkost,227.3400
+129,InTransitGoods,10581,Familia Arquibaldo,103.0100
+130,InTransitGoods,10584,Blondel père et fils,159.1400
+131,InTransitGoods,10585,Wellington Importadora,113.4100
+132,InTransitGoods,10586,Reggiani Caseifici,100.4800
+133,InTransitGoods,10587,Que Delícia,162.5200
+134,InTransitGoods,10591,Vaffeljernet,155.9200
+135,InTransitGoods,10592,Lehmanns Marktstand,132.1000
+136,InTransitGoods,10595,Ernst Handel,196.7800
+137,InTransitGoods,10596,White Clover Markets,116.3400
+138,InTransitGoods,10600,Hungry Coyote Import Store,145.1300
+139,InTransitGoods,10601,HILARION-Abastos,158.3000
+140,InTransitGoods,10604,Furia Bacalhau e Frutos do Mar,107.4600
+141,InTransitGoods,10607,Save-a-lot Markets,300.2400
+142,InTransitGoods,10610,La maison d'Asie,126.7800
+143,InTransitGoods,10618,Mère Paillarde,254.6800
+144,InTransitGoods,10625,Ana Trujillo Emparedados y helados,143.9000
+145,InTransitGoods,10631,La maison d'Asie,100.8700
+146,InTransitGoods,10632,Die Wandernde Kuh,141.3800
+147,InTransitGoods,10636,Wartian Herkku,101.1500
+148,InTransitGoods,10637,Queen Cozinha,301.2900
+149,InTransitGoods,10638,LINO-Delicateses,258.4400
+150,InTransitGoods,10640,Die Wandernde Kuh,123.5500
+151,InTransitGoods,10643,Alfreds Futterkiste,129.4600
+152,InTransitGoods,10645,Hanari Carnes,112.4100
+153,InTransitGoods,10653,Frankenversand,193.2500
+154,InTransitGoods,10654,Berglunds snabbköp,155.2600
+155,InTransitGoods,10656,Great Lakes Food Market,157.1500
+156,InTransitGoods,10658,QUICK-Stop,464.1500
+157,InTransitGoods,10660,Hungry Coyote Import Store,211.2900
+158,InTransitGoods,10667,Ernst Handel,178.0900
+159,InTransitGoods,10669,Simons bistro,124.3900
+160,InTransitGoods,10670,Frankenversand,303.4800
+161,InTransitGoods,10671,France restauration,130.3400
+162,InTransitGoods,10673,Wilman Kala,122.7600
+163,InTransitGoods,10680,Old World Delicatessen,126.6100
+164,InTransitGoods,10683,Du monde entier,104.4000
+165,InTransitGoods,10684,Ottilies Käseladen,245.6300
+166,InTransitGoods,10686,Piccolo und mehr,196.5000
+167,InTransitGoods,10690,Hanari Carnes,115.8000
+168,InTransitGoods,10695,Wilman Kala,116.7200
+169,InTransitGoods,10697,LINO-Delicateses,145.5200
+170,InTransitGoods,10698,Ernst Handel,372.4700
+171,InTransitGoods,10700,Save-a-lot Markets,165.1000
+172,InTransitGoods,10702,Alfred's Futterkiste,123.9400
+173,InTransitGoods,10704,Queen Cozinha,104.7800
+174,InTransitGoods,10710,Franchi S.p.A.,104.9800
+175,InTransitGoods,10712,Hungry Owl All-Night Grocers,189.9300
+176,InTransitGoods,10713,Save-a-lot Markets,267.0500
+177,InTransitGoods,10715,Bon app',163.2000
+178,InTransitGoods,10722,Save-a-lot Markets,174.5800
+179,InTransitGoods,10723,White Clover Markets,121.7200
+180,InTransitGoods,10726,Eastern Connection,116.5600
+181,InTransitGoods,10727,Reggiani Caseifici,189.9000
+182,InTransitGoods,10730,Bon app',120.1200
+183,InTransitGoods,10731,Chop-suey Chinese,196.6500
+184,InTransitGoods,10732,Bon app',116.9700
+185,InTransitGoods,10738,Spécialités du monde,102.9100
+186,InTransitGoods,10744,Vaffeljernet,169.1900
+187,InTransitGoods,10745,QUICK-Stop,103.5200
+188,InTransitGoods,10747,Piccolo und mehr,217.3300
+189,InTransitGoods,10748,Save-a-lot Markets,332.5500
+190,InTransitGoods,10750,Wartian Herkku,179.3000
+191,InTransitGoods,10753,Franchi S.p.A.,107.7000
+192,InTransitGoods,10757,Save-a-lot Markets,108.1900
+193,InTransitGoods,10760,Maison Dewey,255.6400
+194,InTransitGoods,10762,Folk och fä HB,428.7400
+195,InTransitGoods,10766,Ottilies Käseladen,257.5500
+196,InTransitGoods,10769,Vaffeljernet,165.0600
+197,InTransitGoods,10774,Folk och fä HB,148.2000
+198,InTransitGoods,10775,The Cracker Box,120.2500
+199,InTransitGoods,10778,Berglunds snabbköp,106.7900
+200,InTransitGoods,10780,LILA-Supermercado,142.1300
+201,InTransitGoods,10786,Queen Cozinha,210.8700
+202,InTransitGoods,10787,La maison d'Asie,349.9300
+203,InTransitGoods,10790,Gourmet Lanchonetes,128.2300
+204,InTransitGoods,10794,Que Delícia,121.4900
+205,InTransitGoods,10796,HILARION-Abastos,126.5200
+206,InTransitGoods,10798,Island Trading,102.3300
+207,InTransitGoods,10803,Wellington Importadora,155.2300
+208,InTransitGoods,10807,Franchi S.p.A.,101.3600
+209,InTransitGoods,10809,Wellington Importadora,104.8700
+210,InTransitGoods,10811,LINO-Delicateses,131.2200
+211,InTransitGoods,10812,Reggiani Caseifici,159.7800
+212,InTransitGoods,10813,Ricardo Adocicados,147.3800
+213,InTransitGoods,10821,Split Rail Beer & Ale,136.6800
+214,InTransitGoods,10824,Folk och fä HB,101.2300
+215,InTransitGoods,10825,Drachenblut Delikatessen,179.2500
+216,InTransitGoods,10826,Blondel père et fils,107.0900
+217,InTransitGoods,10828,Rancho grande,190.8500
+218,InTransitGoods,10829,Island Trading,254.7200
+219,InTransitGoods,10836,Ernst Handel,511.8800
+220,InTransitGoods,10845,QUICK-Stop,312.9800
+221,InTransitGoods,10850,Victuailles en stock,149.1900
+222,InTransitGoods,10851,Ricardo Adocicados,260.5500
+223,InTransitGoods,10852,Rattlesnake Canyon Grocery,274.0500
+224,InTransitGoods,10855,Old World Delicatessen,270.9700
+225,InTransitGoods,10858,La corne d'abondance,152.5100
+226,InTransitGoods,10865,QUICK-Stop,448.1400
+227,InTransitGoods,10866,Berglunds snabbköp,209.1100
+228,InTransitGoods,10867,Lonesome Pine Restaurant,101.9300
+229,InTransitGoods,10869,Seven Seas Imports,243.2800
+230,InTransitGoods,10873,Wilman Kala,100.8200
+231,InTransitGoods,10877,Ricardo Adocicados,138.0600
+232,InTransitGoods,10878,QUICK-Stop,146.6900
+233,InTransitGoods,10880,Folk och fä HB,188.0100
+234,InTransitGoods,10881,Cactus Comidas para llevar,102.8400
+235,InTransitGoods,10886,Hanari Carnes,104.9900
+236,InTransitGoods,10890,Du monde entier,132.7600
+237,InTransitGoods,10894,Save-a-lot Markets,216.1300
+238,InTransitGoods,10895,Ernst Handel,262.7500
+239,InTransitGoods,10901,HILARION-Abastos,162.0900
+240,InTransitGoods,10902,Folk och fä HB,144.1500
+241,InTransitGoods,10911,Godos Cocina Típica,138.1900
+242,InTransitGoods,10913,Queen Cozinha,133.0500
+243,InTransitGoods,10914,Queen Cozinha,121.1900
+244,InTransitGoods,10921,Vaffeljernet,276.4800
+245,InTransitGoods,10925,Hanari Carnes,102.2700
+246,InTransitGoods,10927,La corne d'abondance,119.7900
+247,InTransitGoods,10928,Galería del gastronómo,101.3600
+248,InTransitGoods,10929,Frankenversand,133.9300
+249,InTransitGoods,10932,Bon app',234.6400
+250,InTransitGoods,10945,Morgenstern Gesundkost,110.2200
+251,InTransitGoods,10952,Alfred's Futterkiste,140.4200
+252,InTransitGoods,10954,LINO-Delicateses,127.9100
+253,InTransitGoods,10960,HILARION-Abastos,102.0800
+254,InTransitGoods,10961,Queen Cozinha,204.4700
+255,InTransitGoods,10966,Chop-suey Chinese,127.1900
+256,InTransitGoods,10970,Bólido Comidas preparadas,116.1600
+257,InTransitGoods,10976,HILARION-Abastos,137.9700
+258,InTransitGoods,10980,Folk och fä HB,101.2600
+259,InTransitGoods,10982,Bottom-Dollar Markets,114.0100
+260,InTransitGoods,10985,Hungry Owl All-Night Grocers,191.5100
+261,InTransitGoods,10987,Eastern Connection,285.4800
+262,InTransitGoods,10989,Que Delícia,134.7600
+263,InTransitGoods,10991,QUICK-Stop,138.5100
+264,InTransitGoods,11002,Save-a-lot Markets,241.1600
+265,InTransitGoods,11004,Maison Dewey,144.8400
+266,InTransitGoods,11005,Wilman Kala,100.7500
+267,InTransitGoods,11009,Godos Cocina Típica,159.1100
+268,InTransitGoods,11011,Alfred's Futterkiste,101.2100
+269,InTransitGoods,11013,Romero y tomillo,132.9900
+270,InTransitGoods,11021,QUICK-Stop,397.1800
+271,InTransitGoods,11024,Eastern Connection,174.3600
+272,InTransitGoods,11026,Franchi S.p.A.,147.0900
+273,InTransitGoods,11027,Bottom-Dollar Markets,152.5200
+274,InTransitGoods,11028,Königlich Essen,129.5900
+275,InTransitGoods,11029,Chop-suey Chinese,147.8400
+276,InTransitGoods,11034,Old World Delicatessen,140.3200
+277,InTransitGoods,11037,Godos Cocina Típica,103.2000
+278,InTransitGoods,11042,Comércio Mineiro,129.9900
+279,InTransitGoods,11044,Wolski Zajazd,108.7200
+280,InTransitGoods,11049,Gourmet Lanchonetes,108.3400
+281,InTransitGoods,11052,Hanari Carnes,167.2600
+282,InTransitGoods,11054,Cactus Comidas para llevar,100.3300
+283,InTransitGoods,11064,Save-a-lot Markets,130.0900
+284,InTransitGoods,11065,LILA-Supermercado,112.9100
+285,InTransitGoods,11070,Lehmanns Marktstand,236.0000
+286,InTransitGoods,11071,LILA-Supermercado,100.9300

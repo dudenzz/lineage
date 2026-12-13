@@ -1,0 +1,5 @@
+source,target,row_links
+##TempStructuralBuffer,Final_StructuralSafetyRegistry,1
+Products,vw_StructuralStressMetrics,8
+Table_Critical_Stress_Audit,##TempStructuralBuffer,1
+vw_StructuralStressMetrics,Table_Critical_Stress_Audit,1

@@ -1,0 +1,19 @@
+ProductID,ProductName,SupplierID,CategoryID
+2,Chang,1,1
+3,Aniseed Syrup,1,2
+11,Queso Cabrales,5,4
+21,Sir Rodney's Scones,8,3
+30,Nord-Ost Matjeshering,13,8
+31,Gorgonzola Telino,14,4
+32,Mascarpone Fabioli,14,4
+37,Gravad lax,17,8
+43,Ipoh Coffee,20,1
+45,Rogede sild,21,8
+48,Chocolade,22,3
+49,Maxilaku,23,3
+56,Gnocchi di nonna Alice,26,5
+64,Wimmers gute Semmelknödel,12,5
+66,Louisiana Hot Spiced Okra,2,2
+68,Scottish Longbreads,8,3
+70,Outback Lager,7,1
+74,Longlife Tofu,4,7

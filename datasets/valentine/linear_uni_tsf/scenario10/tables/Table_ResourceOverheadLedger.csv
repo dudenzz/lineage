@@ -1,0 +1,79 @@
+OverheadID,ResourceType,SourcePKID,ResourceLabel,OverheadCost
+1,StaffSupport,1,Davolio,262.0000
+2,StaffSupport,3,Leverling,286.0000
+3,StaffSupport,4,Peacock,298.0000
+4,StaffSupport,6,Suyama,322.0000
+5,StaffSupport,7,King,334.0000
+6,StaffSupport,9,Dodsworth,358.0000
+7,StorageMaintenance,1,Chai,13.5000
+8,StorageMaintenance,2,Chang,26.2500
+9,StorageMaintenance,3,Aniseed Syrup,26.2500
+10,StorageMaintenance,4,Chef Anton's Cajun Seasoning,5.0000
+11,StorageMaintenance,6,Grandma's Boysenberry Spread,26.2500
+12,StorageMaintenance,7,Uncle Bob's Organic Dried Pears,13.5000
+13,StorageMaintenance,8,Northwoods Cranberry Sauce,5.0000
+14,StorageMaintenance,9,Mishi Kobe Niku,5.0000
+15,StorageMaintenance,10,Ikura,5.0000
+16,StorageMaintenance,11,Queso Cabrales,30.5000
+17,StorageMaintenance,12,Queso Manchego La Pastora,5.0000
+18,StorageMaintenance,13,Konbu,9.2500
+19,StorageMaintenance,14,Tofu,5.0000
+20,StorageMaintenance,15,Genen Shouyu,9.2500
+21,StorageMaintenance,16,Pavlova,13.5000
+22,StorageMaintenance,18,Carnarvon Tigers,5.0000
+23,StorageMaintenance,19,Teatime Chocolate Biscuits,9.2500
+24,StorageMaintenance,20,Sir Rodney's Marmalade,5.0000
+25,StorageMaintenance,21,Sir Rodney's Scones,9.2500
+26,StorageMaintenance,22,Gustaf's Knäckebröd,26.2500
+27,StorageMaintenance,23,Tunnbröd,26.2500
+28,StorageMaintenance,24,Guaraná Fantástica,5.0000
+29,StorageMaintenance,25,NuNuCa Nuß-Nougat-Creme,30.5000
+30,StorageMaintenance,26,Gumbär Gummibärchen,5.0000
+31,StorageMaintenance,27,Schoggi Schokolade,30.5000
+32,StorageMaintenance,28,Rössle Sauerkraut,5.0000
+33,StorageMaintenance,30,Nord-Ost Matjeshering,17.7500
+34,StorageMaintenance,32,Mascarpone Fabioli,26.2500
+35,StorageMaintenance,33,Geitost,22.0000
+36,StorageMaintenance,34,Sasquatch Ale,17.7500
+37,StorageMaintenance,35,Steeleye Stout,17.7500
+38,StorageMaintenance,36,Inlagd Sill,22.0000
+39,StorageMaintenance,37,Gravad lax,26.2500
+40,StorageMaintenance,38,Côte de Blaye,17.7500
+41,StorageMaintenance,39,Chartreuse verte,9.2500
+42,StorageMaintenance,40,Boston Crab Meat,30.5000
+43,StorageMaintenance,41,Jack's New England Clam Chowder,13.5000
+44,StorageMaintenance,42,Singaporean Hokkien Fried Mee,5.0000
+45,StorageMaintenance,43,Ipoh Coffee,26.2500
+46,StorageMaintenance,44,Gula Malacca,17.7500
+47,StorageMaintenance,45,Rogede sild,17.7500
+48,StorageMaintenance,46,Spegesild,5.0000
+49,StorageMaintenance,47,Zaanse koeken,5.0000
+50,StorageMaintenance,48,Chocolade,26.2500
+51,StorageMaintenance,49,Maxilaku,17.7500
+52,StorageMaintenance,50,Valkoinen suklaa,30.5000
+53,StorageMaintenance,51,Manjimup Dried Apples,13.5000
+54,StorageMaintenance,52,Filo Mix,26.2500
+55,StorageMaintenance,54,Tourtière,13.5000
+56,StorageMaintenance,55,Pâté chinois,22.0000
+57,StorageMaintenance,56,Gnocchi di nonna Alice,30.5000
+58,StorageMaintenance,57,Ravioli Angelo,22.0000
+59,StorageMaintenance,58,Escargots de Bourgogne,22.0000
+60,StorageMaintenance,59,Raclette Courdavault,5.0000
+61,StorageMaintenance,60,Camembert Pierrot,5.0000
+62,StorageMaintenance,61,Sirop d'érable,26.2500
+63,StorageMaintenance,62,Tarte au sucre,5.0000
+64,StorageMaintenance,63,Vegie-spread,9.2500
+65,StorageMaintenance,64,Wimmers gute Semmelknödel,30.5000
+66,StorageMaintenance,65,Louisiana Fiery Hot Pepper Sauce,5.0000
+67,StorageMaintenance,66,Louisiana Hot Spiced Okra,22.0000
+68,StorageMaintenance,67,Laughing Lumberjack Lager,13.5000
+69,StorageMaintenance,68,Scottish Longbreads,17.7500
+70,StorageMaintenance,69,Gudbrandsdalsost,17.7500
+71,StorageMaintenance,70,Outback Lager,30.5000
+72,StorageMaintenance,71,Flotemysost,5.0000
+73,StorageMaintenance,72,Mozzarella di Giovanni,5.0000
+74,StorageMaintenance,73,Röd Kaviar,9.2500
+75,StorageMaintenance,74,Longlife Tofu,9.2500
+76,StorageMaintenance,75,Rhönbräu Klosterbier,26.2500
+77,StorageMaintenance,76,Lakkalikööri,22.0000
+78,StorageMaintenance,77,Original Frankfurter grüne Soße,17.7500

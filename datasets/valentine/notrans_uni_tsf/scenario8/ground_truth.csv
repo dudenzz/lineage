@@ -1,0 +1,5 @@
+source,target,row_links
+Customers,Table_PostalCodeDensityIndex,91
+Employees,Table_PostalCodeDensityIndex,9
+Orders,Table_PostalCodeDensityIndex,830
+Suppliers,Table_PostalCodeDensityIndex,29

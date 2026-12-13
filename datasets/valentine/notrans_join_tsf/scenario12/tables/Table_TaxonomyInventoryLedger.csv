@@ -1,0 +1,4 @@
+AuditID,ProductID,CategoryID,ProductName,CategoryName,UnitsInStock,ReorderLevel
+1,30,8,Nord-Ost Matjeshering,Seafood,10,15
+2,37,8,Gravad lax,Seafood,11,25
+3,45,8,Rogede sild,Seafood,5,15

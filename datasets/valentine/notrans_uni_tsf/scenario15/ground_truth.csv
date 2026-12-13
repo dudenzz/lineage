@@ -1,0 +1,4 @@
+source,target,row_links
+Products,Table_PredictiveTextDictionary,77
+Shippers,Table_PredictiveTextDictionary,3
+Suppliers,Table_PredictiveTextDictionary,29

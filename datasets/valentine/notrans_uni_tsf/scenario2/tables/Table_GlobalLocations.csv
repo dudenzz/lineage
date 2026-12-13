@@ -1,0 +1,130 @@
+LocationID,SourceTable,OriginalID,City,Region,PostalCode,Country
+1,Customers,ALFKI,Berlin,,12209,Germany
+2,Customers,ANATR,México D.F.,,05021,Mexico
+3,Customers,ANTON,México D.F.,,05023,Mexico
+4,Customers,AROUT,London,,WA1 1DP,UK
+5,Customers,BERGS,Luleå,,S-958 22,Sweden
+6,Customers,BLAUS,Mannheim,,68306,Germany
+7,Customers,BLONP,Strasbourg,,67000,France
+8,Customers,BOLID,Madrid,,28023,Spain
+9,Customers,BONAP,Marseille,,13008,France
+10,Customers,BOTTM,Tsawassen,BC,T2F 8M4,Canada
+11,Customers,BSBEV,London,,EC2 5NT,UK
+12,Customers,CACTU,Buenos Aires,,1010,Argentina
+13,Customers,CENTC,México D.F.,,05022,Mexico
+14,Customers,CHOPS,Bern,,3012,Switzerland
+15,Customers,COMMI,Sao Paulo,SP,05432-043,Brazil
+16,Customers,CONSH,London,,WX1 6LT,UK
+17,Customers,DRACD,Aachen,,52066,Germany
+18,Customers,DUMON,Nantes,,44000,France
+19,Customers,EASTC,London,,WX3 6FW,UK
+20,Customers,ERNSH,Graz,,8010,Austria
+21,Customers,FAMIA,Sao Paulo,SP,05442-030,Brazil
+22,Customers,FISSA,Madrid,,28034,Spain
+23,Customers,FOLIG,Lille,,59000,France
+24,Customers,FOLKO,Bräcke,,S-844 67,Sweden
+25,Customers,FRANK,München,,80805,Germany
+26,Customers,FRANR,Nantes,,44000,France
+27,Customers,FRANS,Torino,,10100,Italy
+28,Customers,FURIB,Lisboa,,1675,Portugal
+29,Customers,GALED,Barcelona,,08022,Spain
+30,Customers,GODOS,Sevilla,,41101,Spain
+31,Customers,GOURL,Campinas,SP,04876-786,Brazil
+32,Customers,GREAL,Eugene,OR,97403,USA
+33,Customers,GROSR,Caracas,DF,1081,Venezuela
+34,Customers,HANAR,Rio de Janeiro,RJ,05454-876,Brazil
+35,Customers,HILAA,San Cristóbal,Táchira,5022,Venezuela
+36,Customers,HUNGC,Elgin,OR,97827,USA
+37,Customers,HUNGO,Cork,Co. Cork,,Ireland
+38,Customers,ISLAT,Cowes,Isle of Wight,PO31 7PJ,UK
+39,Customers,KOENE,Brandenburg,,14776,Germany
+40,Customers,LACOR,Versailles,,78000,France
+41,Customers,LAMAI,Toulouse,,31000,France
+42,Customers,LAUGB,Vancouver,BC,V3F 2K1,Canada
+43,Customers,LAZYK,Walla Walla,WA,99362,USA
+44,Customers,LEHMS,Frankfurt a.M.,,60528,Germany
+45,Customers,LETSS,San Francisco,CA,94117,USA
+46,Customers,LILAS,Barquisimeto,Lara,3508,Venezuela
+47,Customers,LINOD,I. de Margarita,Nueva Esparta,4980,Venezuela
+48,Customers,LONEP,Portland,OR,97219,USA
+49,Customers,MAGAA,Bergamo,,24100,Italy
+50,Customers,MAISD,Bruxelles,,B-1180,Belgium
+51,Customers,MEREP,Montréal,Québec,H1J 1C3,Canada
+52,Customers,MORGK,Leipzig,,04179,Germany
+53,Customers,NORTS,London,,SW7 1RZ,UK
+54,Customers,OCEAN,Buenos Aires,,1010,Argentina
+55,Customers,OLDWO,Anchorage,AK,99508,USA
+56,Customers,OTTIK,Köln,,50739,Germany
+57,Customers,PARIS,Paris,,75012,France
+58,Customers,PERIC,México D.F.,,05033,Mexico
+59,Customers,PICCO,Salzburg,,5020,Austria
+60,Customers,PRINI,Lisboa,,1756,Portugal
+61,Customers,QUEDE,Rio de Janeiro,RJ,02389-673,Brazil
+62,Customers,QUEEN,Sao Paulo,SP,05487-020,Brazil
+63,Customers,QUICK,Cunewalde,,01307,Germany
+64,Customers,RANCH,Buenos Aires,,1010,Argentina
+65,Customers,RATTC,Albuquerque,NM,87110,USA
+66,Customers,REGGC,Reggio Emilia,,42100,Italy
+67,Customers,RICAR,Rio de Janeiro,RJ,02389-890,Brazil
+68,Customers,RICSU,Genève,,1203,Switzerland
+69,Customers,ROMEY,Madrid,,28001,Spain
+70,Customers,SANTG,Stavern,,4110,Norway
+71,Customers,SAVEA,Boise,ID,83720,USA
+72,Customers,SEVES,London,,OX15 4NB,UK
+73,Customers,SIMOB,Kobenhavn,,1734,Denmark
+74,Customers,SPECD,Paris,,75016,France
+75,Customers,SPLIR,Lander,WY,82520,USA
+76,Customers,SUPRD,Charleroi,,B-6000,Belgium
+77,Customers,THEBI,Portland,OR,97201,USA
+78,Customers,THECR,Butte,MT,59801,USA
+79,Customers,TOMSP,Münster,,44087,Germany
+80,Customers,TORTU,México D.F.,,05033,Mexico
+81,Customers,TRADH,Sao Paulo,SP,05634-030,Brazil
+82,Customers,TRAIH,Kirkland,WA,98034,USA
+83,Customers,VAFFE,Århus,,8200,Denmark
+84,Customers,VICTE,Lyon,,69004,France
+85,Customers,VINET,Reims,,51100,France
+86,Customers,WANDK,Stuttgart,,70563,Germany
+87,Customers,WARTH,Oulu,,90110,Finland
+88,Customers,WELLI,Resende,SP,08737-363,Brazil
+89,Customers,WHITC,Seattle,WA,98128,USA
+90,Customers,WILMK,Helsinki,,21240,Finland
+91,Customers,WOLZA,Warszawa,,01-012,Poland
+92,Suppliers,1,London,,EC1 4SD,UK
+93,Suppliers,2,New Orleans,LA,70117,USA
+94,Suppliers,3,Ann Arbor,MI,48104,USA
+95,Suppliers,4,Tokyo,,100,Japan
+96,Suppliers,5,Oviedo,Asturias,33007,Spain
+97,Suppliers,6,Osaka,,545,Japan
+98,Suppliers,7,Melbourne,Victoria,3058,Australia
+99,Suppliers,8,Manchester,,M14 GSD,UK
+100,Suppliers,9,Göteborg,,S-345 67,Sweden
+101,Suppliers,10,Sao Paulo,,5442,Brazil
+102,Suppliers,11,Berlin,,10785,Germany
+103,Suppliers,12,Frankfurt,,60439,Germany
+104,Suppliers,13,Cuxhaven,,27478,Germany
+105,Suppliers,14,Ravenna,,48100,Italy
+106,Suppliers,15,Sandvika,,1320,Norway
+107,Suppliers,16,Bend,OR,97101,USA
+108,Suppliers,17,Stockholm,,S-123 45,Sweden
+109,Suppliers,18,Paris,,75004,France
+110,Suppliers,19,Boston,MA,02134,USA
+111,Suppliers,20,Singapore,,0512,Singapore
+112,Suppliers,21,Lyngby,,2800,Denmark
+113,Suppliers,22,Zaandam,,9999 ZZ,Netherlands
+114,Suppliers,23,Lappeenranta,,53120,Finland
+115,Suppliers,24,Sydney,NSW,2042,Australia
+116,Suppliers,25,Montréal,Québec,H1J 1C3,Canada
+117,Suppliers,26,Salerno,,84100,Italy
+118,Suppliers,27,Montceau,,71300,France
+119,Suppliers,28,Annecy,,74000,France
+120,Suppliers,29,Ste-Hyacinthe,Québec,J2S 7S8,Canada
+121,Employees,1,Seattle,WA,98122,USA
+122,Employees,2,Tacoma,WA,98401,USA
+123,Employees,3,Kirkland,WA,98033,USA
+124,Employees,4,Redmond,WA,98052,USA
+125,Employees,5,London,,SW1 8JR,UK
+126,Employees,6,London,,EC2 7JR,UK
+127,Employees,7,London,,RG1 9SP,UK
+128,Employees,8,Seattle,WA,98105,USA
+129,Employees,9,London,,WG2 7LT,UK

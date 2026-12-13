@@ -1,0 +1,124 @@
+RegistryID,SourceSystem,OriginalID,EntityName
+1,Customer,ALFKI,Alfreds Futterkiste
+2,Customer,ANATR,Ana Trujillo Emparedados y helados
+3,Customer,ANTON,Antonio Moreno Taquería
+4,Customer,AROUT,Around the Horn
+5,Customer,BERGS,Berglunds snabbköp
+6,Customer,BLAUS,Blauer See Delikatessen
+7,Customer,BLONP,Blondesddsl père et fils
+8,Customer,BOLID,Bólido Comidas preparadas
+9,Customer,BONAP,Bon app'
+10,Customer,BOTTM,Bottom-Dollar Markets
+11,Customer,BSBEV,B's Beverages
+12,Customer,CACTU,Cactus Comidas para llevar
+13,Customer,CENTC,Centro comercial Moctezuma
+14,Customer,CHOPS,Chop-suey Chinese
+15,Customer,COMMI,Comércio Mineiro
+16,Customer,CONSH,Consolidated Holdings
+17,Customer,WANDK,Die Wandernde Kuh
+18,Customer,DRACD,Drachenblut Delikatessen
+19,Customer,DUMON,Du monde entier
+20,Customer,EASTC,Eastern Connection
+21,Customer,ERNSH,Ernst Handel
+22,Customer,FAMIA,Familia Arquibaldo
+23,Customer,FISSA,FISSA Fabrica Inter. Salchichas S.A.
+24,Customer,FOLIG,Folies gourmandes
+25,Customer,FOLKO,Folk och fä HB
+26,Customer,FRANR,France restauration
+27,Customer,FRANS,Franchi S.p.A.
+28,Customer,FRANK,Frankenversand
+29,Customer,FURIB,Furia Bacalhau e Frutos do Mar
+30,Customer,GALED,Galería del gastrónomo
+31,Customer,GODOS,Godos Cocina Típica
+32,Customer,GOURL,Gourmet Lanchonetes
+33,Customer,GREAL,Great Lakes Food Market
+34,Customer,GROSR,GROSELLA-Restaurante
+35,Customer,HANAR,Hanari Carnes
+36,Customer,HILAA,HILARION-Abastos
+37,Customer,HUNGC,Hungry Coyote Import Store
+38,Customer,HUNGO,Hungry Owl All-Night Grocers
+39,Customer,ISLAT,Island Trading
+40,Customer,KOENE,Königlich Essen
+41,Customer,LACOR,La corne d'abondance
+42,Customer,LAMAI,La maison d'Asie
+43,Customer,LAUGB,Laughing Bacchus Wine Cellars
+44,Customer,LAZYK,Lazy K Kountry Store
+45,Customer,LEHMS,Lehmanns Marktstand
+46,Customer,LETSS,Let's Stop N Shop
+47,Customer,LILAS,LILA-Supermercado
+48,Customer,LINOD,LINO-Delicateses
+49,Customer,LONEP,Lonesome Pine Restaurant
+50,Customer,MAGAA,Magazzini Alimentari Riuniti
+51,Customer,MAISD,Maison Dewey
+52,Customer,MEREP,Mère Paillarde
+53,Customer,MORGK,Morgenstern Gesundkost
+54,Customer,NORTS,North/South
+55,Customer,OCEAN,Océano Atlántico Ltda.
+56,Customer,OLDWO,Old World Delicatessen
+57,Customer,OTTIK,Ottilies Käseladen
+58,Customer,PARIS,Paris spécialités
+59,Customer,PERIC,Pericles Comidas clásicas
+60,Customer,PICCO,Piccolo und mehr
+61,Customer,PRINI,Princesa Isabel Vinhos
+62,Customer,QUEDE,Que Delícia
+63,Customer,QUEEN,Queen Cozinha
+64,Customer,QUICK,QUICK-Stop
+65,Customer,RANCH,Rancho grande
+66,Customer,RATTC,Rattlesnake Canyon Grocery
+67,Customer,REGGC,Reggiani Caseifici
+68,Customer,RICAR,Ricardo Adocicados
+69,Customer,RICSU,Richter Supermarkt
+70,Customer,ROMEY,Romero y tomillo
+71,Customer,SANTG,Santé Gourmet
+72,Customer,SAVEA,Save-a-lot Markets
+73,Customer,SEVES,Seven Seas Imports
+74,Customer,SIMOB,Simons bistro
+75,Customer,SPECD,Spécialités du monde
+76,Customer,SPLIR,Split Rail Beer & Ale
+77,Customer,SUPRD,Suprêmes délices
+78,Customer,THEBI,The Big Cheese
+79,Customer,THECR,The Cracker Box
+80,Customer,TOMSP,Toms Spezialitäten
+81,Customer,TORTU,Tortuga Restaurante
+82,Customer,TRADH,Tradição Hipermercados
+83,Customer,TRAIH,Trail's Head Gourmet Provisioners
+84,Customer,VAFFE,Vaffeljernet
+85,Customer,VICTE,Victuailles en stock
+86,Customer,VINET,Vins et alcools Chevalier
+87,Customer,WARTH,Wartian Herkku
+88,Customer,WELLI,Wellington Importadora
+89,Customer,WHITC,White Clover Markets
+90,Customer,WILMK,Wilman Kala
+91,Customer,WOLZA,Wolski  Zajazd
+92,Supplier,18,Aux joyeux ecclésiastiques
+93,Supplier,16,Bigfoot Breweries
+94,Supplier,5,Cooperativa de Quesos 'Las Cabras'
+95,Supplier,27,Escargots Nouveaux
+96,Supplier,1,Exotic Liquids
+97,Supplier,29,Forêts d'érables
+98,Supplier,14,Formaggi Fortini s.r.l.
+99,Supplier,28,Gai pâturage
+100,Supplier,24,"G'day, Mate"
+101,Supplier,3,Grandma Kelly's Homestead
+102,Supplier,11,Heli Süßwaren GmbH & Co. KG
+103,Supplier,23,Karkki Oy
+104,Supplier,20,Leka Trading
+105,Supplier,21,Lyngbysild
+106,Supplier,25,Ma Maison
+107,Supplier,6,Mayumi's
+108,Supplier,19,New England Seafood Cannery
+109,Supplier,2,New Orleans Cajun Delights
+110,Supplier,13,Nord-Ost-Fisch Handelsgesellschaft mbH
+111,Supplier,15,Norske Meierier
+112,Supplier,26,Pasta Buttini s.r.l.
+113,Supplier,7,"Pavlova, Ltd."
+114,Supplier,9,PB Knäckebröd AB
+115,Supplier,12,Plutzer Lebensmittelgroßmärkte AG
+116,Supplier,10,Refrescos Americanas LTDA
+117,Supplier,8,"Specialty Biscuits, Ltd."
+118,Supplier,17,Svensk Sjöföda AB
+119,Supplier,4,Tokyo Traders
+120,Supplier,22,Zaanse Snoepfabriek
+121,Shipper,1,Speedy Express
+122,Shipper,2,United Package
+123,Shipper,3,Federal Shipping

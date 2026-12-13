@@ -1,0 +1,5 @@
+source,target,row_links
+##TempRiskBuffer,Final_FinancialRiskReport,3
+Products,vw_InventoryRiskMetrics,31
+Table_Beverage_Risk_Audit,##TempRiskBuffer,3
+vw_InventoryRiskMetrics,Table_Beverage_Risk_Audit,3

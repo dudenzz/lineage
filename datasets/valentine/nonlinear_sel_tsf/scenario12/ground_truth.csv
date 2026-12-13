@@ -1,0 +1,5 @@
+source,target,row_links
+##TempRoboticBuffer,Final_WarehouseAutomationStatus,3
+Order Details,vw_RoboticFulfillmentMetrics,23
+Table_Automated_Premium_Picking,##TempRoboticBuffer,3
+vw_RoboticFulfillmentMetrics,Table_Automated_Premium_Picking,3

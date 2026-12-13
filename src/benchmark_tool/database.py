@@ -1,12 +1,34 @@
+import os
+import subprocess
+
+import requests
+from config import (
+    db_database,
+    db_directory,
+    db_hostname,
+    db_password,
+    db_service,
+    db_user,
+)
 from mssql_python import connect
 from mssql_python.connection import Connection
-from config import db_database, db_hostname, db_directory, db_service, db_creation_script_url
-from queries import drop_database, create_database, create_lineage_structure, scenarios, get_all_tables, get_all_views, get_table_schema_generator, get_table_constraints_generator, get_table_fks_generator
-import subprocess
-import requests
+from queries import (
+    create_database,
+    create_lineage_structure,
+    drop_database,
+    get_all_tables,
+    get_all_views,
+    get_table_constraints_generator,
+    get_table_fks_generator,
+    get_table_schema_generator,
+    scenarios,
+)
 
 
 def grant_permissions_to_database_directory():
+    if os.name != "nt":
+        # icacls is Windows-only; a Linux/Docker server keeps its files in its own data folder.
+        return
     folder_path = db_directory
     service_account = f"NT SERVICE\\{db_service}"
     command = f'icacls "{folder_path}" /grant "{service_account}:(OI)(CI)F" /T /C'
@@ -16,9 +38,17 @@ def grant_permissions_to_database_directory():
     except subprocess.CalledProcessError as e:
         print("Error setting permissions:", e)
 
+def drain_results(cursor):
+    # A batch with many statements (e.g. cursor loops) returns one result per statement.
+    # Consume them all so the whole batch runs and an error in a later statement is raised
+    # (without this, e.g. a failing INSERT after the first statement goes unnoticed).
+    while cursor.nextset():
+        pass
+
 def execute_query(connection, query):
     cursor = connection.cursor()
     cursor.execute(query)
+    drain_results(cursor)
     cursor.close()
 def execute_sql_script(connection, script, verbose = False):
     statements = [s.strip() for s in script.splitlines()]
@@ -30,6 +60,7 @@ def execute_sql_script(connection, script, verbose = False):
             if batch.strip():
                 try:
                     cursor.execute(batch)
+                    drain_results(cursor)
                     connection.commit()
                 except Exception as e:
                     print("batch:",batch)
@@ -42,6 +73,7 @@ def execute_sql_script(connection, script, verbose = False):
     if batch.strip():
         try:
             cursor.execute(batch)
+            drain_results(cursor)
             connection.commit()
         except Exception as e:
             print("batch:",batch)
@@ -76,10 +108,14 @@ def clean_database(connection):
 
 
 def create_connection():
+    if db_user:
+        auth = f"UID={db_user};PWD={db_password};"
+    else:
+        auth = "Trusted_Connection=yes;"
     connection_string = (
     f"SERVER={db_hostname};"
     f"DATABASE=master;"
-    "Trusted_Connection=yes;"
+    + auth +
     "Encrypt=yes;"
     "TrustServerCertificate=yes;"
     )
@@ -98,39 +134,34 @@ def get_all_tables_info(connection : Connection):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
     tables = cursor.execute(get_all_tables)
-    for table in tables:
-        yield table
+    yield from tables
 
 def get_all_views_info(connection : Connection):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
     tables = cursor.execute(get_all_views)
-    for table in tables:
-        yield table
+    yield from tables
 def get_table_schema(connection : Connection, object_name):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
     query = get_table_schema_generator(object_name )
 
     data = cursor.execute(query)
-    for column in data:
-        yield column
+    yield from data
 def get_table_constraints(connection : Connection, object_name):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
     query = get_table_constraints_generator(object_name )
 
     data = cursor.execute(query)
-    for column in data:
-        yield column
+    yield from data
 def get_table_fks(connection : Connection, object_name):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
     query = get_table_fks_generator(object_name )
 
     data = cursor.execute(query)
-    for column in data:
-        yield column
+    yield from data
 def get_all_data(connection : Connection, object_name ):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
@@ -140,8 +171,7 @@ def get_all_data(connection : Connection, object_name ):
     column_types = tuple(col[1] for col in description)
     yield column_names
     yield column_types
-    for entry in data:
-        yield entry
+    yield from data
 
 
 
@@ -176,4 +206,4 @@ def main():
     conn.close()
 
 if __name__ == "__main__":
-    main()
+    main()

@@ -1,0 +1,4 @@
+source,target,row_links
+Categories,Table_EnvironmentalComplianceLedger,4
+Products,Table_EnvironmentalComplianceLedger,4
+Suppliers,Table_EnvironmentalComplianceLedger,4

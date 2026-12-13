@@ -1,0 +1,4 @@
+source,target,row_links
+Categories,Table_CategoryProcurementLedger,12
+Products,Table_CategoryProcurementLedger,12
+Suppliers,Table_CategoryProcurementLedger,12

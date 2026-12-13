@@ -1,0 +1,4 @@
+source,target,row_links
+Categories,Table_SupplierCategorySynergyLedger,6
+Products,Table_SupplierCategorySynergyLedger,6
+Suppliers,Table_SupplierCategorySynergyLedger,6

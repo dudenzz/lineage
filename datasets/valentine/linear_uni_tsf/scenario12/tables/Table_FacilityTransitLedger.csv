@@ -1,0 +1,711 @@
+LedgerID,AssetContext,SourcePKID,AssetLabel,CalculatedFee
+1,FacilityUpkeep,1,Exotic Liquids,215.0000
+2,FacilityUpkeep,8,"Specialty Biscuits, Ltd.",320.0000
+3,TransitProtection,10248,Vins et alcools Chevalier,58.0950
+4,TransitProtection,10249,Toms Spezialitäten,52.9025
+5,TransitProtection,10250,Hanari Carnes,66.4575
+6,TransitProtection,10251,Victuailles en stock,60.3350
+7,TransitProtection,10252,Suprêmes délices,62.8250
+8,TransitProtection,10253,Hanari Carnes,64.5425
+9,TransitProtection,10254,Chop-suey Chinese,55.7450
+10,TransitProtection,10255,Richter Supermarkt,87.0825
+11,TransitProtection,10256,Wellington Importadora,53.4925
+12,TransitProtection,10257,HILARION-Abastos,70.4775
+13,TransitProtection,10258,Ernst Handel,85.1275
+14,TransitProtection,10259,Centro comercial Moctezuma,50.8125
+15,TransitProtection,10260,Ottilies Käseladen,63.7725
+16,TransitProtection,10261,Que Delícia,50.7625
+17,TransitProtection,10263,Ernst Handel,86.5150
+18,TransitProtection,10264,Folk och fä HB,50.9175
+19,TransitProtection,10265,Blondel père et fils,63.8200
+20,TransitProtection,10266,Wartian Herkku,56.4325
+21,TransitProtection,10267,Frankenversand,102.1450
+22,TransitProtection,10268,GROSELLA-Restaurante,66.5725
+23,TransitProtection,10270,Wartian Herkku,84.1350
+24,TransitProtection,10273,QUICK-Stop,69.0175
+25,TransitProtection,10274,Vins et alcools Chevalier,51.5025
+26,TransitProtection,10275,Magazzini Alimentari Riuniti,56.7325
+27,TransitProtection,10276,Tortuga Restaurante,53.4600
+28,TransitProtection,10277,Morgenstern Gesundkost,81.4425
+29,TransitProtection,10278,Berglunds snabbköp,73.1725
+30,TransitProtection,10279,Lehmanns Marktstand,56.4575
+31,TransitProtection,10280,Berglunds snabbköp,52.2450
+32,TransitProtection,10281,Romero y tomillo,50.7350
+33,TransitProtection,10282,Romero y tomillo,53.1725
+34,TransitProtection,10283,LILA-Supermercado,71.2025
+35,TransitProtection,10284,Lehmanns Marktstand,69.1400
+36,TransitProtection,10285,QUICK-Stop,69.2075
+37,TransitProtection,10286,QUICK-Stop,107.3100
+38,TransitProtection,10287,Ricardo Adocicados,53.1900
+39,TransitProtection,10288,Reggiani Caseifici,51.8625
+40,TransitProtection,10289,B's Beverages,55.6925
+41,TransitProtection,10290,Comércio Mineiro,69.9250
+42,TransitProtection,10291,Que Delícia,51.6000
+43,TransitProtection,10292,Tradiçao Hipermercados,50.3375
+44,TransitProtection,10293,Tortuga Restaurante,55.2950
+45,TransitProtection,10295,Vins et alcools Chevalier,50.2875
+46,TransitProtection,10296,LILA-Supermercado,50.0300
+47,TransitProtection,10297,Blondel père et fils,51.4350
+48,TransitProtection,10298,Hungry Owl All-Night Grocers,92.0550
+49,TransitProtection,10299,Ricardo Adocicados,57.4400
+50,TransitProtection,10300,Magazzini Alimentari Riuniti,54.4200
+51,TransitProtection,10301,Die Wandernde Kuh,61.2700
+52,TransitProtection,10302,Suprêmes délices,51.5675
+53,TransitProtection,10303,Godos Cocina Típica,76.9575
+54,TransitProtection,10304,Tortuga Restaurante,65.9475
+55,TransitProtection,10306,Romero y tomillo,51.8900
+56,TransitProtection,10308,Ana Trujillo Emparedados y helados,50.4025
+57,TransitProtection,10309,Hungry Owl All-Night Grocers,61.8250
+58,TransitProtection,10311,Du monde entier,56.1725
+59,TransitProtection,10312,Die Wandernde Kuh,60.0650
+60,TransitProtection,10313,QUICK-Stop,50.4900
+61,TransitProtection,10315,Island Trading,60.4400
+62,TransitProtection,10318,Island Trading,51.1825
+63,TransitProtection,10319,Tortuga Restaurante,66.1250
+64,TransitProtection,10320,Wartian Herkku,58.6425
+65,TransitProtection,10321,Island Trading,50.8575
+66,TransitProtection,10322,Pericles Comidas clásicas,50.1000
+67,TransitProtection,10323,Königlich Essen,51.2200
+68,TransitProtection,10325,Königlich Essen,66.2150
+69,TransitProtection,10326,Bólido Comidas preparadas,69.4800
+70,TransitProtection,10327,Folk och fä HB,65.8400
+71,TransitProtection,10328,Furia Bacalhau e Frutos do Mar,71.7575
+72,TransitProtection,10330,LILA-Supermercado,53.1875
+73,TransitProtection,10331,Bon app',52.5475
+74,TransitProtection,10332,Mère Paillarde,63.2100
+75,TransitProtection,10333,Wartian Herkku,50.1475
+76,TransitProtection,10334,Victuailles en stock,52.1400
+77,TransitProtection,10335,Hungry Owl All-Night Grocers,60.5275
+78,TransitProtection,10336,Princesa Isabel Vinhos,53.8775
+79,TransitProtection,10337,Frankenversand,77.0650
+80,TransitProtection,10339,Mère Paillarde,53.9150
+81,TransitProtection,10340,Bon app',91.5775
+82,TransitProtection,10341,Simons bistro,56.6950
+83,TransitProtection,10342,Frankenversand,63.7075
+84,TransitProtection,10343,Lehmanns Marktstand,77.5925
+85,TransitProtection,10345,QUICK-Stop,112.2650
+86,TransitProtection,10347,Familia Arquibaldo,50.7750
+87,TransitProtection,10348,Die Wandernde Kuh,50.1950
+88,TransitProtection,10350,La maison d'Asie,66.0475
+89,TransitProtection,10351,Ernst Handel,90.5825
+90,TransitProtection,10352,Furia Bacalhau e Frutos do Mar,50.3250
+91,TransitProtection,10353,Piccolo und mehr,140.1575
+92,TransitProtection,10354,Pericles Comidas clásicas,63.4500
+93,TransitProtection,10355,Around the Horn,60.4875
+94,TransitProtection,10356,Die Wandernde Kuh,59.1775
+95,TransitProtection,10357,LILA-Supermercado,58.7200
+96,TransitProtection,10358,La maison d'Asie,54.9100
+97,TransitProtection,10359,Seven Seas Imports,122.1075
+98,TransitProtection,10360,Blondel père et fils,82.9250
+99,TransitProtection,10361,QUICK-Stop,95.7925
+100,TransitProtection,10362,Bon app',74.0100
+101,TransitProtection,10363,Drachenblut Delikatessen,57.6350
+102,TransitProtection,10364,Eastern Connection,67.9925
+103,TransitProtection,10365,Antonio Moreno Taquería,55.5000
+104,TransitProtection,10366,Galería del gastronómo,52.5350
+105,TransitProtection,10367,Vaffeljernet,53.3875
+106,TransitProtection,10368,Ernst Handel,75.4875
+107,TransitProtection,10370,Chop-suey Chinese,50.2925
+108,TransitProtection,10371,La maison d'Asie,50.1125
+109,TransitProtection,10372,Queen Cozinha,272.6950
+110,TransitProtection,10373,Hungry Owl All-Night Grocers,81.0300
+111,TransitProtection,10374,Wolski Zajazd,50.9850
+112,TransitProtection,10376,Mère Paillarde,55.0975
+113,TransitProtection,10377,Seven Seas Imports,55.5525
+114,TransitProtection,10378,Folk och fä HB,51.3600
+115,TransitProtection,10379,Que Delícia,61.2575
+116,TransitProtection,10380,Hungry Owl All-Night Grocers,58.7575
+117,TransitProtection,10381,LILA-Supermercado,51.9975
+118,TransitProtection,10382,Ernst Handel,73.6925
+119,TransitProtection,10383,Around the Horn,58.5600
+120,TransitProtection,10384,Berglunds snabbköp,92.1600
+121,TransitProtection,10386,Familia Arquibaldo,53.4975
+122,TransitProtection,10387,Santé Gourmet,73.4075
+123,TransitProtection,10388,Seven Seas Imports,58.7150
+124,TransitProtection,10389,Bottom-Dollar Markets,61.8550
+125,TransitProtection,10390,Ernst Handel,81.5950
+126,TransitProtection,10391,Drachenblut Delikatessen,51.3625
+127,TransitProtection,10392,Piccolo und mehr,80.6150
+128,TransitProtection,10395,HILARION-Abastos,96.1025
+129,TransitProtection,10396,Frankenversand,83.8375
+130,TransitProtection,10397,Princesa Isabel Vinhos,65.0650
+131,TransitProtection,10399,Vaffeljernet,56.8400
+132,TransitProtection,10400,Eastern Connection,70.9825
+133,TransitProtection,10402,Ernst Handel,66.9700
+134,TransitProtection,10403,Ernst Handel,68.4475
+135,TransitProtection,10404,Magazzini Alimentari Riuniti,88.9925
+136,TransitProtection,10405,LINO-Delicateses,58.7050
+137,TransitProtection,10406,Queen Cozinha,77.0100
+138,TransitProtection,10407,Ottilies Käseladen,72.8700
+139,TransitProtection,10408,Folies gourmandes,52.8150
+140,TransitProtection,10409,Océano Atlántico Ltda.,57.4575
+141,TransitProtection,10410,Bottom-Dollar Markets,50.6000
+142,TransitProtection,10411,Bottom-Dollar Markets,55.9125
+143,TransitProtection,10412,Wartian Herkku,50.9425
+144,TransitProtection,10413,La maison d'Asie,73.9150
+145,TransitProtection,10414,Familia Arquibaldo,55.3700
+146,TransitProtection,10416,Wartian Herkku,55.6800
+147,TransitProtection,10417,Simons bistro,67.5725
+148,TransitProtection,10418,QUICK-Stop,54.3875
+149,TransitProtection,10419,Richter Supermarkt,84.3375
+150,TransitProtection,10420,Wellington Importadora,61.0300
+151,TransitProtection,10421,Que Delícia,74.8075
+152,TransitProtection,10422,Franchi S.p.A.,50.7550
+153,TransitProtection,10423,Gourmet Lanchonetes,56.1250
+154,TransitProtection,10424,Mère Paillarde,142.6525
+155,TransitProtection,10425,La maison d'Asie,51.9825
+156,TransitProtection,10426,Galería del gastronómo,54.6725
+157,TransitProtection,10427,Piccolo und mehr,57.8225
+158,TransitProtection,10428,Reggiani Caseifici,52.7725
+159,TransitProtection,10429,Hungry Owl All-Night Grocers,64.1575
+160,TransitProtection,10430,Ernst Handel,164.6950
+161,TransitProtection,10431,Bottom-Dollar Markets,61.0425
+162,TransitProtection,10433,Princesa Isabel Vinhos,68.4575
+163,TransitProtection,10434,Folk och fä HB,54.4800
+164,TransitProtection,10435,Consolidated Holdings,52.3025
+165,TransitProtection,10436,Blondel père et fils,89.1650
+166,TransitProtection,10437,Wartian Herkku,54.9925
+167,TransitProtection,10438,Toms Spezialitäten,52.0600
+168,TransitProtection,10439,Mère Paillarde,51.0175
+169,TransitProtection,10442,Ernst Handel,61.9850
+170,TransitProtection,10443,Reggiani Caseifici,53.4875
+171,TransitProtection,10444,Berglunds snabbköp,50.8750
+172,TransitProtection,10445,Berglunds snabbköp,52.3250
+173,TransitProtection,10446,Toms Spezialitäten,53.6700
+174,TransitProtection,10447,Ricardo Adocicados,67.1650
+175,TransitProtection,10448,Rancho grande,59.7050
+176,TransitProtection,10449,Blondel père et fils,63.3250
+177,TransitProtection,10450,Victuailles en stock,51.8075
+178,TransitProtection,10451,QUICK-Stop,97.2725
+179,TransitProtection,10453,Around the Horn,56.3400
+180,TransitProtection,10454,La maison d'Asie,50.6850
+181,TransitProtection,10455,Wartian Herkku,95.1125
+182,TransitProtection,10456,Königlich Essen,52.0300
+183,TransitProtection,10457,Königlich Essen,52.8925
+184,TransitProtection,10458,Suprêmes délices,86.7650
+185,TransitProtection,10459,Victuailles en stock,56.2725
+186,TransitProtection,10460,Folk och fä HB,54.0675
+187,TransitProtection,10461,LILA-Supermercado,87.1525
+188,TransitProtection,10462,Consolidated Holdings,51.5425
+189,TransitProtection,10463,Suprêmes délices,53.6950
+190,TransitProtection,10464,Furia Bacalhau e Frutos do Mar,72.2500
+191,TransitProtection,10465,Vaffeljernet,86.2600
+192,TransitProtection,10466,Comércio Mineiro,52.9825
+193,TransitProtection,10467,Magazzini Alimentari Riuniti,51.2325
+194,TransitProtection,10468,Königlich Essen,61.0300
+195,TransitProtection,10470,Bon app',66.1400
+196,TransitProtection,10471,B's Beverages,61.3975
+197,TransitProtection,10472,Seven Seas Imports,51.0500
+198,TransitProtection,10473,Island Trading,54.0925
+199,TransitProtection,10474,Pericles Comidas clásicas,70.8725
+200,TransitProtection,10475,Suprêmes délices,67.1300
+201,TransitProtection,10476,HILARION-Abastos,51.1025
+202,TransitProtection,10477,Princesa Isabel Vinhos,53.2550
+203,TransitProtection,10478,Victuailles en stock,51.2025
+204,TransitProtection,10480,Folies gourmandes,50.3375
+205,TransitProtection,10481,Ricardo Adocicados,66.0825
+206,TransitProtection,10484,B's Beverages,51.7200
+207,TransitProtection,10485,LINO-Delicateses,66.1125
+208,TransitProtection,10486,HILARION-Abastos,57.6325
+209,TransitProtection,10487,Queen Cozinha,67.7675
+210,TransitProtection,10488,Frankenversand,51.2325
+211,TransitProtection,10489,Piccolo und mehr,51.3225
+212,TransitProtection,10490,HILARION-Abastos,102.5475
+213,TransitProtection,10491,Furia Bacalhau e Frutos do Mar,54.2400
+214,TransitProtection,10492,Bottom-Dollar Markets,65.7225
+215,TransitProtection,10493,La maison d'Asie,52.6600
+216,TransitProtection,10494,Comércio Mineiro,66.4975
+217,TransitProtection,10495,Laughing Bacchus Wine Cellars,51.1625
+218,TransitProtection,10496,Tradiçao Hipermercados,61.6925
+219,TransitProtection,10497,Lehmanns Marktstand,59.0525
+220,TransitProtection,10498,HILARION-Abastos,57.4375
+221,TransitProtection,10499,LILA-Supermercado,75.5050
+222,TransitProtection,10500,La maison d'Asie,60.6700
+223,TransitProtection,10501,Blauer See Delikatessen,52.2125
+224,TransitProtection,10502,Pericles Comidas clásicas,67.3300
+225,TransitProtection,10503,Hungry Owl All-Night Grocers,54.1850
+226,TransitProtection,10505,Mère Paillarde,51.7825
+227,TransitProtection,10506,Königlich Essen,55.2975
+228,TransitProtection,10507,Antonio Moreno Taquería,61.8625
+229,TransitProtection,10508,Ottilies Käseladen,51.2475
+230,TransitProtection,10509,Blauer See Delikatessen,50.0375
+231,TransitProtection,10511,Bon app',137.6600
+232,TransitProtection,10512,Familia Arquibaldo,50.8825
+233,TransitProtection,10513,Die Wandernde Kuh,76.4125
+234,TransitProtection,10514,Ernst Handel,247.4875
+235,TransitProtection,10515,QUICK-Stop,101.1175
+236,TransitProtection,10516,Hungry Owl All-Night Grocers,65.6950
+237,TransitProtection,10517,North/South,58.0175
+238,TransitProtection,10518,Tortuga Restaurante,104.5375
+239,TransitProtection,10519,Chop-suey Chinese,72.9400
+240,TransitProtection,10520,Santé Gourmet,53.3425
+241,TransitProtection,10521,Cactus Comidas para llevar,54.3050
+242,TransitProtection,10522,Lehmanns Marktstand,61.3325
+243,TransitProtection,10523,Seven Seas Imports,69.4075
+244,TransitProtection,10524,Berglunds snabbköp,111.1975
+245,TransitProtection,10525,Bon app',52.7650
+246,TransitProtection,10526,Wartian Herkku,64.6475
+247,TransitProtection,10527,QUICK-Stop,60.4750
+248,TransitProtection,10529,Maison Dewey,66.6725
+249,TransitProtection,10530,Piccolo und mehr,134.8050
+250,TransitProtection,10531,Océano Atlántico Ltda.,52.0300
+251,TransitProtection,10532,Eastern Connection,68.6150
+252,TransitProtection,10533,Folk och fä HB,97.0100
+253,TransitProtection,10534,Lehmanns Marktstand,56.9850
+254,TransitProtection,10535,Antonio Moreno Taquería,53.9100
+255,TransitProtection,10536,Lehmanns Marktstand,64.7200
+256,TransitProtection,10537,Richter Supermarkt,69.7125
+257,TransitProtection,10538,B's Beverages,51.2175
+258,TransitProtection,10539,B's Beverages,53.0900
+259,TransitProtection,10540,QUICK-Stop,301.9100
+260,TransitProtection,10541,Hanari Carnes,67.1625
+261,TransitProtection,10542,Königlich Essen,52.7375
+262,TransitProtection,10543,LILA-Supermercado,62.0425
+263,TransitProtection,10546,Victuailles en stock,98.6800
+264,TransitProtection,10547,Seven Seas Imports,94.6075
+265,TransitProtection,10548,Toms Spezialitäten,50.3575
+266,TransitProtection,10549,QUICK-Stop,92.8100
+267,TransitProtection,10550,Godos Cocina Típica,51.0800
+268,TransitProtection,10551,Furia Bacalhau e Frutos do Mar,68.2375
+269,TransitProtection,10552,HILARION-Abastos,70.8050
+270,TransitProtection,10553,Wartian Herkku,87.3725
+271,TransitProtection,10554,Ottilies Käseladen,80.2425
+272,TransitProtection,10556,Simons bistro,52.4500
+273,TransitProtection,10557,Lehmanns Marktstand,74.1800
+274,TransitProtection,10558,Around the Horn,68.2425
+275,TransitProtection,10559,Blondel père et fils,52.0125
+276,TransitProtection,10560,Frankenversand,59.1625
+277,TransitProtection,10561,Folk och fä HB,110.5525
+278,TransitProtection,10562,Reggiani Caseifici,55.7375
+279,TransitProtection,10563,Ricardo Adocicados,65.1075
+280,TransitProtection,10565,Mère Paillarde,51.7875
+281,TransitProtection,10566,Blondel père et fils,72.1000
+282,TransitProtection,10567,Hungry Owl All-Night Grocers,58.4925
+283,TransitProtection,10568,Galería del gastronómo,51.6350
+284,TransitProtection,10570,Mère Paillarde,97.2475
+285,TransitProtection,10571,Ernst Handel,56.5150
+286,TransitProtection,10572,Berglunds snabbköp,79.1075
+287,TransitProtection,10573,Antonio Moreno Taquería,71.2100
+288,TransitProtection,10575,Morgenstern Gesundkost,81.8350
+289,TransitProtection,10576,Tortuga Restaurante,54.6400
+290,TransitProtection,10578,B's Beverages,57.4000
+291,TransitProtection,10580,Ottilies Käseladen,68.9725
+292,TransitProtection,10581,Familia Arquibaldo,50.7525
+293,TransitProtection,10582,Blauer See Delikatessen,56.9275
+294,TransitProtection,10583,Wartian Herkku,51.8200
+295,TransitProtection,10584,Blondel père et fils,64.7850
+296,TransitProtection,10585,Wellington Importadora,53.3525
+297,TransitProtection,10586,Reggiani Caseifici,50.1200
+298,TransitProtection,10587,Que Delícia,65.6300
+299,TransitProtection,10588,QUICK-Stop,98.6675
+300,TransitProtection,10590,Mère Paillarde,61.1925
+301,TransitProtection,10591,Vaffeljernet,63.9800
+302,TransitProtection,10592,Lehmanns Marktstand,58.0250
+303,TransitProtection,10593,Lehmanns Marktstand,93.5500
+304,TransitProtection,10595,Ernst Handel,74.1950
+305,TransitProtection,10597,Piccolo und mehr,58.7800
+306,TransitProtection,10599,B's Beverages,57.4950
+307,TransitProtection,10601,HILARION-Abastos,64.5750
+308,TransitProtection,10602,Vaffeljernet,50.7300
+309,TransitProtection,10604,Furia Bacalhau e Frutos do Mar,51.8650
+310,TransitProtection,10605,Mère Paillarde,144.7825
+311,TransitProtection,10606,Tradiçao Hipermercados,69.8500
+312,TransitProtection,10608,Toms Spezialitäten,56.9475
+313,TransitProtection,10609,Du monde entier,50.4625
+314,TransitProtection,10610,La maison d'Asie,56.6950
+315,TransitProtection,10611,Wolski Zajazd,70.1625
+316,TransitProtection,10613,HILARION-Abastos,52.0275
+317,TransitProtection,10614,Blauer See Delikatessen,50.4825
+318,TransitProtection,10615,Wilman Kala,50.1875
+319,TransitProtection,10618,Mère Paillarde,88.6700
+320,TransitProtection,10619,Mère Paillarde,72.7625
+321,TransitProtection,10620,Laughing Bacchus Wine Cellars,50.2350
+322,TransitProtection,10621,Island Trading,55.9325
+323,TransitProtection,10622,Ricardo Adocicados,62.7425
+324,TransitProtection,10623,Frankenversand,74.2950
+325,TransitProtection,10625,Ana Trujillo Emparedados y helados,60.9750
+326,TransitProtection,10626,Berglunds snabbköp,84.6725
+327,TransitProtection,10628,Blondel père et fils,57.5900
+328,TransitProtection,10629,Godos Cocina Típica,71.3650
+329,TransitProtection,10630,Königlich Essen,58.0875
+330,TransitProtection,10631,La maison d'Asie,50.2175
+331,TransitProtection,10632,Die Wandernde Kuh,60.3450
+332,TransitProtection,10633,Ernst Handel,169.4750
+333,TransitProtection,10634,Folies gourmandes,171.8450
+334,TransitProtection,10635,Magazzini Alimentari Riuniti,61.8650
+335,TransitProtection,10636,Wartian Herkku,50.2875
+336,TransitProtection,10637,Queen Cozinha,100.3225
+337,TransitProtection,10638,LINO-Delicateses,89.6100
+338,TransitProtection,10639,Santé Gourmet,59.6600
+339,TransitProtection,10640,Die Wandernde Kuh,55.8875
+340,TransitProtection,10641,HILARION-Abastos,94.9025
+341,TransitProtection,10642,Simons bistro,60.4725
+342,TransitProtection,10643,Alfreds Futterkiste,57.3650
+343,TransitProtection,10644,Wellington Importadora,50.0350
+344,TransitProtection,10645,Hanari Carnes,53.1025
+345,TransitProtection,10646,Hungry Owl All-Night Grocers,85.5825
+346,TransitProtection,10647,Que Delícia,61.3850
+347,TransitProtection,10648,Ricardo Adocicados,53.5625
+348,TransitProtection,10649,Maison Dewey,51.5500
+349,TransitProtection,10650,Familia Arquibaldo,94.2025
+350,TransitProtection,10651,Die Wandernde Kuh,55.1500
+351,TransitProtection,10652,Gourmet Lanchonetes,51.7850
+352,TransitProtection,10653,Frankenversand,73.3125
+353,TransitProtection,10654,Berglunds snabbköp,63.8150
+354,TransitProtection,10655,Reggiani Caseifici,51.1025
+355,TransitProtection,10658,QUICK-Stop,141.0375
+356,TransitProtection,10659,Queen Cozinha,76.4525
+357,TransitProtection,10661,Hungry Owl All-Night Grocers,54.3875
+358,TransitProtection,10663,Bon app',78.2875
+359,TransitProtection,10664,Furia Bacalhau e Frutos do Mar,50.3175
+360,TransitProtection,10666,Richter Supermarkt,108.1050
+361,TransitProtection,10667,Ernst Handel,69.5225
+362,TransitProtection,10668,Die Wandernde Kuh,61.8050
+363,TransitProtection,10669,Simons bistro,56.0975
+364,TransitProtection,10670,Frankenversand,100.8700
+365,TransitProtection,10671,France restauration,57.5850
+366,TransitProtection,10672,Berglunds snabbköp,73.9375
+367,TransitProtection,10673,Wilman Kala,55.6900
+368,TransitProtection,10674,Island Trading,50.2250
+369,TransitProtection,10675,Frankenversand,57.9625
+370,TransitProtection,10676,Tortuga Restaurante,50.5025
+371,TransitProtection,10677,Antonio Moreno Taquería,51.0075
+372,TransitProtection,10679,Blondel père et fils,56.9850
+373,TransitProtection,10682,Antonio Moreno Taquería,59.0325
+374,TransitProtection,10683,Du monde entier,51.1000
+375,TransitProtection,10684,Ottilies Käseladen,86.4075
+376,TransitProtection,10685,Gourmet Lanchonetes,58.4375
+377,TransitProtection,10686,Piccolo und mehr,74.1250
+378,TransitProtection,10687,Hungry Owl All-Night Grocers,124.1075
+379,TransitProtection,10688,Vaffeljernet,124.7725
+380,TransitProtection,10689,Berglunds snabbköp,53.3550
+381,TransitProtection,10690,Hanari Carnes,53.9500
+382,TransitProtection,10691,QUICK-Stop,252.5125
+383,TransitProtection,10692,Alfred's Futterkiste,65.2550
+384,TransitProtection,10694,QUICK-Stop,149.5900
+385,TransitProtection,10695,Wilman Kala,54.1800
+386,TransitProtection,10697,LINO-Delicateses,61.3800
+387,TransitProtection,10698,Ernst Handel,118.1175
+388,TransitProtection,10699,Morgenstern Gesundkost,50.1450
+389,TransitProtection,10701,Hungry Owl All-Night Grocers,105.0775
+390,TransitProtection,10702,Alfred's Futterkiste,55.9850
+391,TransitProtection,10703,Folk och fä HB,88.0750
+392,TransitProtection,10704,Queen Cozinha,51.1950
+393,TransitProtection,10705,HILARION-Abastos,50.8800
+394,TransitProtection,10707,Around the Horn,55.4350
+395,TransitProtection,10709,Gourmet Lanchonetes,102.7000
+396,TransitProtection,10710,Franchi S.p.A.,51.2450
+397,TransitProtection,10712,Hungry Owl All-Night Grocers,72.4825
+398,TransitProtection,10715,Bon app',65.8000
+399,TransitProtection,10716,Rancho grande,55.6425
+400,TransitProtection,10717,Frankenversand,64.8125
+401,TransitProtection,10718,Königlich Essen,92.7200
+402,TransitProtection,10720,Que Delícia,52.3825
+403,TransitProtection,10721,QUICK-Stop,62.2300
+404,TransitProtection,10724,Mère Paillarde,64.4375
+405,TransitProtection,10725,Familia Arquibaldo,52.7075
+406,TransitProtection,10726,Eastern Connection,54.1400
+407,TransitProtection,10727,Reggiani Caseifici,72.4750
+408,TransitProtection,10728,Queen Cozinha,64.5825
+409,TransitProtection,10729,LINO-Delicateses,85.2650
+410,TransitProtection,10730,Bon app',55.0300
+411,TransitProtection,10731,Chop-suey Chinese,74.1625
+412,TransitProtection,10732,Bon app',54.2425
+413,TransitProtection,10733,Berglunds snabbköp,77.5275
+414,TransitProtection,10734,Gourmet Lanchonetes,50.4075
+415,TransitProtection,10736,Hungry Owl All-Night Grocers,61.0250
+416,TransitProtection,10737,Vins et alcools Chevalier,51.9475
+417,TransitProtection,10738,Spécialités du monde,50.7275
+418,TransitProtection,10739,Vins et alcools Chevalier,52.7700
+419,TransitProtection,10741,Around the Horn,52.7400
+420,TransitProtection,10742,Bottom-Dollar Markets,110.9325
+421,TransitProtection,10743,Around the Horn,55.9300
+422,TransitProtection,10744,Vaffeljernet,67.2975
+423,TransitProtection,10745,QUICK-Stop,50.8800
+424,TransitProtection,10746,Chop-suey Chinese,57.8575
+425,TransitProtection,10747,Piccolo und mehr,79.3325
+426,TransitProtection,10749,Island Trading,65.3825
+427,TransitProtection,10750,Wartian Herkku,69.8250
+428,TransitProtection,10751,Richter Supermarkt,82.6975
+429,TransitProtection,10752,North/South,50.3475
+430,TransitProtection,10753,Franchi S.p.A.,51.9250
+431,TransitProtection,10754,Magazzini Alimentari Riuniti,50.5950
+432,TransitProtection,10755,Bon app',54.1775
+433,TransitProtection,10758,Richter Supermarkt,84.5425
+434,TransitProtection,10759,Ana Trujillo Emparedados y helados,52.9975
+435,TransitProtection,10760,Maison Dewey,88.9100
+436,TransitProtection,10762,Folk och fä HB,132.1850
+437,TransitProtection,10763,Folies gourmandes,59.3375
+438,TransitProtection,10764,Ernst Handel,86.3625
+439,TransitProtection,10765,QUICK-Stop,60.6850
+440,TransitProtection,10766,Ottilies Käseladen,89.3875
+441,TransitProtection,10767,Suprêmes délices,50.3975
+442,TransitProtection,10768,Around the Horn,86.5800
+443,TransitProtection,10769,Vaffeljernet,66.2650
+444,TransitProtection,10770,Hanari Carnes,51.3300
+445,TransitProtection,10771,Ernst Handel,52.7975
+446,TransitProtection,10772,Lehmanns Marktstand,72.8200
+447,TransitProtection,10773,Ernst Handel,74.1075
+448,TransitProtection,10774,Folk och fä HB,62.0500
+449,TransitProtection,10776,Ernst Handel,137.8825
+450,TransitProtection,10777,Gourmet Lanchonetes,50.7525
+451,TransitProtection,10778,Berglunds snabbköp,51.6975
+452,TransitProtection,10779,Morgenstern Gesundkost,64.5325
+453,TransitProtection,10780,LILA-Supermercado,60.5325
+454,TransitProtection,10781,Wartian Herkku,68.2900
+455,TransitProtection,10782,Cactus Comidas para llevar,50.2750
+456,TransitProtection,10783,Hanari Carnes,81.2450
+457,TransitProtection,10784,Magazzini Alimentari Riuniti,67.5225
+458,TransitProtection,10785,GROSELLA-Restaurante,50.3775
+459,TransitProtection,10786,Queen Cozinha,77.7175
+460,TransitProtection,10787,La maison d'Asie,112.4825
+461,TransitProtection,10788,QUICK-Stop,60.6750
+462,TransitProtection,10789,Folies gourmandes,75.1500
+463,TransitProtection,10790,Gourmet Lanchonetes,57.0575
+464,TransitProtection,10791,Frankenversand,54.2125
+465,TransitProtection,10792,Wolski Zajazd,55.9475
+466,TransitProtection,10793,Around the Horn,51.1300
+467,TransitProtection,10794,Que Delícia,55.3725
+468,TransitProtection,10795,Ernst Handel,81.6650
+469,TransitProtection,10796,HILARION-Abastos,56.6300
+470,TransitProtection,10797,Drachenblut Delikatessen,58.3375
+471,TransitProtection,10798,Island Trading,50.5825
+472,TransitProtection,10799,Königlich Essen,57.6900
+473,TransitProtection,10800,Seven Seas Imports,84.3600
+474,TransitProtection,10801,Bólido Comidas preparadas,74.2725
+475,TransitProtection,10802,Simons bistro,114.3150
+476,TransitProtection,10803,Wellington Importadora,63.8075
+477,TransitProtection,10804,Seven Seas Imports,56.8325
+478,TransitProtection,10806,Victuailles en stock,55.5275
+479,TransitProtection,10807,Franchi S.p.A.,50.3400
+480,TransitProtection,10809,Wellington Importadora,51.2175
+481,TransitProtection,10810,Laughing Bacchus Wine Cellars,51.0825
+482,TransitProtection,10811,LINO-Delicateses,57.8050
+483,TransitProtection,10812,Reggiani Caseifici,64.9450
+484,TransitProtection,10813,Ricardo Adocicados,61.8450
+485,TransitProtection,10814,Victuailles en stock,82.7350
+486,TransitProtection,10817,Königlich Essen,126.5175
+487,TransitProtection,10818,Magazzini Alimentari Riuniti,66.3700
+488,TransitProtection,10819,Cactus Comidas para llevar,54.9400
+489,TransitProtection,10823,LILA-Supermercado,90.9925
+490,TransitProtection,10824,Folk och fä HB,50.3075
+491,TransitProtection,10825,Drachenblut Delikatessen,69.8125
+492,TransitProtection,10826,Blondel père et fils,51.7725
+493,TransitProtection,10827,Bon app',65.8850
+494,TransitProtection,10828,Rancho grande,72.7125
+495,TransitProtection,10829,Island Trading,88.6800
+496,TransitProtection,10830,Tradiçao Hipermercados,70.4575
+497,TransitProtection,10831,Santé Gourmet,68.0475
+498,TransitProtection,10832,La maison d'Asie,60.8150
+499,TransitProtection,10833,Ottilies Käseladen,67.8725
+500,TransitProtection,10834,Tradiçao Hipermercados,57.4450
+501,TransitProtection,10835,Alfred's Futterkiste,67.3825
+502,TransitProtection,10836,Ernst Handel,152.9700
+503,TransitProtection,10837,Berglunds snabbköp,53.3300
+504,TransitProtection,10838,LINO-Delicateses,64.8200
+505,TransitProtection,10839,Tradiçao Hipermercados,58.8575
+506,TransitProtection,10840,LINO-Delicateses,50.6775
+507,TransitProtection,10841,Suprêmes délices,156.0750
+508,TransitProtection,10842,Tortuga Restaurante,63.6050
+509,TransitProtection,10843,Victuailles en stock,52.3150
+510,TransitProtection,10844,Piccolo und mehr,56.3050
+511,TransitProtection,10845,QUICK-Stop,103.2450
+512,TransitProtection,10846,Suprêmes délices,64.1150
+513,TransitProtection,10848,Consolidated Holdings,59.5600
+514,TransitProtection,10849,Königlich Essen,50.1400
+515,TransitProtection,10850,Victuailles en stock,62.2975
+516,TransitProtection,10851,Ricardo Adocicados,90.1375
+517,TransitProtection,10853,Blauer See Delikatessen,63.4575
+518,TransitProtection,10854,Ernst Handel,75.0550
+519,TransitProtection,10856,Antonio Moreno Taquería,64.6075
+520,TransitProtection,10857,Berglunds snabbköp,97.2125
+521,TransitProtection,10858,La corne d'abondance,63.1275
+522,TransitProtection,10859,Frankenversand,69.0250
+523,TransitProtection,10860,France restauration,54.8150
+524,TransitProtection,10862,Lehmanns Marktstand,63.3075
+525,TransitProtection,10863,HILARION-Abastos,57.5650
+526,TransitProtection,10864,Around the Horn,50.7600
+527,TransitProtection,10865,QUICK-Stop,137.0350
+528,TransitProtection,10866,Berglunds snabbköp,77.2775
+529,TransitProtection,10868,Queen Cozinha,97.8175
+530,TransitProtection,10869,Seven Seas Imports,85.8200
+531,TransitProtection,10870,Wolski Zajazd,53.0100
+532,TransitProtection,10871,Bon app',78.0675
+533,TransitProtection,10872,Godos Cocina Típica,93.8300
+534,TransitProtection,10873,Wilman Kala,50.2050
+535,TransitProtection,10874,Godos Cocina Típica,54.8950
+536,TransitProtection,10875,Berglunds snabbköp,58.0925
+537,TransitProtection,10876,Bon app',65.1050
+538,TransitProtection,10877,Ricardo Adocicados,59.5150
+539,TransitProtection,10878,QUICK-Stop,61.6725
+540,TransitProtection,10879,Wilman Kala,52.1250
+541,TransitProtection,10880,Folk och fä HB,72.0025
+542,TransitProtection,10881,Cactus Comidas para llevar,50.7100
+543,TransitProtection,10885,Suprêmes délices,51.4100
+544,TransitProtection,10886,Hanari Carnes,51.2475
+545,TransitProtection,10887,Galería del gastronómo,50.3125
+546,TransitProtection,10888,Godos Cocina Típica,62.9675
+547,TransitProtection,10890,Du monde entier,58.1900
+548,TransitProtection,10891,Lehmanns Marktstand,55.0925
+549,TransitProtection,10892,Maison Dewey,80.0675
+550,TransitProtection,10893,Königlich Essen,69.4450
+551,TransitProtection,10895,Ernst Handel,90.6875
+552,TransitProtection,10896,Maison Dewey,58.1125
+553,TransitProtection,10897,Hungry Owl All-Night Grocers,200.8850
+554,TransitProtection,10898,Océano Atlántico Ltda.,50.3175
+555,TransitProtection,10899,LILA-Supermercado,50.3025
+556,TransitProtection,10900,Wellington Importadora,50.4150
+557,TransitProtection,10901,HILARION-Abastos,65.5225
+558,TransitProtection,10902,Folk och fä HB,61.0375
+559,TransitProtection,10903,Hanari Carnes,59.1775
+560,TransitProtection,10905,Wellington Importadora,53.4300
+561,TransitProtection,10906,Wolski Zajazd,56.5725
+562,TransitProtection,10907,Spécialités du monde,52.2975
+563,TransitProtection,10908,Reggiani Caseifici,58.2400
+564,TransitProtection,10909,Santé Gourmet,63.2625
+565,TransitProtection,10910,Wilman Kala,59.5275
+566,TransitProtection,10911,Godos Cocina Típica,59.5475
+567,TransitProtection,10912,Hungry Owl All-Night Grocers,195.2275
+568,TransitProtection,10913,Queen Cozinha,58.2625
+569,TransitProtection,10914,Queen Cozinha,55.2975
+570,TransitProtection,10915,Tortuga Restaurante,50.8775
+571,TransitProtection,10916,Rancho grande,65.9425
+572,TransitProtection,10917,Romero y tomillo,52.0725
+573,TransitProtection,10918,Bottom-Dollar Markets,62.2075
+574,TransitProtection,10919,LINO-Delicateses,54.9500
+575,TransitProtection,10920,Around the Horn,57.4025
+576,TransitProtection,10921,Vaffeljernet,94.1200
+577,TransitProtection,10922,Hanari Carnes,65.6850
+578,TransitProtection,10923,La maison d'Asie,67.0650
+579,TransitProtection,10924,Berglunds snabbköp,87.8800
+580,TransitProtection,10925,Hanari Carnes,50.5675
+581,TransitProtection,10926,Ana Trujillo Emparedados y helados,59.9800
+582,TransitProtection,10927,La corne d'abondance,54.9475
+583,TransitProtection,10928,Galería del gastronómo,50.3400
+584,TransitProtection,10929,Frankenversand,58.4825
+585,TransitProtection,10930,Suprêmes délices,53.8875
+586,TransitProtection,10931,Richter Supermarkt,53.4000
+587,TransitProtection,10932,Bon app',83.6600
+588,TransitProtection,10933,Island Trading,63.5375
+589,TransitProtection,10934,Lehmanns Marktstand,58.0025
+590,TransitProtection,10935,Wellington Importadora,61.8975
+591,TransitProtection,10937,Cactus Comidas para llevar,57.8775
+592,TransitProtection,10938,QUICK-Stop,57.9725
+593,TransitProtection,10939,Magazzini Alimentari Riuniti,69.0825
+594,TransitProtection,10940,Bon app',54.9425
+595,TransitProtection,10942,Reggiani Caseifici,54.4875
+596,TransitProtection,10943,B's Beverages,50.5425
+597,TransitProtection,10944,Bottom-Dollar Markets,63.2300
+598,TransitProtection,10945,Morgenstern Gesundkost,52.5550
+599,TransitProtection,10946,Vaffeljernet,56.8000
+600,TransitProtection,10947,B's Beverages,50.8150
+601,TransitProtection,10948,Godos Cocina Típica,55.8475
+602,TransitProtection,10949,Bottom-Dollar Markets,68.6100
+603,TransitProtection,10950,Magazzini Alimentari Riuniti,50.6250
+604,TransitProtection,10951,Richter Supermarkt,57.7125
+605,TransitProtection,10952,Alfred's Futterkiste,60.1050
+606,TransitProtection,10953,Around the Horn,55.9300
+607,TransitProtection,10954,LINO-Delicateses,56.9775
+608,TransitProtection,10955,Folk och fä HB,50.8150
+609,TransitProtection,10956,Blauer See Delikatessen,61.1625
+610,TransitProtection,10957,HILARION-Abastos,76.3400
+611,TransitProtection,10958,Océano Atlántico Ltda.,62.3900
+612,TransitProtection,10959,Gourmet Lanchonetes,51.2450
+613,TransitProtection,10960,HILARION-Abastos,50.5200
+614,TransitProtection,10961,Queen Cozinha,76.1175
+615,TransitProtection,10962,QUICK-Stop,118.9475
+616,TransitProtection,10963,Furia Bacalhau e Frutos do Mar,50.6750
+617,TransitProtection,10964,Spécialités du monde,71.8450
+618,TransitProtection,10966,Chop-suey Chinese,56.7975
+619,TransitProtection,10967,Toms Spezialitäten,65.5550
+620,TransitProtection,10968,Ernst Handel,68.6500
+621,TransitProtection,10969,Comércio Mineiro,50.0525
+622,TransitProtection,10970,Bólido Comidas preparadas,54.0400
+623,TransitProtection,10971,France restauration,80.4550
+624,TransitProtection,10972,La corne d'abondance,50.0050
+625,TransitProtection,10973,La corne d'abondance,53.7925
+626,TransitProtection,10975,Bottom-Dollar Markets,58.0675
+627,TransitProtection,10976,HILARION-Abastos,59.4925
+628,TransitProtection,10977,Folk och fä HB,102.1250
+629,TransitProtection,10978,Maison Dewey,58.2050
+630,TransitProtection,10979,Ernst Handel,138.2675
+631,TransitProtection,10980,Folk och fä HB,50.3150
+632,TransitProtection,10981,Hanari Carnes,98.3425
+633,TransitProtection,10982,Bottom-Dollar Markets,53.5025
+634,TransitProtection,10985,Hungry Owl All-Night Grocers,72.8775
+635,TransitProtection,10986,Océano Atlántico Ltda.,104.4650
+636,TransitProtection,10987,Eastern Connection,96.3700
+637,TransitProtection,10989,Que Delícia,58.6900
+638,TransitProtection,10990,Ernst Handel,79.4025
+639,TransitProtection,10991,QUICK-Stop,59.6275
+640,TransitProtection,10993,Folk och fä HB,52.2025
+641,TransitProtection,10994,Vaffeljernet,66.3825
+642,TransitProtection,10995,Pericles Comidas clásicas,61.5000
+643,TransitProtection,10996,QUICK-Stop,50.2800
+644,TransitProtection,10997,LILA-Supermercado,68.4775
+645,TransitProtection,10998,Wolski Zajazd,55.0775
+646,TransitProtection,10999,Ottilies Käseladen,74.0875
+647,TransitProtection,11001,Folk och fä HB,99.3250
+648,TransitProtection,11004,Maison Dewey,61.2100
+649,TransitProtection,11005,Wilman Kala,50.1875
+650,TransitProtection,11007,Princesa Isabel Vinhos,100.5600
+651,TransitProtection,11008,Ernst Handel,69.8650
+652,TransitProtection,11009,Godos Cocina Típica,64.7775
+653,TransitProtection,11010,Reggiani Caseifici,57.1775
+654,TransitProtection,11011,Alfred's Futterkiste,50.3025
+655,TransitProtection,11012,Frankenversand,110.7375
+656,TransitProtection,11013,Romero y tomillo,58.2475
+657,TransitProtection,11014,LINO-Delicateses,55.9000
+658,TransitProtection,11015,Santé Gourmet,51.1550
+659,TransitProtection,11016,Around the Horn,58.4500
+660,TransitProtection,11017,Ernst Handel,238.5650
+661,TransitProtection,11019,Rancho grande,50.7925
+662,TransitProtection,11020,Ottilies Käseladen,60.8250
+663,TransitProtection,11021,QUICK-Stop,124.2950
+664,TransitProtection,11022,Hanari Carnes,51.5675
+665,TransitProtection,11023,B's Beverages,80.9575
+666,TransitProtection,11024,Eastern Connection,68.5900
+667,TransitProtection,11025,Wartian Herkku,57.2925
+668,TransitProtection,11026,Franchi S.p.A.,61.7725
+669,TransitProtection,11027,Bottom-Dollar Markets,63.1300
+670,TransitProtection,11028,Königlich Essen,57.3975
+671,TransitProtection,11029,Chop-suey Chinese,61.9600
+672,TransitProtection,11033,Richter Supermarkt,71.1850
+673,TransitProtection,11035,Suprêmes délices,50.0425
+674,TransitProtection,11036,Drachenblut Delikatessen,87.3675
+675,TransitProtection,11037,Godos Cocina Típica,50.8000
+676,TransitProtection,11038,Suprêmes délices,57.3975
+677,TransitProtection,11039,LINO-Delicateses,66.2500
+678,TransitProtection,11041,Chop-suey Chinese,62.0550
+679,TransitProtection,11042,Comércio Mineiro,57.4975
+680,TransitProtection,11043,Spécialités du monde,52.2000
+681,TransitProtection,11044,Wolski Zajazd,52.1800
+682,TransitProtection,11045,Bottom-Dollar Markets,67.6450
+683,TransitProtection,11046,Die Wandernde Kuh,67.9100
+684,TransitProtection,11047,Eastern Connection,61.6550
+685,TransitProtection,11048,Bottom-Dollar Markets,56.0300
+686,TransitProtection,11049,Gourmet Lanchonetes,52.0850
+687,TransitProtection,11050,Folk och fä HB,64.8525
+688,TransitProtection,11051,La maison d'Asie,50.6975
+689,TransitProtection,11052,Hanari Carnes,66.8150
+690,TransitProtection,11053,Piccolo und mehr,63.2625
+691,TransitProtection,11054,Cactus Comidas para llevar,50.0825
+692,TransitProtection,11055,HILARION-Abastos,80.2300
+693,TransitProtection,11056,Eastern Connection,119.7400
+694,TransitProtection,11057,North/South,51.0325
+695,TransitProtection,11058,Blauer See Delikatessen,57.7850
+696,TransitProtection,11059,Ricardo Adocicados,71.4500
+697,TransitProtection,11060,Franchi S.p.A.,52.7450
+698,TransitProtection,11062,Reggiani Caseifici,57.4825
+699,TransitProtection,11063,Hungry Owl All-Night Grocers,70.4325
+700,TransitProtection,11065,LILA-Supermercado,53.2275
+701,TransitProtection,11067,Drachenblut Delikatessen,51.9950
+702,TransitProtection,11068,Queen Cozinha,70.4375
+703,TransitProtection,11069,Tortuga Restaurante,53.9175
+704,TransitProtection,11070,Lehmanns Marktstand,84.0000
+705,TransitProtection,11071,LILA-Supermercado,50.2325
+706,TransitProtection,11072,Ernst Handel,114.6600
+707,TransitProtection,11073,Pericles Comidas clásicas,56.2375
+708,TransitProtection,11074,Simons bistro,54.6100
+709,TransitProtection,11075,Richter Supermarkt,51.5475
+710,TransitProtection,11076,Bon app',59.5700

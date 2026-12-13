@@ -1,0 +1,5 @@
+source,target,row_links
+##TempMarketingBuffer,Final_VendorMarketingReport,2
+Products,vw_VendorMarketingMetrics,63
+Table_VendorShelfSpace,##TempMarketingBuffer,2
+vw_VendorMarketingMetrics,Table_VendorShelfSpace,2

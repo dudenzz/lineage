@@ -1,0 +1,14 @@
+FinancialAuditID,ProductID,SupplierID,ProductName,CompanyName,InflatedUnitCost,StorageRiskIndex,VendorTierScore
+1,1,1,Chai,Exotic Liquids,33.2400,40.60,51.05
+2,4,2,Chef Anton's Cajun Seasoning,New Orleans Cajun Delights,37.9600,46.20,52.10
+3,6,3,Grandma's Boysenberry Spread,Grandma Kelly's Homestead,41.5000,73.00,53.15
+4,19,8,Teatime Chocolate Biscuits,"Specialty Biscuits, Ltd.",22.8560,35.00,58.40
+5,20,8,Sir Rodney's Marmalade,"Specialty Biscuits, Ltd.",107.5800,41.00,58.40
+6,34,16,Sasquatch Ale,Bigfoot Breweries,28.5200,69.40,66.80
+7,40,19,Boston Crab Meat,New England Seafood Cannery,33.7120,74.20,69.95
+8,41,19,Jack's New England Clam Chowder,New England Seafood Cannery,23.3870,59.00,69.95
+9,54,25,Tourtière,Ma Maison,20.7910,33.40,76.25
+10,55,25,Pâté chinois,Ma Maison,40.3200,71.00,76.25
+11,61,29,Sirop d'érable,Forêts d'érables,45.6300,70.20,80.45
+12,65,2,Louisiana Fiery Hot Pepper Sauce,New Orleans Cajun Delights,36.8390,55.40,52.10
+13,67,16,Laughing Lumberjack Lager,Bigfoot Breweries,28.5200,45.80,66.80

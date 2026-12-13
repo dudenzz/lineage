@@ -1,0 +1,53 @@
+RiskLogID,OriginalProductID,ProductName,ElasticityIndex,ObsolescenceScore
+1,1,Chai,27.77,18.57
+2,4,Chef Anton's Cajun Seasoning,34.98,20.04
+3,6,Grandma's Boysenberry Spread,40.52,24.02
+4,9,Mishi Kobe Niku,192.66,17.17
+5,10,Ikura,51.89,17.48
+6,11,Queso Cabrales,33.16,15.89
+7,12,Queso Manchego La Pastora,65.58,22.39
+8,13,Konbu,7.85,16.29
+9,14,Tofu,37.27,18.05
+10,15,Genen Shouyu,23.38,18.57
+11,16,Pavlova,26.80,17.17
+12,18,Carnarvon Tigers,116.22,18.92
+13,19,Teatime Chocolate Biscuits,12.83,16.48
+14,20,Sir Rodney's Marmalade,156.59,18.69
+15,22,Gustaf's Knäckebröd,33.16,23.32
+16,23,Tunnbröd,12.51,20.72
+17,24,Guaraná Fantástica,5.64,15.46
+18,25,NuNuCa Nuß-Nougat-Creme,20.80,21.78
+19,27,Schoggi Schokolade,77.42,19.66
+20,28,Rössle Sauerkraut,80.87,16.66
+21,33,Geitost,2.87,23.68
+22,34,Sasquatch Ale,20.80,23.64
+23,35,Steeleye Stout,27.77,15.46
+24,36,Inlagd Sill,29.55,23.68
+25,39,Chartreuse verte,27.77,21.31
+26,40,Boston Crab Meat,28.48,24.14
+27,41,Jack's New England Clam Chowder,13.56,22.33
+28,42,Singaporean Hokkien Fried Mee,20.80,16.66
+29,44,Gula Malacca,30.36,16.84
+30,46,Spegesild,17.42,22.87
+31,47,Zaanse koeken,13.32,18.19
+32,50,Valkoinen suklaa,24.69,21.02
+33,51,Manjimup Dried Apples,96.14,15.46
+34,52,Filo Mix,9.37,18.44
+35,54,Tourtière,10.07,15.68
+36,55,Pâté chinois,38.66,23.81
+37,56,Gnocchi di nonna Alice,65.58,15.68
+38,57,Ravioli Angelo,30.45,18.19
+39,58,Escargots de Bourgogne,19.52,20.79
+40,59,Raclette Courdavault,100.33,21.97
+41,60,Camembert Pierrot,57.70,15.22
+42,61,Sirop d'érable,47.11,23.72
+43,63,Vegie-spread,77.42,16.29
+44,64,Wimmers gute Semmelknödel,56.24,15.89
+45,65,Louisiana Fiery Hot Pepper Sauce,33.25,21.78
+46,67,Laughing Lumberjack Lager,20.80,19.94
+47,69,Gudbrandsdalsost,61.62,16.66
+48,71,Flotemysost,34.06,16.66
+49,73,Röd Kaviar,22.52,23.17
+50,75,Rhönbräu Klosterbier,10.54,24.22
+51,76,Lakkalikööri,27.77,20.39
+52,77,Original Frankfurter grüne Soße,19.10,17.63

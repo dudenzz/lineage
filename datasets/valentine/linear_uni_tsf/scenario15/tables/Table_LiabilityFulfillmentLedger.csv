@@ -1,0 +1,30 @@
+LedgerID,AuditContext,SourcePKID,EntityName,WeightedScore
+1,PendingLiability,11008,Ernst Handel,110.76
+2,PendingLiability,11019,Rancho grande,76.43
+3,PendingLiability,11039,LINO-Delicateses,104.25
+4,PendingLiability,11040,Great Lakes Food Market,83.48
+5,PendingLiability,11045,Bottom-Dollar Markets,106.76
+6,PendingLiability,11051,La maison d'Asie,76.26
+7,PendingLiability,11054,Cactus Comidas para llevar,75.15
+8,PendingLiability,11058,Blauer See Delikatessen,89.01
+9,PendingLiability,11059,Ricardo Adocicados,113.61
+10,PendingLiability,11061,Great Lakes Food Market,81.30
+11,PendingLiability,11062,Reggiani Caseifici,88.47
+12,PendingLiability,11065,LILA-Supermercado,80.81
+13,PendingLiability,11068,Queen Cozinha,111.79
+14,PendingLiability,11070,Lehmanns Marktstand,136.20
+15,PendingLiability,11071,LILA-Supermercado,75.42
+16,PendingLiability,11072,Ernst Handel,191.39
+17,PendingLiability,11073,Pericles Comidas clásicas,86.23
+18,PendingLiability,11074,Simons bistro,83.30
+19,PendingLiability,11075,Richter Supermarkt,77.79
+20,PendingLiability,11076,Bon app',92.23
+21,PendingLiability,11077,Rattlesnake Canyon Grocery,78.84
+22,ReplenishmentUrgency,8,Northwoods Cranberry Sauce,10.00
+23,ReplenishmentUrgency,21,Sir Rodney's Scones,19.00
+24,ReplenishmentUrgency,31,Gorgonzola Telino,46.00
+25,ReplenishmentUrgency,32,Mascarpone Fabioli,55.00
+26,ReplenishmentUrgency,45,Rogede sild,37.00
+27,ReplenishmentUrgency,66,Louisiana Hot Spiced Okra,46.00
+28,ReplenishmentUrgency,68,Scottish Longbreads,37.00
+29,ReplenishmentUrgency,74,Longlife Tofu,19.00

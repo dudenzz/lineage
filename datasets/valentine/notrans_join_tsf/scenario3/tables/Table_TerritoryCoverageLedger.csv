@@ -1,0 +1,12 @@
+CoverageAuditID,EmployeeID,TerritoryID,LastName,TerritoryDescription,RegionID
+1,8,19428,Callahan,Philadelphia                                      ,3
+2,8,44122,Callahan,Beachwood                                         ,3
+3,8,45839,Callahan,Findlay                                           ,3
+4,8,53404,Callahan,Racine                                            ,3
+5,9,03049,Dodsworth,Hollis                                            ,3
+6,9,03801,Dodsworth,Portsmouth                                        ,3
+7,9,48075,Dodsworth,Southfield                                        ,3
+8,9,48084,Dodsworth,Troy                                              ,3
+9,9,48304,Dodsworth,Bloomfield Hills                                  ,3
+10,9,55113,Dodsworth,Roseville                                         ,3
+11,9,55439,Dodsworth,Minneapolis                                       ,3

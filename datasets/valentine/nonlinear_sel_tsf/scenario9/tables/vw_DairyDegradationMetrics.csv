@@ -1,0 +1,4 @@
+ProductID,ProductName,CategoryID,UnitsInStock,StorageCostFactor,DegradationRiskIndex
+12,Queso Manchego La Pastora,4,86,107.00,36.51
+33,Geitost,4,112,141.00,38.43
+59,Raclette Courdavault,4,79,98.00,35.91

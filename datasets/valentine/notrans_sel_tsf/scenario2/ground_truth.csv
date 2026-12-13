@@ -1,0 +1,5 @@
+source,target,row_links
+##TempCategoryBuffer,Final_InventoryCategoryReport,3
+Categories,vw_CategoryMirror,8
+Table_Food_Categories,##TempCategoryBuffer,3
+vw_CategoryMirror,Table_Food_Categories,3

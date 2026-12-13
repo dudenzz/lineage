@@ -1,0 +1,4 @@
+source,target,row_links
+Orders,Table_SupplierStrategicValueLedger,227
+Products,Table_SupplierStrategicValueLedger,227
+Suppliers,Table_SupplierStrategicValueLedger,227

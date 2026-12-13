@@ -1,0 +1,5 @@
+source,target,row_links
+##TempCustomerBuffer,Final_EUMarketingRegistry,11
+Customers,vw_EuropeanCustomers,37
+Table_German_Customers,##TempCustomerBuffer,11
+vw_EuropeanCustomers,Table_German_Customers,11

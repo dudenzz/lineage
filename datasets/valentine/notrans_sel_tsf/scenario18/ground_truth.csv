@@ -1,0 +1,5 @@
+source,target,row_links
+##TempOwnerBuffer,Final_B2BCampaignRegistry,2
+Customers,vw_DecisionMakers,17
+Table_USA_Owners,##TempOwnerBuffer,2
+vw_DecisionMakers,Table_USA_Owners,2

@@ -1,0 +1,4 @@
+ReportID,TargetOrderID,CalculatedStrain,RequiredCubicSpace,FulfillmentStatus
+7,10776,71.81,213.00,Routed to Auto-Picker
+8,11017,70.51,193.00,Routed to Auto-Picker
+9,11030,69.08,173.00,Routed to Auto-Picker

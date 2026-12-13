@@ -1,0 +1,5 @@
+source,target,row_links
+##TempCapitalBuffer,Final_RestockFinancials,11
+Products,vw_PendingRestockMetrics,17
+Table_CriticalRestockCapital,##TempCapitalBuffer,11
+vw_PendingRestockMetrics,Table_CriticalRestockCapital,11

@@ -1,0 +1,3 @@
+source,target,row_links
+Categories,Table_StockReplenishmentLedger,23
+Products,Table_StockReplenishmentLedger,23

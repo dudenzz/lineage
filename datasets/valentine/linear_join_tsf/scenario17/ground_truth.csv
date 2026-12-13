@@ -1,0 +1,4 @@
+source,target,row_links
+Customers,Table_CustomerLoyaltyValuationLedger,136
+Employees,Table_CustomerLoyaltyValuationLedger,136
+Orders,Table_CustomerLoyaltyValuationLedger,136

@@ -1,0 +1,12 @@
+ReportID,CustomerID,DateLogged,DispatchStatus
+23,LINOD,1998-04-21,Awaiting Dispatch
+24,BOTTM,1998-04-23,Awaiting Dispatch
+25,RICAR,1998-04-29,Awaiting Dispatch
+26,REGGC,1998-04-30,Awaiting Dispatch
+27,QUEEN,1998-05-04,Awaiting Dispatch
+28,ERNSH,1998-05-05,Awaiting Dispatch
+29,PERIC,1998-05-05,Awaiting Dispatch
+30,SIMOB,1998-05-06,Awaiting Dispatch
+31,RICSU,1998-05-06,Awaiting Dispatch
+32,BONAP,1998-05-06,Awaiting Dispatch
+33,RATTC,1998-05-06,Awaiting Dispatch

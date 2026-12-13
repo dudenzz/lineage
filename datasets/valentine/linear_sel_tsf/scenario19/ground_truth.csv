@@ -1,0 +1,5 @@
+source,target,row_links
+##TempPricingBuffer,Final_RetailStrategyReport,7
+Products,vw_CatalogPricingStrategy,77
+Table_GrainsCatalogPricing,##TempPricingBuffer,7
+vw_CatalogPricingStrategy,Table_GrainsCatalogPricing,7

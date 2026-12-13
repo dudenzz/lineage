@@ -1,0 +1,3 @@
+source,target,row_links
+Products,Table_GlobalInventoryValue,69
+Suppliers,Table_GlobalInventoryValue,1

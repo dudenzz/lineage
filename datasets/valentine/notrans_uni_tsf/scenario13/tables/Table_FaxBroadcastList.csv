@@ -1,0 +1,121 @@
+BroadcastID,PartnerType,OriginalPartnerID,FaxNumber
+1,Customer,ALFKI,030-0076545
+2,Customer,ANATR,(5) 555-3745
+3,Customer,ANTON,
+4,Customer,AROUT,(171) 555-6750
+5,Customer,BERGS,0921-12 34 67
+6,Customer,BLAUS,0621-08924
+7,Customer,BLONP,88.60.15.32
+8,Customer,BOLID,(91) 555 91 99
+9,Customer,BONAP,91.24.45.41
+10,Customer,BOTTM,(604) 555-3745
+11,Customer,BSBEV,
+12,Customer,CACTU,(1) 135-4892
+13,Customer,CENTC,(5) 555-7293
+14,Customer,CHOPS,
+15,Customer,COMMI,
+16,Customer,CONSH,(171) 555-9199
+17,Customer,DRACD,0241-059428
+18,Customer,DUMON,40.67.89.89
+19,Customer,EASTC,(171) 555-3373
+20,Customer,ERNSH,7675-3426
+21,Customer,FAMIA,
+22,Customer,FISSA,(91) 555 55 93
+23,Customer,FOLIG,20.16.10.17
+24,Customer,FOLKO,
+25,Customer,FRANK,089-0877451
+26,Customer,FRANR,40.32.21.20
+27,Customer,FRANS,011-4988261
+28,Customer,FURIB,(1) 354-2535
+29,Customer,GALED,(93) 203 4561
+30,Customer,GODOS,
+31,Customer,GOURL,
+32,Customer,GREAL,
+33,Customer,GROSR,(2) 283-3397
+34,Customer,HANAR,(21) 555-8765
+35,Customer,HILAA,(5) 555-1948
+36,Customer,HUNGC,(503) 555-2376
+37,Customer,HUNGO,2967 3333
+38,Customer,ISLAT,
+39,Customer,KOENE,
+40,Customer,LACOR,30.59.85.11
+41,Customer,LAMAI,61.77.61.11
+42,Customer,LAUGB,(604) 555-7293
+43,Customer,LAZYK,(509) 555-6221
+44,Customer,LEHMS,069-0245874
+45,Customer,LETSS,
+46,Customer,LILAS,(9) 331-7256
+47,Customer,LINOD,(8) 34-93-93
+48,Customer,LONEP,(503) 555-9646
+49,Customer,MAGAA,035-640231
+50,Customer,MAISD,(02) 201 24 68
+51,Customer,MEREP,(514) 555-8055
+52,Customer,MORGK,
+53,Customer,NORTS,(171) 555-2530
+54,Customer,OCEAN,(1) 135-5535
+55,Customer,OLDWO,(907) 555-2880
+56,Customer,OTTIK,0221-0765721
+57,Customer,PARIS,(1) 42.34.22.77
+58,Customer,PERIC,(5) 545-3745
+59,Customer,PICCO,6562-9723
+60,Customer,PRINI,
+61,Customer,QUEDE,(21) 555-4545
+62,Customer,QUEEN,
+63,Customer,QUICK,
+64,Customer,RANCH,(1) 123-5556
+65,Customer,RATTC,(505) 555-3620
+66,Customer,REGGC,0522-556722
+67,Customer,RICAR,
+68,Customer,RICSU,
+69,Customer,ROMEY,(91) 745 6210
+70,Customer,SANTG,07-98 92 47
+71,Customer,SAVEA,
+72,Customer,SEVES,(171) 555-5646
+73,Customer,SIMOB,31 13 35 57
+74,Customer,SPECD,(1) 47.55.60.20
+75,Customer,SPLIR,(307) 555-6525
+76,Customer,SUPRD,(071) 23 67 22 21
+77,Customer,THEBI,
+78,Customer,THECR,(406) 555-8083
+79,Customer,TOMSP,0251-035695
+80,Customer,TORTU,
+81,Customer,TRADH,(11) 555-2168
+82,Customer,TRAIH,(206) 555-2174
+83,Customer,VAFFE,86 22 33 44
+84,Customer,VICTE,78.32.54.87
+85,Customer,VINET,26.47.15.11
+86,Customer,WANDK,0711-035428
+87,Customer,WARTH,981-443655
+88,Customer,WELLI,
+89,Customer,WHITC,(206) 555-4115
+90,Customer,WILMK,90-224 8858
+91,Customer,WOLZA,(26) 642-7012
+92,Supplier,1,
+93,Supplier,2,
+94,Supplier,3,(313) 555-3349
+95,Supplier,4,
+96,Supplier,5,
+97,Supplier,6,
+98,Supplier,7,(03) 444-6588
+99,Supplier,8,
+100,Supplier,9,031-987 65 91
+101,Supplier,10,
+102,Supplier,11,
+103,Supplier,12,
+104,Supplier,13,(04721) 8714
+105,Supplier,14,(0544) 60603
+106,Supplier,15,
+107,Supplier,16,
+108,Supplier,17,
+109,Supplier,18,(1) 03.83.00.62
+110,Supplier,19,(617) 555-3389
+111,Supplier,20,
+112,Supplier,21,43844115
+113,Supplier,22,(12345) 1210
+114,Supplier,23,
+115,Supplier,24,(02) 555-4873
+116,Supplier,25,
+117,Supplier,26,(089) 6547667
+118,Supplier,27,
+119,Supplier,28,38.76.98.58
+120,Supplier,29,(514) 555-2921

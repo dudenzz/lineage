@@ -1,0 +1,18 @@
+DiversityAuditID,SupplierID,CategoryID,ProductID,CompanyName,CategoryName,ProductName
+1,5,4,11,Cooperativa de Quesos 'Las Cabras',Dairy Products,Queso Cabrales
+2,5,4,12,Cooperativa de Quesos 'Las Cabras',Dairy Products,Queso Manchego La Pastora
+3,14,4,31,Formaggi Fortini s.r.l.,Dairy Products,Gorgonzola Telino
+4,14,4,32,Formaggi Fortini s.r.l.,Dairy Products,Mascarpone Fabioli
+5,15,4,33,Norske Meierier,Dairy Products,Geitost
+6,28,4,59,Gai pâturage,Dairy Products,Raclette Courdavault
+7,28,4,60,Gai pâturage,Dairy Products,Camembert Pierrot
+8,15,4,69,Norske Meierier,Dairy Products,Gudbrandsdalsost
+9,15,4,71,Norske Meierier,Dairy Products,Flotemysost
+10,14,4,72,Formaggi Fortini s.r.l.,Dairy Products,Mozzarella di Giovanni
+11,9,5,22,PB Knäckebröd AB,Grains/Cereals,Gustaf's Knäckebröd
+12,9,5,23,PB Knäckebröd AB,Grains/Cereals,Tunnbröd
+13,20,5,42,Leka Trading,Grains/Cereals,Singaporean Hokkien Fried Mee
+14,24,5,52,"G'day, Mate",Grains/Cereals,Filo Mix
+15,26,5,56,Pasta Buttini s.r.l.,Grains/Cereals,Gnocchi di nonna Alice
+16,26,5,57,Pasta Buttini s.r.l.,Grains/Cereals,Ravioli Angelo
+17,12,5,64,Plutzer Lebensmittelgroßmärkte AG,Grains/Cereals,Wimmers gute Semmelknödel

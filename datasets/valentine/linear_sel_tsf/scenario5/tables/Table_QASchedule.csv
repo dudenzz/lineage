@@ -1,0 +1,9 @@
+QAScheduleID,OriginalProductID,ProductName,ReorderLevel,TestingHours,CertificationCost
+1,3,Aniseed Syrup,25,14.50,101.00
+2,6,Grandma's Boysenberry Spread,25,14.50,102.50
+3,15,Genen Shouyu,5,4.50,101.55
+4,44,Gula Malacca,15,9.50,101.95
+5,61,Sirop d'érable,25,14.50,102.85
+6,63,Vegie-spread,5,4.50,104.39
+7,66,Louisiana Hot Spiced Okra,20,12.00,101.70
+8,77,Original Frankfurter grüne Soße,15,9.50,101.30

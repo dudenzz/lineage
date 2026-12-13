@@ -1,0 +1,24 @@
+LogisticsAuditID,OrderID,EmployeeID,ShipName,LastName,Title,ShipCity
+1,10289,7,B's Beverages,King,Sales Representative,London
+2,10364,1,Eastern Connection,Davolio,Sales Representative,London
+3,10377,1,Seven Seas Imports,Davolio,Sales Representative,London
+4,10400,1,Eastern Connection,Davolio,Sales Representative,London
+5,10484,3,B's Beverages,Leverling,Sales Representative,London
+6,10517,3,North/South,Leverling,Sales Representative,London
+7,10523,7,Seven Seas Imports,King,Sales Representative,London
+8,10532,7,Eastern Connection,King,Sales Representative,London
+9,10538,9,B's Beverages,Dodsworth,Sales Representative,London
+10,10539,6,B's Beverages,Suyama,Sales Representative,London
+11,10547,3,Seven Seas Imports,Leverling,Sales Representative,London
+12,10578,4,B's Beverages,Peacock,Sales Representative,London
+13,10599,6,B's Beverages,Suyama,Sales Representative,London
+14,10726,4,Eastern Connection,Peacock,Sales Representative,London
+15,10800,1,Seven Seas Imports,Davolio,Sales Representative,London
+16,10804,6,Seven Seas Imports,Suyama,Sales Representative,London
+17,10848,7,Consolidated Holdings,King,Sales Representative,London
+18,10943,4,B's Beverages,Peacock,Sales Representative,London
+19,10947,3,B's Beverages,Leverling,Sales Representative,London
+20,11023,1,B's Beverages,Davolio,Sales Representative,London
+21,11024,4,Eastern Connection,Peacock,Sales Representative,London
+22,11047,7,Eastern Connection,King,Sales Representative,London
+23,11057,3,North/South,Leverling,Sales Representative,London

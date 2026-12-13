@@ -1,0 +1,64 @@
+AuditID,AssetClass,SourcePKID,EntityName,CalculatedMetric
+1,ExpansionCapability,4,Tokyo Traders,450.0000
+2,ExpansionCapability,6,Mayumi's,475.0000
+3,ExpansionCapability,7,"Pavlova, Ltd.",487.5000
+4,ExpansionCapability,24,"G'day, Mate",700.0000
+5,RemoteHandling,10267,Frankenversand,67.5444
+6,RemoteHandling,10277,Morgenstern Gesundkost,52.6386
+7,RemoteHandling,10286,QUICK-Stop,71.2632
+8,RemoteHandling,10340,Bon app',59.9358
+9,RemoteHandling,10345,QUICK-Stop,74.8308
+10,RemoteHandling,10359,Seven Seas Imports,81.9174
+11,RemoteHandling,10360,Blondel père et fils,53.7060
+12,RemoteHandling,10361,QUICK-Stop,62.9706
+13,RemoteHandling,10384,Berglunds snabbköp,60.3552
+14,RemoteHandling,10396,Frankenversand,54.3630
+15,RemoteHandling,10436,Blondel père et fils,58.1988
+16,RemoteHandling,10451,QUICK-Stop,64.0362
+17,RemoteHandling,10511,Bon app',93.1152
+18,RemoteHandling,10515,QUICK-Stop,66.8046
+19,RemoteHandling,10524,Berglunds snabbköp,74.0622
+20,RemoteHandling,10533,Folk och fä HB,63.8472
+21,RemoteHandling,10540,QUICK-Stop,211.3752
+22,RemoteHandling,10546,Victuailles en stock,65.0496
+23,RemoteHandling,10547,Seven Seas Imports,62.1174
+24,RemoteHandling,10549,QUICK-Stop,60.8232
+25,RemoteHandling,10554,Ottilies Käseladen,51.7746
+26,RemoteHandling,10561,Folk och fä HB,73.5978
+27,RemoteHandling,10575,Morgenstern Gesundkost,52.9212
+28,RemoteHandling,10588,QUICK-Stop,65.0406
+29,RemoteHandling,10593,Lehmanns Marktstand,61.3560
+30,RemoteHandling,10626,Berglunds snabbköp,54.9642
+31,RemoteHandling,10634,Folies gourmandes,117.7284
+32,RemoteHandling,10658,QUICK-Stop,95.5470
+33,RemoteHandling,10670,Frankenversand,66.6264
+34,RemoteHandling,10684,Ottilies Käseladen,56.2134
+35,RemoteHandling,10691,QUICK-Stop,175.8090
+36,RemoteHandling,10694,QUICK-Stop,101.7048
+37,RemoteHandling,10703,Folk och fä HB,57.4140
+38,RemoteHandling,10718,Königlich Essen,60.7584
+39,RemoteHandling,10762,Folk och fä HB,89.1732
+40,RemoteHandling,10766,Ottilies Käseladen,58.3590
+41,RemoteHandling,10768,Around the Horn,56.3376
+42,RemoteHandling,10787,La maison d'Asie,74.9874
+43,RemoteHandling,10800,Seven Seas Imports,54.7392
+44,RemoteHandling,10814,Victuailles en stock,53.5692
+45,RemoteHandling,10817,Königlich Essen,85.0926
+46,RemoteHandling,10829,Island Trading,57.8496
+47,RemoteHandling,10845,QUICK-Stop,68.3364
+48,RemoteHandling,10857,Berglunds snabbköp,63.9930
+49,RemoteHandling,10865,QUICK-Stop,92.6652
+50,RemoteHandling,10869,Seven Seas Imports,55.7904
+51,RemoteHandling,10924,Berglunds snabbköp,57.2736
+52,RemoteHandling,10932,Bon app',54.2352
+53,RemoteHandling,10962,QUICK-Stop,79.6422
+54,RemoteHandling,10971,France restauration,51.9276
+55,RemoteHandling,10977,Folk och fä HB,67.5300
+56,RemoteHandling,10987,Eastern Connection,63.3864
+57,RemoteHandling,11001,Folk och fä HB,65.5140
+58,RemoteHandling,11012,Frankenversand,73.7310
+59,RemoteHandling,11021,QUICK-Stop,83.4924
+60,RemoteHandling,11023,B's Beverages,52.2894
+61,RemoteHandling,11036,Drachenblut Delikatessen,56.9046
+62,RemoteHandling,11056,Eastern Connection,80.2128
+63,RemoteHandling,11070,Lehmanns Marktstand,54.4800

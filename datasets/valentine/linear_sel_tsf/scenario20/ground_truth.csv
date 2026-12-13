@@ -1,0 +1,5 @@
+source,target,row_links
+##TempLiquidationBuffer,Final_ClearanceStrategy,5
+Products,vw_OverstockLiquidation,23
+Table_BeverageLiquidation,##TempLiquidationBuffer,5
+vw_OverstockLiquidation,Table_BeverageLiquidation,5

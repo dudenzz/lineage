@@ -1,0 +1,13 @@
+ProcurementAuditID,ProductID,CategoryID,SupplierID,ProductName,CategoryName,AdjustedInventoryValue,SafetyLeadTimeIndex,VendorReliabilityWeight
+1,7,7,3,Uncle Bob's Organic Dried Pears,Produce,54.0000,27.50,44.50
+2,14,7,6,Tofu,Produce,45.2250,5.00,49.00
+3,28,7,12,Rössle Sauerkraut,Produce,74.2800,5.00,58.00
+4,74,7,4,Longlife Tofu,Produce,28.0000,16.25,46.00
+5,10,8,4,Ikura,Seafood,55.3000,5.00,46.00
+6,30,8,13,Nord-Ost Matjeshering,Seafood,48.6570,38.75,59.50
+7,36,8,17,Inlagd Sill,Seafood,39.7000,50.00,65.50
+8,37,8,17,Gravad lax,Seafood,48.8000,61.25,65.50
+9,40,8,19,Boston Crab Meat,Seafood,38.9200,72.50,68.50
+10,46,8,21,Spegesild,Seafood,30.6000,5.00,71.50
+11,58,8,27,Escargots de Bourgogne,Seafood,32.2250,50.00,80.50
+12,73,8,17,Röd Kaviar,Seafood,34.5000,16.25,65.50

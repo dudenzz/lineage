@@ -1,0 +1,5 @@
+source,target,row_links
+##TempShipperBuffer,Final_ShipperRegistryReport,2
+Shippers,vw_ShipperMirror,3
+Table_Active_Shippers,##TempShipperBuffer,2
+vw_ShipperMirror,Table_Active_Shippers,2

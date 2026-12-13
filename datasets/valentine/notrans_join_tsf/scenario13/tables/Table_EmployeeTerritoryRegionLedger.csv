@@ -1,0 +1,5 @@
+AssignmentID,EmployeeID,TerritoryID,RegionID,LastName,TerritoryDescription,RegionDescription
+1,8,19428,3,Callahan,Philadelphia                                      ,Northern                                          
+2,8,44122,3,Callahan,Beachwood                                         ,Northern                                          
+3,8,45839,3,Callahan,Findlay                                           ,Northern                                          
+4,8,53404,3,Callahan,Racine                                            ,Northern                                          

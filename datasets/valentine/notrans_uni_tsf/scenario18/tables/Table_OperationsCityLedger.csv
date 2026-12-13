@@ -1,0 +1,39 @@
+LedgerLineID,OperationType,EntityIdentifier,OperationCity
+1,SupplierNode,1,London
+2,SupplierNode,2,New Orleans
+3,SupplierNode,3,Ann Arbor
+4,SupplierNode,4,Tokyo
+5,SupplierNode,5,Oviedo
+6,SupplierNode,6,Osaka
+7,SupplierNode,7,Melbourne
+8,SupplierNode,8,Manchester
+9,SupplierNode,9,Göteborg
+10,SupplierNode,10,Sao Paulo
+11,SupplierNode,11,Berlin
+12,SupplierNode,12,Frankfurt
+13,SupplierNode,13,Cuxhaven
+14,SupplierNode,14,Ravenna
+15,SupplierNode,15,Sandvika
+16,SupplierNode,16,Bend
+17,SupplierNode,17,Stockholm
+18,SupplierNode,18,Paris
+19,SupplierNode,19,Boston
+20,SupplierNode,20,Singapore
+21,SupplierNode,21,Lyngby
+22,SupplierNode,22,Zaandam
+23,SupplierNode,23,Lappeenranta
+24,SupplierNode,24,Sydney
+25,SupplierNode,25,Montréal
+26,SupplierNode,26,Salerno
+27,SupplierNode,27,Montceau
+28,SupplierNode,28,Annecy
+29,SupplierNode,29,Ste-Hyacinthe
+30,EmployeeNode,1,Seattle
+31,EmployeeNode,2,Tacoma
+32,EmployeeNode,3,Kirkland
+33,EmployeeNode,4,Redmond
+34,EmployeeNode,5,London
+35,EmployeeNode,6,London
+36,EmployeeNode,7,London
+37,EmployeeNode,8,Seattle
+38,EmployeeNode,9,London

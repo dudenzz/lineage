@@ -1,0 +1,15 @@
+ShippingAuditID,OrderID,CustomerID,ShipperID,CompanyName,ShipperName,ShipCountry
+1,10259,CENTC,3,Centro comercial Moctezuma,Federal Shipping,Mexico
+2,10276,TORTU,3,Tortuga Restaurante,Federal Shipping,Mexico
+3,10293,TORTU,3,Tortuga Restaurante,Federal Shipping,Mexico
+4,10308,ANATR,3,Ana Trujillo Emparedados y helados,Federal Shipping,Mexico
+5,10319,TORTU,3,Tortuga Restaurante,Federal Shipping,Mexico
+6,10322,PERIC,3,Pericles Comidas clásicas,Federal Shipping,Mexico
+7,10354,PERIC,3,Pericles Comidas clásicas,Federal Shipping,Mexico
+8,10573,ANTON,3,Antonio Moreno Taquería,Federal Shipping,Mexico
+9,10576,TORTU,3,Tortuga Restaurante,Federal Shipping,Mexico
+10,10677,ANTON,3,Antonio Moreno Taquería,Federal Shipping,Mexico
+11,10759,ANATR,3,Ana Trujillo Emparedados y helados,Federal Shipping,Mexico
+12,10842,TORTU,3,Tortuga Restaurante,Federal Shipping,Mexico
+13,10926,ANATR,3,Ana Trujillo Emparedados y helados,Federal Shipping,Mexico
+14,10995,PERIC,3,Pericles Comidas clásicas,Federal Shipping,Mexico

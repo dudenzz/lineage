@@ -1,0 +1,5 @@
+source,target,row_links
+##TempOrderBuffer,Final_BrazilLogisticsAudit,12
+Orders,vw_HighFreightOrders,187
+Table_Brazil_HighFreight,##TempOrderBuffer,12
+vw_HighFreightOrders,Table_Brazil_HighFreight,12

@@ -1,0 +1,24 @@
+ReplenishmentAuditID,ProductID,CategoryID,ProductName,CategoryName,AdjustedUnitCost,SafetyBufferLevel,WarehouseStorageIndex
+1,1,1,Chai,Beverages,23.1900,23.50,45.35
+2,2,1,Chang,Beverages,24.2700,43.75,31.05
+3,34,1,Sasquatch Ale,Beverages,18.8700,30.25,92.15
+4,35,1,Steeleye Stout,Beverages,23.1900,30.25,33.00
+5,38,1,Côte de Blaye,Beverages,288.3300,30.25,31.05
+6,39,1,Chartreuse verte,Beverages,23.1900,16.75,64.85
+7,43,1,Ipoh Coffee,Beverages,53.4300,43.75,31.05
+8,67,1,Laughing Lumberjack Lager,Beverages,18.8700,23.50,53.80
+9,70,1,Outback Lager,Beverages,19.9500,50.50,29.75
+10,75,1,Rhönbräu Klosterbier,Beverages,12.1200,43.75,101.25
+11,76,1,Lakkalikööri,Beverages,23.1900,37.00,57.05
+12,11,4,Queso Cabrales,Dairy Products,26.4300,50.50,34.30
+13,12,4,Queso Manchego La Pastora,Dairy Products,44.7900,10.00,75.90
+14,31,4,Gorgonzola Telino,Dairy Products,17.2500,37.00,20.00
+15,32,4,Mascarpone Fabioli,Dairy Products,38.3100,43.75,25.85
+16,33,4,Geitost,Dairy Products,6.4500,37.00,92.80
+17,59,4,Raclette Courdavault,Dairy Products,63.1500,10.00,71.35
+18,60,4,Camembert Pierrot,Dairy Products,40.4700,10.00,32.35
+19,69,4,Gudbrandsdalsost,Dairy Products,42.6300,30.25,36.90
+20,71,4,Flotemysost,Dairy Products,26.9700,10.00,36.90
+21,72,4,Mozzarella di Giovanni,Dairy Products,41.3340,10.00,29.10
+22,54,6,Tourtière,Meat/Poultry,11.7960,23.50,33.65
+23,55,6,Pâté chinois,Meat/Poultry,29.6700,37.00,94.75

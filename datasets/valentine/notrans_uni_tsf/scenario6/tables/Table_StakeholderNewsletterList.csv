@@ -1,0 +1,121 @@
+StakeholderID,Category,OriginalID,ContactName,ContactTitle
+1,Customer,ALFKI,Maria Anders,Sales Representative
+2,Customer,ANATR,Ana Trujillo,Owner
+3,Customer,ANTON,Antonio Moreno,Owner
+4,Customer,AROUT,Thomas Hardy,Sales Representative
+5,Customer,BERGS,Christina Berglund,Order Administrator
+6,Customer,BLAUS,Hanna Moos,Sales Representative
+7,Customer,BLONP,Frédérique Citeaux,Marketing Manager
+8,Customer,BOLID,Martín Sommer,Owner
+9,Customer,BONAP,Laurence Lebihan,Owner
+10,Customer,BOTTM,Elizabeth Lincoln,Accounting Manager
+11,Customer,BSBEV,Victoria Ashworth,Sales Representative
+12,Customer,CACTU,Patricio Simpson,Sales Agent
+13,Customer,CENTC,Francisco Chang,Marketing Manager
+14,Customer,CHOPS,Yang Wang,Owner
+15,Customer,COMMI,Pedro Afonso,Sales Associate
+16,Customer,CONSH,Elizabeth Brown,Sales Representative
+17,Customer,DRACD,Sven Ottlieb,Order Administrator
+18,Customer,DUMON,Janine Labrune,Owner
+19,Customer,EASTC,Ann Devon,Sales Agent
+20,Customer,ERNSH,Roland Mendel,Sales Manager
+21,Customer,FAMIA,Aria Cruz,Marketing Assistant
+22,Customer,FISSA,Diego Roel,Accounting Manager
+23,Customer,FOLIG,Martine Rancé,Assistant Sales Agent
+24,Customer,FOLKO,Maria Larsson,Owner
+25,Customer,FRANK,Peter Franken,Marketing Manager
+26,Customer,FRANR,Carine Schmitt,Marketing Manager
+27,Customer,FRANS,Paolo Accorti,Sales Representative
+28,Customer,FURIB,Lino Rodriguez,Sales Manager
+29,Customer,GALED,Eduardo Saavedra,Marketing Manager
+30,Customer,GODOS,José Pedro Freyre,Sales Manager
+31,Customer,GOURL,André Fonseca,Sales Associate
+32,Customer,GREAL,Howard Snyder,Marketing Manager
+33,Customer,GROSR,Manuel Pereira,Owner
+34,Customer,HANAR,Mario Pontes,Accounting Manager
+35,Customer,HILAA,Carlos Hernández,Sales Representative
+36,Customer,HUNGC,Yoshi Latimer,Sales Representative
+37,Customer,HUNGO,Patricia McKenna,Sales Associate
+38,Customer,ISLAT,Helen Bennett,Marketing Manager
+39,Customer,KOENE,Philip Cramer,Sales Associate
+40,Customer,LACOR,Daniel Tonini,Sales Representative
+41,Customer,LAMAI,Annette Roulet,Sales Manager
+42,Customer,LAUGB,Yoshi Tannamuri,Marketing Assistant
+43,Customer,LAZYK,John Steel,Marketing Manager
+44,Customer,LEHMS,Renate Messner,Sales Representative
+45,Customer,LETSS,Jaime Yorres,Owner
+46,Customer,LILAS,Carlos González,Accounting Manager
+47,Customer,LINOD,Felipe Izquierdo,Owner
+48,Customer,LONEP,Fran Wilson,Sales Manager
+49,Customer,MAGAA,Giovanni Rovelli,Marketing Manager
+50,Customer,MAISD,Catherine Dewey,Sales Agent
+51,Customer,MEREP,Jean Fresnière,Marketing Assistant
+52,Customer,MORGK,Alexander Feuer,Marketing Assistant
+53,Customer,NORTS,Simon Crowther,Sales Associate
+54,Customer,OCEAN,Yvonne Moncada,Sales Agent
+55,Customer,OLDWO,Rene Phillips,Sales Representative
+56,Customer,OTTIK,Henriette Pfalzheim,Owner
+57,Customer,PARIS,Marie Bertrand,Owner
+58,Customer,PERIC,Guillermo Fernández,Sales Representative
+59,Customer,PICCO,Georg Pipps,Sales Manager
+60,Customer,PRINI,Isabel de Castro,Sales Representative
+61,Customer,QUEDE,Bernardo Batista,Accounting Manager
+62,Customer,QUEEN,Lúcia Carvalho,Marketing Assistant
+63,Customer,QUICK,Horst Kloss,Accounting Manager
+64,Customer,RANCH,Sergio Gutiérrez,Sales Representative
+65,Customer,RATTC,Paula Wilson,Assistant Sales Representative
+66,Customer,REGGC,Maurizio Moroni,Sales Associate
+67,Customer,RICAR,Janete Limeira,Assistant Sales Agent
+68,Customer,RICSU,Michael Holz,Sales Manager
+69,Customer,ROMEY,Alejandra Camino,Accounting Manager
+70,Customer,SANTG,Jonas Bergulfsen,Owner
+71,Customer,SAVEA,Jose Pavarotti,Sales Representative
+72,Customer,SEVES,Hari Kumar,Sales Manager
+73,Customer,SIMOB,Jytte Petersen,Owner
+74,Customer,SPECD,Dominique Perrier,Marketing Manager
+75,Customer,SPLIR,Art Braunschweiger,Sales Manager
+76,Customer,SUPRD,Pascale Cartrain,Accounting Manager
+77,Customer,THEBI,Liz Nixon,Marketing Manager
+78,Customer,THECR,Liu Wong,Marketing Assistant
+79,Customer,TOMSP,Karin Josephs,Marketing Manager
+80,Customer,TORTU,Miguel Angel Paolino,Owner
+81,Customer,TRADH,Anabela Domingues,Sales Representative
+82,Customer,TRAIH,Helvetius Nagy,Sales Associate
+83,Customer,VAFFE,Palle Ibsen,Sales Manager
+84,Customer,VICTE,Mary Saveley,Sales Agent
+85,Customer,VINET,Paul Henriot,Accounting Manager
+86,Customer,WANDK,Rita Müller,Sales Representative
+87,Customer,WARTH,Pirkko Koskitalo,Accounting Manager
+88,Customer,WELLI,Paula Parente,Sales Manager
+89,Customer,WHITC,Karl Jablonski,Owner
+90,Customer,WILMK,Matti Karttunen,Owner/Marketing Assistant
+91,Customer,WOLZA,Zbyszek Piestrzeniewicz,Owner
+92,Supplier,1,Charlotte Cooper,Purchasing Manager
+93,Supplier,2,Shelley Burke,Order Administrator
+94,Supplier,3,Regina Murphy,Sales Representative
+95,Supplier,4,Yoshi Nagase,Marketing Manager
+96,Supplier,5,Antonio del Valle Saavedra,Export Administrator
+97,Supplier,6,Mayumi Ohno,Marketing Representative
+98,Supplier,7,Ian Devling,Marketing Manager
+99,Supplier,8,Peter Wilson,Sales Representative
+100,Supplier,9,Lars Peterson,Sales Agent
+101,Supplier,10,Carlos Diaz,Marketing Manager
+102,Supplier,11,Petra Winkler,Sales Manager
+103,Supplier,12,Martin Bein,International Marketing Mgr.
+104,Supplier,13,Sven Petersen,Coordinator Foreign Markets
+105,Supplier,14,Elio Rossi,Sales Representative
+106,Supplier,15,Beate Vileid,Marketing Manager
+107,Supplier,16,Cheryl Saylor,Regional Account Rep.
+108,Supplier,17,Michael Björn,Sales Representative
+109,Supplier,18,Guylène Nodier,Sales Manager
+110,Supplier,19,Robb Merchant,Wholesale Account Agent
+111,Supplier,20,Chandra Leka,Owner
+112,Supplier,21,Niels Petersen,Sales Manager
+113,Supplier,22,Dirk Luchte,Accounting Manager
+114,Supplier,23,Anne Heikkonen,Product Manager
+115,Supplier,24,Wendy Mackenzie,Sales Representative
+116,Supplier,25,Jean-Guy Lauzon,Marketing Manager
+117,Supplier,26,Giovanni Giudici,Order Administrator
+118,Supplier,27,Marie Delamare,Sales Manager
+119,Supplier,28,Eliane Noz,Sales Representative
+120,Supplier,29,Chantal Goulet,Accounting Manager

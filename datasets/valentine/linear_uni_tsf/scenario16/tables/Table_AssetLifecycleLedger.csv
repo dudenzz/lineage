@@ -1,0 +1,11 @@
+LifecycleID,AssetSector,SourcePKID,ReferenceName,UtilizationScore
+1,StrategicPartner,11,Heli Süßwaren GmbH & Co. KG,64.40
+2,StrategicPartner,12,Plutzer Lebensmittelgroßmärkte AG,64.80
+3,StrategicPartner,13,Nord-Ost-Fisch Handelsgesellschaft mbH,65.20
+4,StrategicPartner,14,Formaggi Fortini s.r.l.,65.60
+5,StrategicPartner,26,Pasta Buttini s.r.l.,70.40
+6,HumanCapital,1,Davolio,15.95
+7,HumanCapital,2,Fuller,16.90
+8,HumanCapital,3,Leverling,17.85
+9,HumanCapital,4,Peacock,18.80
+10,HumanCapital,8,Callahan,22.60

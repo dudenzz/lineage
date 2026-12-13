@@ -1,0 +1,3 @@
+source,target,row_links
+Products,Table_VendorProcurementLedger,22
+Suppliers,Table_VendorProcurementLedger,22

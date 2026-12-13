@@ -1,0 +1,103 @@
+FreightAuditID,OrderID,ShipperID,ShipName,ShipperCompany,Freight,ShippedDate
+1,10258,1,Ernst Handel,Speedy Express,140.5100,1996-07-23
+2,10260,1,Ottilies Käseladen,Speedy Express,55.0900,1996-07-29
+3,10265,1,Blondel père et fils,Speedy Express,55.2800,1996-08-12
+4,10267,1,Frankenversand,Speedy Express,208.5800,1996-08-06
+5,10270,1,Wartian Herkku,Speedy Express,136.5400,1996-08-02
+6,10284,1,Lehmanns Marktstand,Speedy Express,76.5600,1996-08-27
+7,10290,1,Comércio Mineiro,Speedy Express,79.7000,1996-09-03
+8,10324,1,Save-a-lot Markets,Speedy Express,214.2700,1996-10-10
+9,10327,1,Folk och fä HB,Speedy Express,63.3600,1996-10-14
+10,10343,1,Lehmanns Marktstand,Speedy Express,110.3700,1996-11-06
+11,10351,1,Ernst Handel,Speedy Express,162.3300,1996-11-20
+12,10362,1,Bon app',Speedy Express,96.0400,1996-11-28
+13,10364,1,Eastern Connection,Speedy Express,71.9700,1996-12-04
+14,10382,1,Ernst Handel,Speedy Express,94.7700,1996-12-16
+15,10390,1,Ernst Handel,Speedy Express,126.3800,1996-12-26
+16,10395,1,HILARION-Abastos,Speedy Express,184.4100,1997-01-03
+17,10397,1,Princesa Isabel Vinhos,Speedy Express,60.2600,1997-01-02
+18,10404,1,Magazzini Alimentari Riuniti,Speedy Express,155.9700,1997-01-08
+19,10406,1,Queen Cozinha,Speedy Express,108.0400,1997-01-13
+20,10421,1,Que Delícia,Speedy Express,99.2300,1997-01-27
+21,10430,1,Ernst Handel,Speedy Express,458.7800,1997-02-03
+22,10452,1,Save-a-lot Markets,Speedy Express,140.2600,1997-02-26
+23,10469,1,White Clover Markets,Speedy Express,60.1800,1997-03-14
+24,10475,1,Suprêmes délices,Speedy Express,68.5200,1997-04-04
+25,10492,1,Bottom-Dollar Markets,Speedy Express,62.8900,1997-04-11
+26,10502,1,Pericles Comidas clásicas,Speedy Express,69.3200,1997-04-29
+27,10513,1,Die Wandernde Kuh,Speedy Express,105.6500,1997-04-28
+28,10515,1,QUICK-Stop,Speedy Express,204.4700,1997-05-23
+29,10533,1,Folk och fä HB,Speedy Express,188.0400,1997-05-22
+30,10537,1,Richter Supermarkt,Speedy Express,78.8500,1997-05-19
+31,10541,1,Hanari Carnes,Speedy Express,68.6500,1997-05-29
+32,10549,1,QUICK-Stop,Speedy Express,171.2400,1997-05-30
+33,10552,1,HILARION-Abastos,Speedy Express,83.2200,1997-06-05
+34,10566,1,Blondel père et fils,Speedy Express,88.4000,1997-06-18
+35,10569,1,Rattlesnake Canyon Grocery,Speedy Express,58.9800,1997-07-11
+36,10575,1,Morgenstern Gesundkost,Speedy Express,127.3400,1997-06-30
+37,10584,1,Blondel père et fils,Speedy Express,59.1400,1997-07-04
+38,10587,1,Que Delícia,Speedy Express,62.5200,1997-07-09
+39,10591,1,Vaffeljernet,Speedy Express,55.9200,1997-07-16
+40,10595,1,Ernst Handel,Speedy Express,96.7800,1997-07-14
+41,10601,1,HILARION-Abastos,Speedy Express,58.3000,1997-07-22
+42,10607,1,Save-a-lot Markets,Speedy Express,200.2400,1997-07-25
+43,10618,1,Mère Paillarde,Speedy Express,154.6800,1997-08-08
+44,10637,1,Queen Cozinha,Speedy Express,201.2900,1997-08-26
+45,10638,1,LINO-Delicateses,Speedy Express,158.4400,1997-09-01
+46,10653,1,Frankenversand,Speedy Express,93.2500,1997-09-19
+47,10654,1,Berglunds snabbköp,Speedy Express,55.2600,1997-09-11
+48,10656,1,Great Lakes Food Market,Speedy Express,57.1500,1997-09-10
+49,10658,1,QUICK-Stop,Speedy Express,364.1500,1997-09-08
+50,10660,1,Hungry Coyote Import Store,Speedy Express,111.2900,1997-10-15
+51,10667,1,Ernst Handel,Speedy Express,78.0900,1997-09-19
+52,10670,1,Frankenversand,Speedy Express,203.4800,1997-09-18
+53,10684,1,Ottilies Käseladen,Speedy Express,145.6300,1997-09-30
+54,10686,1,Piccolo und mehr,Speedy Express,96.5000,1997-10-08
+55,10698,1,Ernst Handel,Speedy Express,272.4700,1997-10-17
+56,10700,1,Save-a-lot Markets,Speedy Express,65.1000,1997-10-16
+57,10712,1,Hungry Owl All-Night Grocers,Speedy Express,89.9300,1997-10-31
+58,10713,1,Save-a-lot Markets,Speedy Express,167.0500,1997-10-24
+59,10715,1,Bon app',Speedy Express,63.2000,1997-10-29
+60,10722,1,Save-a-lot Markets,Speedy Express,74.5800,1997-11-04
+61,10727,1,Reggiani Caseifici,Speedy Express,89.9000,1997-12-05
+62,10731,1,Chop-suey Chinese,Speedy Express,96.6500,1997-11-14
+63,10744,1,Vaffeljernet,Speedy Express,69.1900,1997-11-24
+64,10747,1,Piccolo und mehr,Speedy Express,117.3300,1997-11-26
+65,10748,1,Save-a-lot Markets,Speedy Express,232.5500,1997-11-28
+66,10750,1,Wartian Herkku,Speedy Express,79.3000,1997-11-24
+67,10760,1,Maison Dewey,Speedy Express,155.6400,1997-12-10
+68,10762,1,Folk och fä HB,Speedy Express,328.7400,1997-12-09
+69,10766,1,Ottilies Käseladen,Speedy Express,157.5500,1997-12-09
+70,10769,1,Vaffeljernet,Speedy Express,65.0600,1997-12-12
+71,10786,1,Queen Cozinha,Speedy Express,110.8700,1997-12-23
+72,10787,1,La maison d'Asie,Speedy Express,249.9300,1997-12-26
+73,10803,1,Wellington Importadora,Speedy Express,55.2300,1998-01-06
+74,10812,1,Reggiani Caseifici,Speedy Express,59.7800,1998-01-12
+75,10825,1,Drachenblut Delikatessen,Speedy Express,79.2500,1998-01-14
+76,10828,1,Rancho grande,Speedy Express,90.8500,1998-02-04
+77,10829,1,Island Trading,Speedy Express,154.7200,1998-01-23
+78,10836,1,Ernst Handel,Speedy Express,411.8800,1998-01-21
+79,10845,1,QUICK-Stop,Speedy Express,212.9800,1998-01-30
+80,10851,1,Ricardo Adocicados,Speedy Express,160.5500,1998-02-02
+81,10852,1,Rattlesnake Canyon Grocery,Speedy Express,174.0500,1998-01-30
+82,10855,1,Old World Delicatessen,Speedy Express,170.9700,1998-02-04
+83,10858,1,La corne d'abondance,Speedy Express,52.5100,1998-02-03
+84,10865,1,QUICK-Stop,Speedy Express,348.1400,1998-02-12
+85,10866,1,Berglunds snabbköp,Speedy Express,109.1100,1998-02-12
+86,10869,1,Seven Seas Imports,Speedy Express,143.2800,1998-02-09
+87,10880,1,Folk och fä HB,Speedy Express,88.0100,1998-02-18
+88,10894,1,Save-a-lot Markets,Speedy Express,116.1300,1998-02-20
+89,10895,1,Ernst Handel,Speedy Express,162.7500,1998-02-23
+90,10901,1,HILARION-Abastos,Speedy Express,62.0900,1998-02-26
+91,10921,1,Vaffeljernet,Speedy Express,176.4800,1998-03-09
+92,10932,1,Bon app',Speedy Express,134.6400,1998-03-24
+93,10961,1,Queen Cozinha,Speedy Express,104.4700,1998-03-30
+94,10985,1,Hungry Owl All-Night Grocers,Speedy Express,91.5100,1998-04-02
+95,10987,1,Eastern Connection,Speedy Express,185.4800,1998-04-06
+96,11002,1,Save-a-lot Markets,Speedy Express,141.1600,1998-04-16
+97,11009,1,Godos Cocina Típica,Speedy Express,59.1100,1998-04-10
+98,11021,1,QUICK-Stop,Speedy Express,297.1800,1998-04-21
+99,11024,1,Eastern Connection,Speedy Express,74.3600,1998-04-20
+100,11027,1,Bottom-Dollar Markets,Speedy Express,52.5200,1998-04-20
+101,11052,1,Hanari Carnes,Speedy Express,67.2600,1998-05-01
+102,11070,1,Lehmanns Marktstand,Speedy Express,136.0000,

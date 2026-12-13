@@ -1,0 +1,365 @@
+ImpactID,ImpactSector,SourcePKID,EntityLabel,CarbonOffsetFee
+1,PersonnelCommute,5,Buchanan,12.5000
+2,PersonnelCommute,6,Suyama,13.0000
+3,PersonnelCommute,7,King,13.5000
+4,PersonnelCommute,9,Dodsworth,14.5000
+5,LogisticsFreight,10250,Hanari Carnes,12.8996
+6,LogisticsFreight,10252,Suprêmes délices,11.1560
+7,LogisticsFreight,10253,Hanari Carnes,11.9804
+8,LogisticsFreight,10255,Richter Supermarkt,22.7996
+9,LogisticsFreight,10257,HILARION-Abastos,14.8292
+10,LogisticsFreight,10258,Ernst Handel,21.8612
+11,LogisticsFreight,10260,Ottilies Käseladen,11.6108
+12,LogisticsFreight,10263,Ernst Handel,22.5272
+13,LogisticsFreight,10265,Blondel père et fils,11.6336
+14,LogisticsFreight,10267,Frankenversand,30.0296
+15,LogisticsFreight,10268,GROSELLA-Restaurante,12.9548
+16,LogisticsFreight,10270,Wartian Herkku,21.3848
+17,LogisticsFreight,10272,Rattlesnake Canyon Grocery,16.7636
+18,LogisticsFreight,10273,QUICK-Stop,14.1284
+19,LogisticsFreight,10277,Morgenstern Gesundkost,20.0924
+20,LogisticsFreight,10278,Berglunds snabbköp,16.1228
+21,LogisticsFreight,10283,LILA-Supermercado,15.1772
+22,LogisticsFreight,10284,Lehmanns Marktstand,14.1872
+23,LogisticsFreight,10285,QUICK-Stop,14.2196
+24,LogisticsFreight,10286,QUICK-Stop,32.5088
+25,LogisticsFreight,10290,Comércio Mineiro,14.5640
+26,LogisticsFreight,10294,Rattlesnake Canyon Grocery,22.6712
+27,LogisticsFreight,10298,Hungry Owl All-Night Grocers,25.1864
+28,LogisticsFreight,10303,Godos Cocina Típica,17.9396
+29,LogisticsFreight,10304,Tortuga Restaurante,12.6548
+30,LogisticsFreight,10305,Old World Delicatessen,35.9144
+31,LogisticsFreight,10314,Rattlesnake Canyon Grocery,13.8992
+32,LogisticsFreight,10316,Rattlesnake Canyon Grocery,23.0180
+33,LogisticsFreight,10319,Tortuga Restaurante,12.7400
+34,LogisticsFreight,10324,Save-a-lot Markets,30.7124
+35,LogisticsFreight,10325,Königlich Essen,12.7832
+36,LogisticsFreight,10326,Bólido Comidas preparadas,14.3504
+37,LogisticsFreight,10327,Folk och fä HB,12.6032
+38,LogisticsFreight,10328,Furia Bacalhau e Frutos do Mar,15.4436
+39,LogisticsFreight,10329,Split Rail Beer & Ale,28.0004
+40,LogisticsFreight,10332,Mère Paillarde,11.3408
+41,LogisticsFreight,10337,Frankenversand,17.9912
+42,LogisticsFreight,10338,Old World Delicatessen,15.1052
+43,LogisticsFreight,10340,Bon app',24.9572
+44,LogisticsFreight,10342,Frankenversand,11.5796
+45,LogisticsFreight,10343,Lehmanns Marktstand,18.2444
+46,LogisticsFreight,10345,QUICK-Stop,34.8872
+47,LogisticsFreight,10346,Rattlesnake Canyon Grocery,22.0496
+48,LogisticsFreight,10350,La maison d'Asie,12.7028
+49,LogisticsFreight,10351,Ernst Handel,24.4796
+50,LogisticsFreight,10353,Piccolo und mehr,48.2756
+51,LogisticsFreight,10354,Pericles Comidas clásicas,11.4560
+52,LogisticsFreight,10359,Seven Seas Imports,39.6116
+53,LogisticsFreight,10360,Blondel père et fils,20.8040
+54,LogisticsFreight,10361,QUICK-Stop,26.9804
+55,LogisticsFreight,10362,Bon app',16.5248
+56,LogisticsFreight,10364,Eastern Connection,13.6364
+57,LogisticsFreight,10368,Ernst Handel,17.2340
+58,LogisticsFreight,10369,Split Rail Beer & Ale,28.4816
+59,LogisticsFreight,10372,Queen Cozinha,111.8936
+60,LogisticsFreight,10373,Hungry Owl All-Night Grocers,19.8944
+61,LogisticsFreight,10382,Ernst Handel,16.3724
+62,LogisticsFreight,10384,Berglunds snabbköp,25.2368
+63,LogisticsFreight,10387,Santé Gourmet,16.2356
+64,LogisticsFreight,10390,Ernst Handel,20.1656
+65,LogisticsFreight,10392,Piccolo und mehr,19.6952
+66,LogisticsFreight,10393,Save-a-lot Markets,20.1872
+67,LogisticsFreight,10395,HILARION-Abastos,27.1292
+68,LogisticsFreight,10396,Frankenversand,21.2420
+69,LogisticsFreight,10397,Princesa Isabel Vinhos,12.2312
+70,LogisticsFreight,10398,Save-a-lot Markets,15.6992
+71,LogisticsFreight,10400,Eastern Connection,15.0716
+72,LogisticsFreight,10402,Ernst Handel,13.1456
+73,LogisticsFreight,10403,Ernst Handel,13.8548
+74,LogisticsFreight,10404,Magazzini Alimentari Riuniti,23.7164
+75,LogisticsFreight,10406,Queen Cozinha,17.9648
+76,LogisticsFreight,10407,Ottilies Käseladen,15.9776
+77,LogisticsFreight,10413,La maison d'Asie,16.4792
+78,LogisticsFreight,10417,Simons bistro,13.4348
+79,LogisticsFreight,10419,Richter Supermarkt,21.4820
+80,LogisticsFreight,10421,Que Delícia,16.9076
+81,LogisticsFreight,10424,Mère Paillarde,49.4732
+82,LogisticsFreight,10429,Hungry Owl All-Night Grocers,11.7956
+83,LogisticsFreight,10430,Ernst Handel,60.0536
+84,LogisticsFreight,10433,Princesa Isabel Vinhos,13.8596
+85,LogisticsFreight,10436,Blondel père et fils,23.7992
+86,LogisticsFreight,10440,Save-a-lot Markets,15.3836
+87,LogisticsFreight,10441,Old World Delicatessen,13.7624
+88,LogisticsFreight,10447,Ricardo Adocicados,13.2392
+89,LogisticsFreight,10449,Blondel père et fils,11.3960
+90,LogisticsFreight,10451,QUICK-Stop,27.6908
+91,LogisticsFreight,10452,Save-a-lot Markets,21.8312
+92,LogisticsFreight,10455,Wartian Herkku,26.6540
+93,LogisticsFreight,10458,Suprêmes délices,22.6472
+94,LogisticsFreight,10461,LILA-Supermercado,22.8332
+95,LogisticsFreight,10464,Furia Bacalhau e Frutos do Mar,15.6800
+96,LogisticsFreight,10465,Vaffeljernet,22.4048
+97,LogisticsFreight,10469,White Clover Markets,12.2216
+98,LogisticsFreight,10470,Bon app',12.7472
+99,LogisticsFreight,10474,Pericles Comidas clásicas,15.0188
+100,LogisticsFreight,10475,Suprêmes délices,13.2224
+101,LogisticsFreight,10479,Rattlesnake Canyon Grocery,90.0740
+102,LogisticsFreight,10481,Ricardo Adocicados,12.7196
+103,LogisticsFreight,10485,LINO-Delicateses,12.7340
+104,LogisticsFreight,10487,Queen Cozinha,13.5284
+105,LogisticsFreight,10490,HILARION-Abastos,30.2228
+106,LogisticsFreight,10492,Bottom-Dollar Markets,12.5468
+107,LogisticsFreight,10494,Comércio Mineiro,12.9188
+108,LogisticsFreight,10499,LILA-Supermercado,17.2424
+109,LogisticsFreight,10502,Pericles Comidas clásicas,13.3184
+110,LogisticsFreight,10504,White Clover Markets,12.0956
+111,LogisticsFreight,10510,Save-a-lot Markets,49.1156
+112,LogisticsFreight,10511,Bon app',47.0768
+113,LogisticsFreight,10513,Die Wandernde Kuh,17.6780
+114,LogisticsFreight,10514,Ernst Handel,99.7940
+115,LogisticsFreight,10515,QUICK-Stop,29.5364
+116,LogisticsFreight,10516,Hungry Owl All-Night Grocers,12.5336
+117,LogisticsFreight,10518,Tortuga Restaurante,31.1780
+118,LogisticsFreight,10519,Chop-suey Chinese,16.0112
+119,LogisticsFreight,10523,Seven Seas Imports,14.3156
+120,LogisticsFreight,10524,Berglunds snabbköp,34.3748
+121,LogisticsFreight,10526,Wartian Herkku,12.0308
+122,LogisticsFreight,10529,Maison Dewey,13.0028
+123,LogisticsFreight,10530,Piccolo und mehr,45.7064
+124,LogisticsFreight,10532,Eastern Connection,13.9352
+125,LogisticsFreight,10533,Folk och fä HB,27.5648
+126,LogisticsFreight,10536,Lehmanns Marktstand,12.0656
+127,LogisticsFreight,10537,Richter Supermarkt,14.4620
+128,LogisticsFreight,10540,QUICK-Stop,125.9168
+129,LogisticsFreight,10541,Hanari Carnes,13.2380
+130,LogisticsFreight,10546,Victuailles en stock,28.3664
+131,LogisticsFreight,10547,Seven Seas Imports,26.4116
+132,LogisticsFreight,10549,QUICK-Stop,25.5488
+133,LogisticsFreight,10551,Furia Bacalhau e Frutos do Mar,13.7540
+134,LogisticsFreight,10552,HILARION-Abastos,14.9864
+135,LogisticsFreight,10553,Wartian Herkku,22.9388
+136,LogisticsFreight,10554,Ottilies Käseladen,19.5164
+137,LogisticsFreight,10555,Save-a-lot Markets,35.2988
+138,LogisticsFreight,10557,Lehmanns Marktstand,16.6064
+139,LogisticsFreight,10558,Around the Horn,13.7564
+140,LogisticsFreight,10561,Folk och fä HB,34.0652
+141,LogisticsFreight,10563,Ricardo Adocicados,12.2516
+142,LogisticsFreight,10566,Blondel père et fils,15.6080
+143,LogisticsFreight,10569,Rattlesnake Canyon Grocery,12.0776
+144,LogisticsFreight,10570,Mère Paillarde,27.6788
+145,LogisticsFreight,10572,Berglunds snabbköp,18.9716
+146,LogisticsFreight,10573,Antonio Moreno Taquería,15.1808
+147,LogisticsFreight,10575,Morgenstern Gesundkost,20.2808
+148,LogisticsFreight,10580,Ottilies Käseladen,14.1068
+149,LogisticsFreight,10584,Blondel père et fils,12.0968
+150,LogisticsFreight,10587,Que Delícia,12.5024
+151,LogisticsFreight,10588,QUICK-Stop,28.3604
+152,LogisticsFreight,10591,Vaffeljernet,11.7104
+153,LogisticsFreight,10593,Lehmanns Marktstand,25.9040
+154,LogisticsFreight,10595,Ernst Handel,16.6136
+155,LogisticsFreight,10601,HILARION-Abastos,11.9960
+156,LogisticsFreight,10605,Mère Paillarde,50.4956
+157,LogisticsFreight,10606,Tradiçao Hipermercados,14.5280
+158,LogisticsFreight,10607,Save-a-lot Markets,29.0288
+159,LogisticsFreight,10611,Wolski Zajazd,14.6780
+160,LogisticsFreight,10612,Save-a-lot Markets,70.2896
+161,LogisticsFreight,10616,Great Lakes Food Market,18.9836
+162,LogisticsFreight,10618,Mère Paillarde,23.5616
+163,LogisticsFreight,10619,Mère Paillarde,15.9260
+164,LogisticsFreight,10622,Ricardo Adocicados,11.1164
+165,LogisticsFreight,10623,Frankenversand,16.6616
+166,LogisticsFreight,10624,The Cracker Box,16.3760
+167,LogisticsFreight,10626,Berglunds snabbköp,21.6428
+168,LogisticsFreight,10627,Save-a-lot Markets,17.8952
+169,LogisticsFreight,10629,Godos Cocina Típica,15.2552
+170,LogisticsFreight,10633,Ernst Handel,62.3480
+171,LogisticsFreight,10634,Folies gourmandes,63.4856
+172,LogisticsFreight,10637,Queen Cozinha,29.1548
+173,LogisticsFreight,10638,LINO-Delicateses,24.0128
+174,LogisticsFreight,10641,HILARION-Abastos,26.5532
+175,LogisticsFreight,10646,Hungry Owl All-Night Grocers,22.0796
+176,LogisticsFreight,10650,Familia Arquibaldo,26.2172
+177,LogisticsFreight,10653,Frankenversand,16.1900
+178,LogisticsFreight,10654,Berglunds snabbköp,11.6312
+179,LogisticsFreight,10656,Great Lakes Food Market,11.8580
+180,LogisticsFreight,10657,Save-a-lot Markets,47.3228
+181,LogisticsFreight,10658,QUICK-Stop,48.6980
+182,LogisticsFreight,10659,Queen Cozinha,17.6972
+183,LogisticsFreight,10660,Hungry Coyote Import Store,18.3548
+184,LogisticsFreight,10663,Bon app',18.5780
+185,LogisticsFreight,10666,Richter Supermarkt,32.8904
+186,LogisticsFreight,10667,Ernst Handel,14.3708
+187,LogisticsFreight,10670,Frankenversand,29.4176
+188,LogisticsFreight,10672,Berglunds snabbköp,16.4900
+189,LogisticsFreight,10678,Save-a-lot Markets,51.6776
+190,LogisticsFreight,10681,Great Lakes Food Market,14.1356
+191,LogisticsFreight,10684,Ottilies Käseladen,22.4756
+192,LogisticsFreight,10686,Piccolo und mehr,16.5800
+193,LogisticsFreight,10687,Hungry Owl All-Night Grocers,40.5716
+194,LogisticsFreight,10688,Vaffeljernet,40.8908
+195,LogisticsFreight,10691,QUICK-Stop,102.2060
+196,LogisticsFreight,10692,Alfred's Futterkiste,12.3224
+197,LogisticsFreight,10693,White Clover Markets,21.7208
+198,LogisticsFreight,10694,QUICK-Stop,52.8032
+199,LogisticsFreight,10696,White Clover Markets,17.3060
+200,LogisticsFreight,10698,Ernst Handel,37.6964
+201,LogisticsFreight,10700,Save-a-lot Markets,12.8120
+202,LogisticsFreight,10701,Hungry Owl All-Night Grocers,31.4372
+203,LogisticsFreight,10703,Folk och fä HB,23.2760
+204,LogisticsFreight,10706,Old World Delicatessen,21.2756
+205,LogisticsFreight,10709,Gourmet Lanchonetes,30.2960
+206,LogisticsFreight,10711,Save-a-lot Markets,11.2892
+207,LogisticsFreight,10712,Hungry Owl All-Night Grocers,15.7916
+208,LogisticsFreight,10713,Save-a-lot Markets,25.0460
+209,LogisticsFreight,10715,Bon app',12.5840
+210,LogisticsFreight,10717,Frankenversand,12.1100
+211,LogisticsFreight,10718,Königlich Essen,25.5056
+212,LogisticsFreight,10719,Let's Stop N Shop,11.1728
+213,LogisticsFreight,10722,Save-a-lot Markets,13.9496
+214,LogisticsFreight,10724,Mère Paillarde,11.9300
+215,LogisticsFreight,10727,Reggiani Caseifici,15.7880
+216,LogisticsFreight,10728,Queen Cozinha,11.9996
+217,LogisticsFreight,10729,LINO-Delicateses,21.9272
+218,LogisticsFreight,10731,Chop-suey Chinese,16.5980
+219,LogisticsFreight,10733,Berglunds snabbköp,18.2132
+220,LogisticsFreight,10740,White Clover Markets,14.8256
+221,LogisticsFreight,10742,Bottom-Dollar Markets,34.2476
+222,LogisticsFreight,10744,Vaffeljernet,13.3028
+223,LogisticsFreight,10747,Piccolo und mehr,19.0796
+224,LogisticsFreight,10748,Save-a-lot Markets,32.9060
+225,LogisticsFreight,10749,Island Trading,12.3836
+226,LogisticsFreight,10750,Wartian Herkku,14.5160
+227,LogisticsFreight,10751,Richter Supermarkt,20.6948
+228,LogisticsFreight,10756,Split Rail Beer & Ale,13.7852
+229,LogisticsFreight,10758,Richter Supermarkt,21.5804
+230,LogisticsFreight,10760,Maison Dewey,23.6768
+231,LogisticsFreight,10762,Folk och fä HB,44.4488
+232,LogisticsFreight,10764,Ernst Handel,22.4540
+233,LogisticsFreight,10766,Ottilies Käseladen,23.9060
+234,LogisticsFreight,10768,Around the Horn,22.5584
+235,LogisticsFreight,10769,Vaffeljernet,12.8072
+236,LogisticsFreight,10772,Lehmanns Marktstand,15.9536
+237,LogisticsFreight,10773,Ernst Handel,16.5716
+238,LogisticsFreight,10776,Ernst Handel,47.1836
+239,LogisticsFreight,10779,Morgenstern Gesundkost,11.9756
+240,LogisticsFreight,10781,Wartian Herkku,13.7792
+241,LogisticsFreight,10783,Hanari Carnes,19.9976
+242,LogisticsFreight,10784,Magazzini Alimentari Riuniti,13.4108
+243,LogisticsFreight,10786,Queen Cozinha,18.3044
+244,LogisticsFreight,10787,La maison d'Asie,34.9916
+245,LogisticsFreight,10789,Folies gourmandes,17.0720
+246,LogisticsFreight,10795,Ernst Handel,20.1992
+247,LogisticsFreight,10800,Seven Seas Imports,21.4928
+248,LogisticsFreight,10801,Bólido Comidas preparadas,16.6508
+249,LogisticsFreight,10802,Simons bistro,35.8712
+250,LogisticsFreight,10803,Wellington Importadora,11.6276
+251,LogisticsFreight,10805,The Big Cheese,33.4808
+252,LogisticsFreight,10812,Reggiani Caseifici,12.1736
+253,LogisticsFreight,10814,Victuailles en stock,20.7128
+254,LogisticsFreight,10816,Great Lakes Food Market,91.3736
+255,LogisticsFreight,10817,Königlich Essen,41.7284
+256,LogisticsFreight,10818,Magazzini Alimentari Riuniti,12.8576
+257,LogisticsFreight,10823,LILA-Supermercado,24.6764
+258,LogisticsFreight,10825,Drachenblut Delikatessen,14.5100
+259,LogisticsFreight,10827,Bon app',12.6248
+260,LogisticsFreight,10828,Rancho grande,15.9020
+261,LogisticsFreight,10829,Island Trading,23.5664
+262,LogisticsFreight,10830,Tradiçao Hipermercados,14.8196
+263,LogisticsFreight,10831,Santé Gourmet,13.6628
+264,LogisticsFreight,10833,Ottilies Käseladen,13.5788
+265,LogisticsFreight,10835,Alfred's Futterkiste,13.3436
+266,LogisticsFreight,10836,Ernst Handel,54.4256
+267,LogisticsFreight,10838,LINO-Delicateses,12.1136
+268,LogisticsFreight,10841,Suprêmes délices,55.9160
+269,LogisticsFreight,10842,Tortuga Restaurante,11.5304
+270,LogisticsFreight,10845,QUICK-Stop,30.5576
+271,LogisticsFreight,10846,Suprêmes délices,11.7752
+272,LogisticsFreight,10847,Save-a-lot Markets,63.5084
+273,LogisticsFreight,10851,Ricardo Adocicados,24.2660
+274,LogisticsFreight,10852,Rattlesnake Canyon Grocery,25.8860
+275,LogisticsFreight,10853,Blauer See Delikatessen,11.4596
+276,LogisticsFreight,10854,Ernst Handel,17.0264
+277,LogisticsFreight,10855,Old World Delicatessen,25.5164
+278,LogisticsFreight,10856,Antonio Moreno Taquería,12.0116
+279,LogisticsFreight,10857,Berglunds snabbköp,27.6620
+280,LogisticsFreight,10858,La corne d'abondance,11.3012
+281,LogisticsFreight,10859,Frankenversand,14.1320
+282,LogisticsFreight,10862,Lehmanns Marktstand,11.3876
+283,LogisticsFreight,10865,QUICK-Stop,46.7768
+284,LogisticsFreight,10866,Berglunds snabbköp,18.0932
+285,LogisticsFreight,10868,Queen Cozinha,27.9524
+286,LogisticsFreight,10869,Seven Seas Imports,22.1936
+287,LogisticsFreight,10871,Bon app',18.4724
+288,LogisticsFreight,10872,Godos Cocina Típica,26.0384
+289,LogisticsFreight,10876,Bon app',12.2504
+290,LogisticsFreight,10880,Folk och fä HB,15.5612
+291,LogisticsFreight,10884,Let's Stop N Shop,15.9164
+292,LogisticsFreight,10888,Godos Cocina Típica,11.2244
+293,LogisticsFreight,10889,Rattlesnake Canyon Grocery,38.6732
+294,LogisticsFreight,10892,Maison Dewey,19.4324
+295,LogisticsFreight,10893,Königlich Essen,14.3336
+296,LogisticsFreight,10894,Save-a-lot Markets,18.9356
+297,LogisticsFreight,10895,Ernst Handel,24.5300
+298,LogisticsFreight,10897,Hungry Owl All-Night Grocers,77.4248
+299,LogisticsFreight,10901,HILARION-Abastos,12.4508
+300,LogisticsFreight,10904,White Clover Markets,24.5540
+301,LogisticsFreight,10909,Santé Gourmet,11.3660
+302,LogisticsFreight,10912,Hungry Owl All-Night Grocers,74.7092
+303,LogisticsFreight,10916,Rancho grande,12.6524
+304,LogisticsFreight,10921,Vaffeljernet,26.1776
+305,LogisticsFreight,10922,Hanari Carnes,12.5288
+306,LogisticsFreight,10923,La maison d'Asie,13.1912
+307,LogisticsFreight,10924,Berglunds snabbköp,23.1824
+308,LogisticsFreight,10932,Bon app',21.1568
+309,LogisticsFreight,10933,Island Trading,11.4980
+310,LogisticsFreight,10939,Magazzini Alimentari Riuniti,14.1596
+311,LogisticsFreight,10941,Save-a-lot Markets,53.0972
+312,LogisticsFreight,10944,Bottom-Dollar Markets,11.3504
+313,LogisticsFreight,10949,Bottom-Dollar Markets,13.9328
+314,LogisticsFreight,10957,HILARION-Abastos,17.6432
+315,LogisticsFreight,10961,Queen Cozinha,17.5364
+316,LogisticsFreight,10962,QUICK-Stop,38.0948
+317,LogisticsFreight,10964,Spécialités du monde,15.4856
+318,LogisticsFreight,10965,Old World Delicatessen,22.3256
+319,LogisticsFreight,10967,Toms Spezialitäten,12.4664
+320,LogisticsFreight,10968,Ernst Handel,13.9520
+321,LogisticsFreight,10971,France restauration,19.6184
+322,LogisticsFreight,10977,Folk och fä HB,30.0200
+323,LogisticsFreight,10979,Ernst Handel,47.3684
+324,LogisticsFreight,10981,Hanari Carnes,28.2044
+325,LogisticsFreight,10983,Save-a-lot Markets,83.9048
+326,LogisticsFreight,10984,Save-a-lot Markets,30.3464
+327,LogisticsFreight,10985,Hungry Owl All-Night Grocers,15.9812
+328,LogisticsFreight,10986,Océano Atlántico Ltda.,31.1432
+329,LogisticsFreight,10987,Eastern Connection,27.2576
+330,LogisticsFreight,10988,Rattlesnake Canyon Grocery,12.3368
+331,LogisticsFreight,10990,Ernst Handel,19.1132
+332,LogisticsFreight,10994,Vaffeljernet,12.8636
+333,LogisticsFreight,10997,LILA-Supermercado,13.8692
+334,LogisticsFreight,10999,Ottilies Käseladen,16.5620
+335,LogisticsFreight,11000,Rattlesnake Canyon Grocery,11.6144
+336,LogisticsFreight,11001,Folk och fä HB,28.6760
+337,LogisticsFreight,11002,Save-a-lot Markets,21.9392
+338,LogisticsFreight,11007,Princesa Isabel Vinhos,29.2688
+339,LogisticsFreight,11008,Ernst Handel,14.5352
+340,LogisticsFreight,11009,Godos Cocina Típica,12.0932
+341,LogisticsFreight,11012,Frankenversand,34.1540
+342,LogisticsFreight,11017,Ernst Handel,95.5112
+343,LogisticsFreight,11021,QUICK-Stop,40.6616
+344,LogisticsFreight,11023,B's Beverages,19.8596
+345,LogisticsFreight,11024,Eastern Connection,13.9232
+346,LogisticsFreight,11027,Bottom-Dollar Markets,11.3024
+347,LogisticsFreight,11030,Save-a-lot Markets,104.6900
+348,LogisticsFreight,11031,Save-a-lot Markets,32.2664
+349,LogisticsFreight,11032,White Clover Markets,77.7428
+350,LogisticsFreight,11033,Richter Supermarkt,15.1688
+351,LogisticsFreight,11036,Drachenblut Delikatessen,22.9364
+352,LogisticsFreight,11039,LINO-Delicateses,12.8000
+353,LogisticsFreight,11045,Bottom-Dollar Markets,13.4696
+354,LogisticsFreight,11046,Die Wandernde Kuh,13.5968
+355,LogisticsFreight,11050,Folk och fä HB,12.1292
+356,LogisticsFreight,11052,Hanari Carnes,13.0712
+357,LogisticsFreight,11053,Piccolo und mehr,11.3660
+358,LogisticsFreight,11055,HILARION-Abastos,19.5104
+359,LogisticsFreight,11056,Eastern Connection,38.4752
+360,LogisticsFreight,11059,Ricardo Adocicados,15.2960
+361,LogisticsFreight,11063,Hungry Owl All-Night Grocers,14.8076
+362,LogisticsFreight,11068,Queen Cozinha,14.8100
+363,LogisticsFreight,11070,Lehmanns Marktstand,21.3200
+364,LogisticsFreight,11072,Ernst Handel,36.0368

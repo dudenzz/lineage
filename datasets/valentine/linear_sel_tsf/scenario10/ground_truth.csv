@@ -1,0 +1,5 @@
+source,target,row_links
+##TempFulfillmentBuffer,Final_FulfillmentAudit,104
+Orders,vw_OrderFulfillmentCosts,654
+Table_USFulfillment,##TempFulfillmentBuffer,104
+vw_OrderFulfillmentCosts,Table_USFulfillment,104

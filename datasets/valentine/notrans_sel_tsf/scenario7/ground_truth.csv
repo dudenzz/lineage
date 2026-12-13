@@ -1,0 +1,5 @@
+source,target,row_links
+##TempSupplierBuffer,Final_CanadianSupplierRegistry,2
+Suppliers,vw_NASuppliers,6
+Table_Canadian_Suppliers,##TempSupplierBuffer,2
+vw_NASuppliers,Table_Canadian_Suppliers,2

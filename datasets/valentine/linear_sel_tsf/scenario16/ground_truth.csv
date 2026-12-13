@@ -1,0 +1,5 @@
+source,target,row_links
+##TempColdStorageBuffer,Final_PerishableAuditReport,30
+Products,vw_PerishableColdStorage,40
+Table_ColdStorageLogistics,##TempColdStorageBuffer,30
+vw_PerishableColdStorage,Table_ColdStorageLogistics,30

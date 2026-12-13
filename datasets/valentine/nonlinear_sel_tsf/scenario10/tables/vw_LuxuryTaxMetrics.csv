@@ -1,0 +1,8 @@
+ProductID,ProductName,CategoryID,UnitPrice,LuxuryTaxPenalty,SaturationIndex
+9,Mishi Kobe Niku,6,97.0000,34.79,192.66
+18,Carnarvon Tigers,8,62.5000,17.45,116.22
+20,Sir Rodney's Marmalade,3,81.0000,25.27,156.59
+29,Thüringer Rostbratwurst,6,123.7900,59.46,255.03
+38,Côte de Blaye,1,263.5000,972.08,607.99
+51,Manjimup Dried Apples,7,53.0000,14.43,96.14
+59,Raclette Courdavault,4,55.0000,15.02,100.33

@@ -1,0 +1,23 @@
+ForecastAuditID,ProductID,CategoryID,ProductName,CategoryName,MarkedUpPrice,ProjectedHoldingCost,StockCriticalityIndex
+1,1,1,Chai,Beverages,36.1000,4.6600,47.00
+2,2,1,Chang,Beverages,37.5500,4.7800,95.00
+3,34,1,Sasquatch Ale,Beverages,30.3000,4.1800,63.00
+4,35,1,Steeleye Stout,Beverages,36.1000,4.6600,63.00
+5,38,1,Côte de Blaye,Beverages,392.0750,34.1200,63.00
+6,39,1,Chartreuse verte,Beverages,36.1000,4.6600,31.00
+7,43,1,Ipoh Coffee,Beverages,76.7000,8.0200,95.00
+8,67,1,Laughing Lumberjack Lager,Beverages,30.3000,4.1800,47.00
+9,70,1,Outback Lager,Beverages,31.7500,4.3000,111.00
+10,75,1,Rhönbräu Klosterbier,Beverages,21.2375,3.4300,95.00
+11,76,1,Lakkalikööri,Beverages,36.1000,4.6600,79.00
+12,3,2,Aniseed Syrup,Condiments,24.5000,3.7000,95.00
+13,4,2,Chef Anton's Cajun Seasoning,Condiments,41.9000,5.1400,15.00
+14,6,2,Grandma's Boysenberry Spread,Condiments,46.2500,5.5000,95.00
+15,8,2,Northwoods Cranberry Sauce,Condiments,68.0000,7.3000,15.00
+16,15,2,Genen Shouyu,Condiments,32.4750,4.3600,31.00
+17,44,2,Gula Malacca,Condiments,38.2025,4.8340,63.00
+18,61,2,Sirop d'érable,Condiments,51.3250,5.9200,95.00
+19,63,2,Vegie-spread,Condiments,73.6550,7.7680,31.00
+20,65,2,Louisiana Fiery Hot Pepper Sauce,Condiments,40.5225,5.0260,15.00
+21,66,2,Louisiana Hot Spiced Okra,Condiments,34.6500,4.5400,79.00
+22,77,2,Original Frankfurter grüne Soße,Condiments,28.8500,4.0600,63.00

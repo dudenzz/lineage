@@ -1,0 +1,15 @@
+name,kind,file,rows,cols,dropped_binary_cols
+Table_UnifiedTelecomLedger,table,tables/Table_UnifiedTelecomLedger.csv,41,4,
+Categories,base,../../base/Categories.csv,8,3,Picture
+CustomerCustomerDemo,base,../../base/CustomerCustomerDemo.csv,0,2,
+CustomerDemographics,base,../../base/CustomerDemographics.csv,0,2,
+Customers,base,../../base/Customers.csv,91,11,
+EmployeeTerritories,base,../../base/EmployeeTerritories.csv,49,2,
+Employees,base,../../base/Employees.csv,9,17,Photo
+Order Details,base,../../base/Order_Details.csv,2155,5,
+Orders,base,../../base/Orders.csv,830,14,
+Products,base,../../base/Products.csv,77,10,
+Region,base,../../base/Region.csv,4,2,
+Shippers,base,../../base/Shippers.csv,3,3,
+Suppliers,base,../../base/Suppliers.csv,29,12,
+Territories,base,../../base/Territories.csv,53,3,

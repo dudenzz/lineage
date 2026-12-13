@@ -1,0 +1,4 @@
+source,target,row_links
+Customers,Table_LogisticalFrictionLedger,63
+Orders,Table_LogisticalFrictionLedger,63
+Shippers,Table_LogisticalFrictionLedger,63

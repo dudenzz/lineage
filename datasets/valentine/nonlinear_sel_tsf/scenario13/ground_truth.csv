@@ -1,0 +1,5 @@
+source,target,row_links
+##TempVolatilityBuffer,Final_PerishablesAudit,2
+Products,vw_SupplyVolatilityMetrics,12
+Table_Seafood_TransitRisk,##TempVolatilityBuffer,2
+vw_SupplyVolatilityMetrics,Table_Seafood_TransitRisk,2

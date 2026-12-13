@@ -1,0 +1,4 @@
+source,target,row_links
+Customers,Table_ExternalPhoneDirectory,91
+Shippers,Table_ExternalPhoneDirectory,3
+Suppliers,Table_ExternalPhoneDirectory,29

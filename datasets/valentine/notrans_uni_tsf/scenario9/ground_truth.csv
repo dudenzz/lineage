@@ -1,0 +1,4 @@
+source,target,row_links
+Customers,Table_GlobalRoleMatrix,91
+Employees,Table_GlobalRoleMatrix,9
+Suppliers,Table_GlobalRoleMatrix,29

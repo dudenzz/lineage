@@ -1,0 +1,9 @@
+ProductID,ProductName,SupplierID,UnitPrice,SeismicStressFactor,LoadBalancingIndex
+34,Sasquatch Ale,16,14.0000,23.50,32.50
+35,Steeleye Stout,16,18.0000,26.64,35.33
+36,Inlagd Sill,17,19.0000,27.37,35.95
+37,Gravad lax,17,26.0000,32.02,39.55
+38,Côte de Blaye,18,263.5000,101.94,66.93
+39,Chartreuse verte,18,18.0000,26.64,35.33
+67,Laughing Lumberjack Lager,16,14.0000,23.50,32.50
+73,Röd Kaviar,17,15.0000,24.32,33.27

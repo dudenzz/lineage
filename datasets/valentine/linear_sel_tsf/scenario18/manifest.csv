@@ -1,0 +1,18 @@
+name,kind,file,rows,cols,dropped_binary_cols
+Final_BrokerageAuditReport,table,tables/Final_BrokerageAuditReport.csv,255,5,
+Table_EuropeanCustoms,table,tables/Table_EuropeanCustoms.csv,255,6,
+vw_IntlCustomsMetrics,view,tables/vw_IntlCustomsMetrics.csv,678,6,
+##TempCustomsBuffer,temp,tables/_TempCustomsBuffer.csv,255,4,
+Categories,base,../../base/Categories.csv,8,3,Picture
+CustomerCustomerDemo,base,../../base/CustomerCustomerDemo.csv,0,2,
+CustomerDemographics,base,../../base/CustomerDemographics.csv,0,2,
+Customers,base,../../base/Customers.csv,91,11,
+EmployeeTerritories,base,../../base/EmployeeTerritories.csv,49,2,
+Employees,base,../../base/Employees.csv,9,17,Photo
+Order Details,base,../../base/Order_Details.csv,2155,5,
+Orders,base,../../base/Orders.csv,830,14,
+Products,base,../../base/Products.csv,77,10,
+Region,base,../../base/Region.csv,4,2,
+Shippers,base,../../base/Shippers.csv,3,3,
+Suppliers,base,../../base/Suppliers.csv,29,12,
+Territories,base,../../base/Territories.csv,53,3,

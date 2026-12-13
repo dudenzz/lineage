@@ -1,0 +1,5 @@
+source,target,row_links
+##TempCustomsBuffer,Final_CustomsRegistry,262
+Order Details,vw_DynamicTariffMetrics,1547
+Table_HighTariff_Alerts,##TempCustomsBuffer,262
+vw_DynamicTariffMetrics,Table_HighTariff_Alerts,262

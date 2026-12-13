@@ -1,0 +1,11 @@
+EntryID,AuditSector,SourcePKID,EntityLabel,AdjustmentValue
+1,LogisticsScalability,1,Speedy Express,105.50
+2,LogisticsScalability,2,United Package,111.00
+3,LogisticsScalability,3,Federal Shipping,116.50
+4,SustainabilityLevy,BERGS,Berglunds snabbköp,45.00
+5,SustainabilityLevy,FOLKO,Folk och fä HB,45.00
+6,SustainabilityLevy,SANTG,Santé Gourmet,45.00
+7,SustainabilityLevy,SIMOB,Simons bistro,45.00
+8,SustainabilityLevy,VAFFE,Vaffeljernet,45.00
+9,SustainabilityLevy,WARTH,Wartian Herkku,45.00
+10,SustainabilityLevy,WILMK,Wilman Kala,45.00

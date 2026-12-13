@@ -1,0 +1,5 @@
+source,target,row_links
+##TempImportBuffer,Final_CustomsComplianceReport,2
+Products,vw_ImportTariffMetrics,10
+Table_ForeignImports,##TempImportBuffer,2
+vw_ImportTariffMetrics,Table_ForeignImports,2

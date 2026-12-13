@@ -1,0 +1,4 @@
+source,target,row_links
+Customers,Table_GlobalAddressRegistry,91
+Employees,Table_GlobalAddressRegistry,9
+Orders,Table_GlobalAddressRegistry,830

@@ -1,0 +1,42 @@
+TelecomLineID,EntityClassification,SystemEntityID,RegisteredNumber
+1,InternalStaff,1,(206) 555-9857
+2,InternalStaff,2,(206) 555-9482
+3,InternalStaff,3,(206) 555-3412
+4,InternalStaff,4,(206) 555-8122
+5,InternalStaff,5,(71) 555-4848
+6,InternalStaff,6,(71) 555-7773
+7,InternalStaff,7,(71) 555-5598
+8,InternalStaff,8,(206) 555-1189
+9,InternalStaff,9,(71) 555-4444
+10,LogisticsPartner,1,(503) 555-9831
+11,LogisticsPartner,2,(503) 555-3199
+12,LogisticsPartner,3,(503) 555-9931
+13,ProcurementSource,1,(171) 555-2222
+14,ProcurementSource,2,(100) 555-4822
+15,ProcurementSource,3,(313) 555-5735
+16,ProcurementSource,4,(03) 3555-5011
+17,ProcurementSource,5,(98) 598 76 54
+18,ProcurementSource,6,(06) 431-7877
+19,ProcurementSource,7,(03) 444-2343
+20,ProcurementSource,8,(161) 555-4448
+21,ProcurementSource,9,031-987 65 43
+22,ProcurementSource,10,(11) 555 4640
+23,ProcurementSource,11,(010) 9984510
+24,ProcurementSource,12,(069) 992755
+25,ProcurementSource,13,(04721) 8713
+26,ProcurementSource,14,(0544) 60323
+27,ProcurementSource,15,(0)2-953010
+28,ProcurementSource,16,(503) 555-9931
+29,ProcurementSource,17,08-123 45 67
+30,ProcurementSource,18,(1) 03.83.00.68
+31,ProcurementSource,19,(617) 555-3267
+32,ProcurementSource,20,555-8787
+33,ProcurementSource,21,43844108
+34,ProcurementSource,22,(12345) 1212
+35,ProcurementSource,23,(953) 10956
+36,ProcurementSource,24,(02) 555-5914
+37,ProcurementSource,25,(514) 555-9022
+38,ProcurementSource,26,(089) 6547665
+39,ProcurementSource,27,85.57.00.07
+40,ProcurementSource,28,38.76.98.06
+41,ProcurementSource,29,(514) 555-2955

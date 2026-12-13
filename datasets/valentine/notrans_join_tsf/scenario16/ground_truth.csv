@@ -1,0 +1,4 @@
+source,target,row_links
+Categories,Table_SupplierCategoryLedger,17
+Products,Table_SupplierCategoryLedger,17
+Suppliers,Table_SupplierCategoryLedger,17

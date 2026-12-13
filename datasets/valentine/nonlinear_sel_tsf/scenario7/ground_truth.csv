@@ -1,0 +1,5 @@
+source,target,row_links
+##TempObsolescenceBuffer,Final_InventoryDepreciation,52
+Products,vw_ProductObsolescenceMetrics,63
+Table_HighRisk_Inventory,##TempObsolescenceBuffer,52
+vw_ProductObsolescenceMetrics,Table_HighRisk_Inventory,52

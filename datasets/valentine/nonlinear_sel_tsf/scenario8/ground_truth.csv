@@ -1,0 +1,5 @@
+source,target,row_links
+##TempEmissionsBuffer,Final_CarbonAuditRegistry,72
+Orders,vw_LogisticsEmissionsMetrics,654
+Table_HighEmission_Deliveries,##TempEmissionsBuffer,72
+vw_LogisticsEmissionsMetrics,Table_HighEmission_Deliveries,72

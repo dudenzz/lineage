@@ -1,0 +1,38 @@
+ProductID,ProductName,CategoryID,UnitPrice,PerceivedValueIndex,WholesaleResistanceScore
+4,Chef Anton's Cajun Seasoning,2,22.0000,14.73,28.17
+5,Chef Anton's Gumbo Mix,2,21.3500,14.51,27.27
+6,Grandma's Boysenberry Spread,2,25.0000,15.70,32.34
+7,Uncle Bob's Organic Dried Pears,7,30.0000,17.20,39.38
+8,Northwoods Cranberry Sauce,2,40.0000,19.86,53.73
+9,Mishi Kobe Niku,6,97.0000,30.93,139.87
+10,Ikura,8,31.0000,17.48,40.80
+11,Queso Cabrales,4,21.0000,14.39,26.79
+12,Queso Manchego La Pastora,4,38.0000,19.36,50.84
+14,Tofu,7,23.2500,15.14,29.90
+17,Alice Mutton,6,39.0000,19.61,52.28
+18,Carnarvon Tigers,8,62.5000,24.82,87.01
+20,Sir Rodney's Marmalade,3,81.0000,28.26,115.12
+22,Gustaf's Knäckebröd,5,21.0000,14.39,26.79
+26,Gumbär Gummibärchen,3,31.2300,17.55,41.13
+27,Schoggi Schokolade,3,43.9000,20.80,59.41
+28,Rössle Sauerkraut,7,45.6000,21.20,61.90
+29,Thüringer Rostbratwurst,6,123.7900,34.94,182.01
+30,Nord-Ost Matjeshering,8,25.8900,15.98,33.59
+32,Mascarpone Fabioli,4,32.0000,17.76,42.22
+37,Gravad lax,8,26.0000,16.01,33.74
+38,Côte de Blaye,1,263.5000,50.97,411.57
+43,Ipoh Coffee,1,46.0000,21.30,62.49
+51,Manjimup Dried Apples,7,53.0000,22.86,72.81
+53,Perth Pasties,6,32.8000,17.98,43.37
+55,Pâté chinois,6,24.0000,15.38,30.95
+56,Gnocchi di nonna Alice,5,38.0000,19.36,50.84
+59,Raclette Courdavault,4,55.0000,23.29,75.79
+60,Camembert Pierrot,4,34.0000,18.31,45.08
+61,Sirop d'érable,2,28.5000,16.76,37.26
+62,Tarte au sucre,3,49.3000,22.05,67.34
+63,Vegie-spread,2,43.9000,20.80,59.41
+64,Wimmers gute Semmelknödel,5,33.2500,18.11,44.01
+65,Louisiana Fiery Hot Pepper Sauce,2,21.0500,14.41,26.86
+69,Gudbrandsdalsost,4,36.0000,18.84,47.95
+71,Flotemysost,4,21.5000,14.56,27.48
+72,Mozzarella di Giovanni,4,34.8000,18.52,46.23

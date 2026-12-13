@@ -1,0 +1,7 @@
+InventoryMetricID,OriginalProductID,ProductName,SupplierID,StorageCost,InsurancePremium
+1,1,Chai,1,18.35,5.36
+2,2,Chang,1,15.05,5.38
+3,3,Aniseed Syrup,1,14.45,5.20
+4,4,Chef Anton's Cajun Seasoning,2,20.45,5.44
+5,65,Louisiana Fiery Hot Pepper Sauce,2,23.90,5.42
+6,66,Louisiana Hot Spiced Okra,2,13.10,5.34

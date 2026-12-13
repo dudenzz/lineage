@@ -1,0 +1,5 @@
+source,target,row_links
+##TempPharmaBuffer,Final_LabProcessingRegistry,2
+Products,vw_BioPharmaProcessingMetrics,12
+Table_Viscous_Reagent_Audit,##TempPharmaBuffer,2
+vw_BioPharmaProcessingMetrics,Table_Viscous_Reagent_Audit,2

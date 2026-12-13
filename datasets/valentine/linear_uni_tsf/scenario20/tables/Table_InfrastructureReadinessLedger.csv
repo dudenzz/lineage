@@ -1,0 +1,10 @@
+ReadinessID,AssetSector,SourcePKID,AssetReference,AdjustmentValue
+1,FacilityMaintenance,2,New Orleans Cajun Delights,386.5000
+2,FacilityMaintenance,3,Grandma Kelly's Homestead,404.7500
+3,FacilityMaintenance,16,Bigfoot Breweries,642.0000
+4,FacilityMaintenance,19,New England Seafood Cannery,696.7500
+5,FacilityMaintenance,25,Ma Maison,806.2500
+6,FacilityMaintenance,29,Forêts d'érables,879.2500
+7,FleetModernization,1,Speedy Express,750.0000
+8,FleetModernization,2,United Package,750.0000
+9,FleetModernization,3,Federal Shipping,750.0000

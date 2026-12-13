@@ -1,0 +1,5 @@
+source,target,row_links
+##TempBulkBuffer,Final_BulkPricingAnalysis,61
+Order Details,vw_BulkOrderMetrics,234
+Table_HighValue_BulkLines,##TempBulkBuffer,61
+vw_BulkOrderMetrics,Table_HighValue_BulkLines,61

@@ -1,0 +1,4 @@
+AuditID,OriginalProductID,ProductName,TotalStockValue,HoldingRiskFactor
+1,1,Chai,702.00,15.61
+2,39,Chartreuse verte,1242.00,20.77
+3,76,Lakkalikööri,1026.00,18.87

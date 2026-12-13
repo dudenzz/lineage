@@ -1,0 +1,5 @@
+source,target,row_links
+##TempReorderBuffer,Final_DairyReplenishmentAction,3
+Products,vw_ReorderCandidates,18
+Table_Dairy_Reorder_Queue,##TempReorderBuffer,3
+vw_ReorderCandidates,Table_Dairy_Reorder_Queue,3

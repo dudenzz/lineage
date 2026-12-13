@@ -1,0 +1,5 @@
+source,target,row_links
+##TempDairyBuffer,Final_DairySpoilageRegistry,3
+Products,vw_DairyDegradationMetrics,3
+Table_CriticalDairy_Stock,##TempDairyBuffer,3
+vw_DairyDegradationMetrics,Table_CriticalDairy_Stock,3

@@ -1,0 +1,8 @@
+MaintenanceID,AssetClass,SourcePKID,AssetName,AllocatedBudget
+1,ProductionFacility,2,New Orleans Cajun Delights,551.0000
+2,ProductionFacility,3,Grandma Kelly's Homestead,576.5000
+3,ProductionFacility,16,Bigfoot Breweries,908.0000
+4,ProductionFacility,19,New England Seafood Cannery,984.5000
+5,LogisticsFleet,1,Speedy Express,1200.0000
+6,LogisticsFleet,2,United Package,1200.0000
+7,LogisticsFleet,3,Federal Shipping,1200.0000

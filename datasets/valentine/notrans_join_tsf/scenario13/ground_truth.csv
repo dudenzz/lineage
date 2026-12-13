@@ -1,0 +1,4 @@
+source,target,row_links
+Employees,Table_EmployeeTerritoryRegionLedger,4
+Region,Table_EmployeeTerritoryRegionLedger,4
+Territories,Table_EmployeeTerritoryRegionLedger,4

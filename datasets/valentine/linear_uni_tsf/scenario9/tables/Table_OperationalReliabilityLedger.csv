@@ -1,0 +1,24 @@
+ReliabilityID,AuditContext,SourcePKID,EntityName,CalculatedScore
+1,LogisticsReliability,1,Speedy Express,95.00
+2,LogisticsReliability,2,United Package,95.00
+3,LogisticsReliability,3,Federal Shipping,95.00
+4,SupplyCriticality,2,Chang,41.25
+5,SupplyCriticality,3,Aniseed Syrup,41.25
+6,SupplyCriticality,6,Grandma's Boysenberry Spread,41.25
+7,SupplyCriticality,11,Queso Cabrales,47.50
+8,SupplyCriticality,22,Gustaf's Knäckebröd,41.25
+9,SupplyCriticality,23,Tunnbröd,41.25
+10,SupplyCriticality,25,NuNuCa Nuß-Nougat-Creme,47.50
+11,SupplyCriticality,27,Schoggi Schokolade,47.50
+12,SupplyCriticality,32,Mascarpone Fabioli,41.25
+13,SupplyCriticality,37,Gravad lax,41.25
+14,SupplyCriticality,40,Boston Crab Meat,47.50
+15,SupplyCriticality,43,Ipoh Coffee,41.25
+16,SupplyCriticality,48,Chocolade,41.25
+17,SupplyCriticality,50,Valkoinen suklaa,47.50
+18,SupplyCriticality,52,Filo Mix,41.25
+19,SupplyCriticality,56,Gnocchi di nonna Alice,47.50
+20,SupplyCriticality,61,Sirop d'érable,41.25
+21,SupplyCriticality,64,Wimmers gute Semmelknödel,47.50
+22,SupplyCriticality,70,Outback Lager,47.50
+23,SupplyCriticality,75,Rhönbräu Klosterbier,41.25

@@ -1,0 +1,14 @@
+ProductID,ProductName,SupplierID,UnitsOnOrder,QualityFee,RestockingSurcharge
+2,Chang,1,40,52.00,16.00
+3,Aniseed Syrup,1,70,53.50,20.50
+11,Queso Cabrales,5,30,51.50,14.50
+21,Sir Rodney's Scones,8,40,52.00,16.00
+31,Gorgonzola Telino,14,70,53.50,20.50
+32,Mascarpone Fabioli,14,40,52.00,16.00
+37,Gravad lax,17,50,52.50,17.50
+45,Rogede sild,21,70,53.50,20.50
+48,Chocolade,22,70,53.50,20.50
+49,Maxilaku,23,60,53.00,19.00
+64,Wimmers gute Semmelknödel,12,80,54.00,22.00
+66,Louisiana Hot Spiced Okra,2,100,55.00,25.00
+74,Longlife Tofu,4,20,51.00,13.00

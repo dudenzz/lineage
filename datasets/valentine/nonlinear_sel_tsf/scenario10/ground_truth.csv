@@ -1,0 +1,5 @@
+source,target,row_links
+##TempLuxuryBuffer,Final_LuxuryPricingRegistry,1
+Products,vw_LuxuryTaxMetrics,7
+Table_Premium_Confections,##TempLuxuryBuffer,1
+vw_LuxuryTaxMetrics,Table_Premium_Confections,1

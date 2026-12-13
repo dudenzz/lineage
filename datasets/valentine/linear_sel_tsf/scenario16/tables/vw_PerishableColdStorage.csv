@@ -1,0 +1,41 @@
+ProductID,ProductName,CategoryID,UnitsInStock,UnitPrice,RefrigerationCost,SpoilagePremium
+1,Chai,1,39,18.0000,22.80,3.40
+2,Chang,1,17,19.0000,18.40,3.45
+9,Mishi Kobe Niku,6,29,97.0000,20.80,7.35
+10,Ikura,8,31,31.0000,21.20,4.05
+11,Queso Cabrales,4,22,21.0000,19.40,3.55
+12,Queso Manchego La Pastora,4,86,38.0000,32.20,4.40
+13,Konbu,8,24,6.0000,19.80,2.80
+17,Alice Mutton,6,0,39.0000,15.00,4.45
+18,Carnarvon Tigers,8,42,62.5000,23.40,5.63
+24,Guaraná Fantástica,1,20,4.5000,19.00,2.73
+29,Thüringer Rostbratwurst,6,0,123.7900,15.00,8.69
+30,Nord-Ost Matjeshering,8,10,25.8900,17.00,3.79
+31,Gorgonzola Telino,4,0,12.5000,15.00,3.13
+32,Mascarpone Fabioli,4,9,32.0000,16.80,4.10
+33,Geitost,4,112,2.5000,37.40,2.63
+34,Sasquatch Ale,1,111,14.0000,37.20,3.20
+35,Steeleye Stout,1,20,18.0000,19.00,3.40
+36,Inlagd Sill,8,112,19.0000,37.40,3.45
+37,Gravad lax,8,11,26.0000,17.20,3.80
+38,Côte de Blaye,1,17,263.5000,18.40,15.68
+39,Chartreuse verte,1,69,18.0000,28.80,3.40
+40,Boston Crab Meat,8,123,18.4000,39.60,3.42
+41,Jack's New England Clam Chowder,8,85,9.6500,32.00,2.98
+43,Ipoh Coffee,1,17,46.0000,18.40,4.80
+45,Rogede sild,8,5,9.5000,16.00,2.98
+46,Spegesild,8,95,12.0000,34.00,3.10
+53,Perth Pasties,6,0,32.8000,15.00,4.14
+54,Tourtière,6,21,7.4500,19.20,2.87
+55,Pâté chinois,6,115,24.0000,38.00,3.70
+58,Escargots de Bourgogne,8,62,13.2500,27.40,3.16
+59,Raclette Courdavault,4,79,55.0000,30.80,5.25
+60,Camembert Pierrot,4,19,34.0000,18.80,4.20
+67,Laughing Lumberjack Lager,1,52,14.0000,25.40,3.20
+69,Gudbrandsdalsost,4,26,36.0000,20.20,4.30
+70,Outback Lager,1,15,15.0000,18.00,3.25
+71,Flotemysost,4,26,21.5000,20.20,3.58
+72,Mozzarella di Giovanni,4,14,34.8000,17.80,4.24
+73,Röd Kaviar,8,101,15.0000,35.20,3.25
+75,Rhönbräu Klosterbier,1,125,7.7500,40.00,2.89
+76,Lakkalikööri,1,57,18.0000,26.40,3.40

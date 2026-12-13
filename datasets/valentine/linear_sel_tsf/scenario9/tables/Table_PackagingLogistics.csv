@@ -1,0 +1,8 @@
+LogisticsID,OriginalProductID,ProductName,UnitsInStock,EstimatedWeightLbs,HandlingSurcharge
+1,16,Pavlova,29,2.95,3.75
+2,19,Teatime Chocolate Biscuits,25,2.75,2.92
+3,20,Sir Rodney's Marmalade,40,3.50,10.10
+4,25,NuNuCa Nuß-Nougat-Creme,76,5.30,3.40
+5,27,Schoggi Schokolade,49,3.95,6.39
+6,47,Zaanse koeken,36,3.30,2.95
+7,50,Valkoinen suklaa,65,4.75,3.63

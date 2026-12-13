@@ -1,0 +1,4 @@
+QueueLogID,OriginalOrderID,OriginalProductID,HandlingComplexityScore,BinAllocationVolume
+1,10776,51,71.81,213.00
+2,11017,59,70.51,193.00
+3,11030,59,69.08,173.00

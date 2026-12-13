@@ -1,0 +1,3 @@
+source,target,row_links
+Products,Table_InventoryFinancialsLedger,13
+Suppliers,Table_InventoryFinancialsLedger,13

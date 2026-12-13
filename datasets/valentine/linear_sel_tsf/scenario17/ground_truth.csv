@@ -1,0 +1,5 @@
+source,target,row_links
+##TempSupplierBuffer,Final_SupplierComplianceReport,1
+Products,vw_SupplierQualityMetrics,13
+Table_SupplierPenalties,##TempSupplierBuffer,1
+vw_SupplierQualityMetrics,Table_SupplierPenalties,1

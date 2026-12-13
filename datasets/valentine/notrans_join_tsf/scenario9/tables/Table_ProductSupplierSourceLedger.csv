@@ -1,0 +1,6 @@
+SourceAuditID,ProductID,SupplierID,ProductName,CompanyName,ContactTitle,UnitsInStock
+1,38,18,Côte de Blaye,Aux joyeux ecclésiastiques,Sales Manager,17
+2,39,18,Chartreuse verte,Aux joyeux ecclésiastiques,Sales Manager,69
+3,58,27,Escargots de Bourgogne,Escargots Nouveaux,Sales Manager,62
+4,59,28,Raclette Courdavault,Gai pâturage,Sales Representative,79
+5,60,28,Camembert Pierrot,Gai pâturage,Sales Representative,19

@@ -1,0 +1,5 @@
+source,target,row_links
+##TempPackagingBuffer,Final_FulfillmentReport,7
+Products,vw_PackagingMetrics,48
+Table_PackagingLogistics,##TempPackagingBuffer,7
+vw_PackagingMetrics,Table_PackagingLogistics,7

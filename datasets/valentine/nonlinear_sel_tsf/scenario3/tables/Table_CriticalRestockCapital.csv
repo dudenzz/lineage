@@ -1,0 +1,12 @@
+RestockLogID,OriginalProductID,ProductName,PendingCapital,SpaceAllocationIndex
+1,2,Chang,760.00,100.00
+2,3,Aniseed Syrup,700.00,202.00
+3,11,Queso Cabrales,630.00,70.00
+4,31,Gorgonzola Telino,875.00,202.00
+5,32,Mascarpone Fabioli,1280.00,100.00
+6,37,Gravad lax,1300.00,132.00
+7,45,Rogede sild,665.00,202.00
+8,48,Chocolade,892.50,202.00
+9,49,Maxilaku,1200.00,166.00
+10,64,Wimmers gute Semmelknödel,2660.00,239.00
+11,66,Louisiana Hot Spiced Okra,1700.00,316.00

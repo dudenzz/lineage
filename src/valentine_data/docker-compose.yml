@@ -1,0 +1,18 @@
+# Local SQL Server for building the Valentine dataset.
+#   docker compose -f src/valentine_data/docker-compose.yml up -d
+# Dev-only credentials; the server listens on localhost only.
+services:
+  mssql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: lineage-mssql
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "${LINEAGE_DB_PASSWORD:-Lineage_dev_2026!}"
+      MSSQL_MEMORY_LIMIT_MB: "1536"
+    ports:
+      - "127.0.0.1:1433:1433"
+    volumes:
+      - lineage-mssql-data:/var/opt/mssql
+
+volumes:
+  lineage-mssql-data:

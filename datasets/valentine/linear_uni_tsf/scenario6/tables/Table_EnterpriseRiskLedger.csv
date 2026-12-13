@@ -1,0 +1,73 @@
+RiskID,ExposureDomain,SourcePKID,EntityName,CalculatedRiskScore
+1,MarketExposure,ALFKI,Alfreds Futterkiste,75.00
+2,MarketExposure,ANATR,Ana Trujillo Emparedados y helados,75.00
+3,MarketExposure,ANTON,Antonio Moreno Taquería,75.00
+4,MarketExposure,AROUT,Around the Horn,75.00
+5,MarketExposure,BERGS,Berglunds snabbköp,75.00
+6,MarketExposure,BLAUS,Blauer See Delikatessen,75.00
+7,MarketExposure,BLONP,Blondesddsl père et fils,75.00
+8,MarketExposure,BOLID,Bólido Comidas preparadas,75.00
+9,MarketExposure,BONAP,Bon app',75.00
+10,MarketExposure,BSBEV,B's Beverages,75.00
+11,MarketExposure,CACTU,Cactus Comidas para llevar,75.00
+12,MarketExposure,CENTC,Centro comercial Moctezuma,75.00
+13,MarketExposure,CHOPS,Chop-suey Chinese,75.00
+14,MarketExposure,CONSH,Consolidated Holdings,75.00
+15,MarketExposure,DRACD,Drachenblut Delikatessen,75.00
+16,MarketExposure,DUMON,Du monde entier,75.00
+17,MarketExposure,EASTC,Eastern Connection,75.00
+18,MarketExposure,ERNSH,Ernst Handel,75.00
+19,MarketExposure,FISSA,FISSA Fabrica Inter. Salchichas S.A.,75.00
+20,MarketExposure,FOLIG,Folies gourmandes,75.00
+21,MarketExposure,FOLKO,Folk och fä HB,75.00
+22,MarketExposure,FRANK,Frankenversand,75.00
+23,MarketExposure,FRANR,France restauration,75.00
+24,MarketExposure,FRANS,Franchi S.p.A.,75.00
+25,MarketExposure,FURIB,Furia Bacalhau e Frutos do Mar,75.00
+26,MarketExposure,GALED,Galería del gastrónomo,75.00
+27,MarketExposure,GODOS,Godos Cocina Típica,75.00
+28,MarketExposure,KOENE,Königlich Essen,75.00
+29,MarketExposure,LACOR,La corne d'abondance,75.00
+30,MarketExposure,LAMAI,La maison d'Asie,75.00
+31,MarketExposure,LEHMS,Lehmanns Marktstand,75.00
+32,MarketExposure,MAGAA,Magazzini Alimentari Riuniti,75.00
+33,MarketExposure,MAISD,Maison Dewey,75.00
+34,MarketExposure,MORGK,Morgenstern Gesundkost,75.00
+35,MarketExposure,NORTS,North/South,75.00
+36,MarketExposure,OCEAN,Océano Atlántico Ltda.,75.00
+37,MarketExposure,OTTIK,Ottilies Käseladen,75.00
+38,MarketExposure,PARIS,Paris spécialités,75.00
+39,MarketExposure,PERIC,Pericles Comidas clásicas,75.00
+40,MarketExposure,PICCO,Piccolo und mehr,75.00
+41,MarketExposure,PRINI,Princesa Isabel Vinhos,75.00
+42,MarketExposure,QUICK,QUICK-Stop,75.00
+43,MarketExposure,RANCH,Rancho grande,75.00
+44,MarketExposure,REGGC,Reggiani Caseifici,75.00
+45,MarketExposure,RICSU,Richter Supermarkt,75.00
+46,MarketExposure,ROMEY,Romero y tomillo,75.00
+47,MarketExposure,SANTG,Santé Gourmet,75.00
+48,MarketExposure,SEVES,Seven Seas Imports,75.00
+49,MarketExposure,SIMOB,Simons bistro,75.00
+50,MarketExposure,SPECD,Spécialités du monde,75.00
+51,MarketExposure,SUPRD,Suprêmes délices,75.00
+52,MarketExposure,TOMSP,Toms Spezialitäten,75.00
+53,MarketExposure,TORTU,Tortuga Restaurante,75.00
+54,MarketExposure,VAFFE,Vaffeljernet,75.00
+55,MarketExposure,VICTE,Victuailles en stock,75.00
+56,MarketExposure,VINET,Vins et alcools Chevalier,75.00
+57,MarketExposure,WANDK,Die Wandernde Kuh,75.00
+58,MarketExposure,WARTH,Wartian Herkku,75.00
+59,MarketExposure,WILMK,Wilman Kala,75.00
+60,MarketExposure,WOLZA,Wolski  Zajazd,75.00
+61,SupplyExposure,5,Chef Anton's Gumbo Mix,100.00
+62,SupplyExposure,8,Northwoods Cranberry Sauce,97.00
+63,SupplyExposure,17,Alice Mutton,100.00
+64,SupplyExposure,21,Sir Rodney's Scones,98.50
+65,SupplyExposure,29,Thüringer Rostbratwurst,100.00
+66,SupplyExposure,31,Gorgonzola Telino,100.00
+67,SupplyExposure,32,Mascarpone Fabioli,95.50
+68,SupplyExposure,45,Rogede sild,97.50
+69,SupplyExposure,53,Perth Pasties,100.00
+70,SupplyExposure,66,Louisiana Hot Spiced Okra,98.00
+71,SupplyExposure,68,Scottish Longbreads,97.00
+72,SupplyExposure,74,Longlife Tofu,98.00

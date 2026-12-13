@@ -1,0 +1,5 @@
+source,target,row_links
+##TempProductBuffer,Final_ProductReport,11
+Products,vw_IntlProductPricing,69
+Table_IntlProducts,##TempProductBuffer,11
+vw_IntlProductPricing,Table_IntlProducts,11

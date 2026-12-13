@@ -1,0 +1,5 @@
+source,target,row_links
+##TempClearanceBuffer,Final_ClearanceArchival,1
+Products,vw_DiscontinuedProducts,8
+Table_Beverage_Clearance,##TempClearanceBuffer,1
+vw_DiscontinuedProducts,Table_Beverage_Clearance,1

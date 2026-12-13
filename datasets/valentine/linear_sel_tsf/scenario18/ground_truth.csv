@@ -1,0 +1,5 @@
+source,target,row_links
+##TempCustomsBuffer,Final_BrokerageAuditReport,255
+Orders,vw_IntlCustomsMetrics,678
+Table_EuropeanCustoms,##TempCustomsBuffer,255
+vw_IntlCustomsMetrics,Table_EuropeanCustoms,255

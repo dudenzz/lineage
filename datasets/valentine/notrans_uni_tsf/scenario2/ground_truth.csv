@@ -1,0 +1,4 @@
+source,target,row_links
+Customers,Table_GlobalLocations,91
+Employees,Table_GlobalLocations,9
+Suppliers,Table_GlobalLocations,29

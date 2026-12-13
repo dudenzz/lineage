@@ -1,0 +1,71 @@
+LedgerID,SourceSystem,OriginalPKID,EntityName,RawStockCount,EstimatedValue
+1,ProductStore,1,Chai,39,654.5000
+2,ProductStore,2,Chang,17,313.5000
+3,ProductStore,3,Aniseed Syrup,13,251.5000
+4,ProductStore,4,Chef Anton's Cajun Seasoning,53,871.5000
+5,ProductStore,6,Grandma's Boysenberry Spread,120,1910.0000
+6,ProductStore,7,Uncle Bob's Organic Dried Pears,15,282.5000
+7,ProductStore,8,Northwoods Cranberry Sauce,6,143.0000
+8,ProductStore,10,Ikura,31,530.5000
+9,ProductStore,11,Queso Cabrales,22,391.0000
+10,ProductStore,12,Queso Manchego La Pastora,86,1383.0000
+11,ProductStore,13,Konbu,24,422.0000
+12,ProductStore,14,Tofu,35,592.5000
+13,ProductStore,15,Genen Shouyu,39,654.5000
+14,ProductStore,16,Pavlova,29,499.5000
+15,ProductStore,18,Carnarvon Tigers,42,701.0000
+16,ProductStore,19,Teatime Chocolate Biscuits,25,437.5000
+17,ProductStore,20,Sir Rodney's Marmalade,40,670.0000
+18,ProductStore,21,Sir Rodney's Scones,3,96.5000
+19,ProductStore,22,Gustaf's Knäckebröd,104,1662.0000
+20,ProductStore,23,Tunnbröd,61,995.5000
+21,ProductStore,25,NuNuCa Nuß-Nougat-Creme,76,1228.0000
+22,ProductStore,26,Gumbär Gummibärchen,15,282.5000
+23,ProductStore,27,Schoggi Schokolade,49,809.5000
+24,ProductStore,30,Nord-Ost Matjeshering,10,205.0000
+25,ProductStore,31,Gorgonzola Telino,0,50.0000
+26,ProductStore,32,Mascarpone Fabioli,9,189.5000
+27,ProductStore,33,Geitost,112,1786.0000
+28,ProductStore,34,Sasquatch Ale,111,1770.5000
+29,ProductStore,35,Steeleye Stout,20,360.0000
+30,ProductStore,36,Inlagd Sill,112,1786.0000
+31,ProductStore,37,Gravad lax,11,220.5000
+32,ProductStore,38,Côte de Blaye,17,313.5000
+33,ProductStore,39,Chartreuse verte,69,1119.5000
+34,ProductStore,40,Boston Crab Meat,123,1956.5000
+35,ProductStore,41,Jack's New England Clam Chowder,85,1367.5000
+36,ProductStore,43,Ipoh Coffee,17,313.5000
+37,ProductStore,44,Gula Malacca,27,468.5000
+38,ProductStore,45,Rogede sild,5,127.5000
+39,ProductStore,46,Spegesild,95,1522.5000
+40,ProductStore,47,Zaanse koeken,36,608.0000
+41,ProductStore,48,Chocolade,15,282.5000
+42,ProductStore,49,Maxilaku,10,205.0000
+43,ProductStore,50,Valkoinen suklaa,65,1057.5000
+44,ProductStore,51,Manjimup Dried Apples,20,360.0000
+45,ProductStore,52,Filo Mix,38,639.0000
+46,ProductStore,54,Tourtière,21,375.5000
+47,ProductStore,55,Pâté chinois,115,1832.5000
+48,ProductStore,56,Gnocchi di nonna Alice,21,375.5000
+49,ProductStore,57,Ravioli Angelo,36,608.0000
+50,ProductStore,58,Escargots de Bourgogne,62,1011.0000
+51,ProductStore,59,Raclette Courdavault,79,1274.5000
+52,ProductStore,60,Camembert Pierrot,19,344.5000
+53,ProductStore,61,Sirop d'érable,113,1801.5000
+54,ProductStore,62,Tarte au sucre,17,313.5000
+55,ProductStore,63,Vegie-spread,24,422.0000
+56,ProductStore,64,Wimmers gute Semmelknödel,22,391.0000
+57,ProductStore,65,Louisiana Fiery Hot Pepper Sauce,76,1228.0000
+58,ProductStore,66,Louisiana Hot Spiced Okra,4,112.0000
+59,ProductStore,67,Laughing Lumberjack Lager,52,856.0000
+60,ProductStore,68,Scottish Longbreads,6,143.0000
+61,ProductStore,69,Gudbrandsdalsost,26,453.0000
+62,ProductStore,70,Outback Lager,15,282.5000
+63,ProductStore,71,Flotemysost,26,453.0000
+64,ProductStore,72,Mozzarella di Giovanni,14,267.0000
+65,ProductStore,73,Röd Kaviar,101,1615.5000
+66,ProductStore,74,Longlife Tofu,4,112.0000
+67,ProductStore,75,Rhönbräu Klosterbier,125,1987.5000
+68,ProductStore,76,Lakkalikööri,57,933.5000
+69,ProductStore,77,Original Frankfurter grüne Soße,32,546.0000
+70,SupplierAsset,16,Bigfoot Breweries,0,500.0000

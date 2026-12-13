@@ -1,0 +1,5 @@
+source,target,row_links
+##TempFragileBuffer,Final_FragilePackagingRegistry,8
+Products,vw_FragileProducts,15
+Table_Beverage_Bottles,##TempFragileBuffer,8
+vw_FragileProducts,Table_Beverage_Bottles,8

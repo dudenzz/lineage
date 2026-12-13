@@ -1,0 +1,5 @@
+source,target,row_links
+##TempQABuffer,Final_QAComplianceReport,8
+Products,vw_ProductQAMetrics,53
+Table_QASchedule,##TempQABuffer,8
+vw_ProductQAMetrics,Table_QASchedule,8

@@ -1,0 +1,71 @@
+SecurityID,AuditDomain,SourcePKID,EntityLabel,IntegrityMetric
+1,InternalClearance,5,Buchanan,52.75
+2,ExternalTrust,ALFKI,Alfreds Futterkiste,90.00
+3,ExternalTrust,ANATR,Ana Trujillo Emparedados y helados,90.00
+4,ExternalTrust,AROUT,Around the Horn,90.00
+5,ExternalTrust,BERGS,Berglunds snabbköp,90.00
+6,ExternalTrust,BLAUS,Blauer See Delikatessen,90.00
+7,ExternalTrust,BLONP,Blondesddsl père et fils,90.00
+8,ExternalTrust,BOLID,Bólido Comidas preparadas,90.00
+9,ExternalTrust,BONAP,Bon app',90.00
+10,ExternalTrust,BOTTM,Bottom-Dollar Markets,90.00
+11,ExternalTrust,CACTU,Cactus Comidas para llevar,90.00
+12,ExternalTrust,CENTC,Centro comercial Moctezuma,90.00
+13,ExternalTrust,CONSH,Consolidated Holdings,90.00
+14,ExternalTrust,DRACD,Drachenblut Delikatessen,90.00
+15,ExternalTrust,DUMON,Du monde entier,90.00
+16,ExternalTrust,EASTC,Eastern Connection,90.00
+17,ExternalTrust,ERNSH,Ernst Handel,90.00
+18,ExternalTrust,FISSA,FISSA Fabrica Inter. Salchichas S.A.,90.00
+19,ExternalTrust,FOLIG,Folies gourmandes,90.00
+20,ExternalTrust,FRANK,Frankenversand,90.00
+21,ExternalTrust,FRANR,France restauration,90.00
+22,ExternalTrust,FRANS,Franchi S.p.A.,90.00
+23,ExternalTrust,FURIB,Furia Bacalhau e Frutos do Mar,90.00
+24,ExternalTrust,GALED,Galería del gastrónomo,90.00
+25,ExternalTrust,GROSR,GROSELLA-Restaurante,90.00
+26,ExternalTrust,HANAR,Hanari Carnes,90.00
+27,ExternalTrust,HILAA,HILARION-Abastos,90.00
+28,ExternalTrust,HUNGC,Hungry Coyote Import Store,90.00
+29,ExternalTrust,HUNGO,Hungry Owl All-Night Grocers,90.00
+30,ExternalTrust,LACOR,La corne d'abondance,90.00
+31,ExternalTrust,LAMAI,La maison d'Asie,90.00
+32,ExternalTrust,LAUGB,Laughing Bacchus Wine Cellars,90.00
+33,ExternalTrust,LAZYK,Lazy K Kountry Store,90.00
+34,ExternalTrust,LEHMS,Lehmanns Marktstand,90.00
+35,ExternalTrust,LILAS,LILA-Supermercado,90.00
+36,ExternalTrust,LINOD,LINO-Delicateses,90.00
+37,ExternalTrust,LONEP,Lonesome Pine Restaurant,90.00
+38,ExternalTrust,MAGAA,Magazzini Alimentari Riuniti,90.00
+39,ExternalTrust,MAISD,Maison Dewey,90.00
+40,ExternalTrust,MEREP,Mère Paillarde,90.00
+41,ExternalTrust,NORTS,North/South,90.00
+42,ExternalTrust,OCEAN,Océano Atlántico Ltda.,90.00
+43,ExternalTrust,OLDWO,Old World Delicatessen,90.00
+44,ExternalTrust,OTTIK,Ottilies Käseladen,90.00
+45,ExternalTrust,PARIS,Paris spécialités,90.00
+46,ExternalTrust,PERIC,Pericles Comidas clásicas,90.00
+47,ExternalTrust,PICCO,Piccolo und mehr,90.00
+48,ExternalTrust,QUEDE,Que Delícia,90.00
+49,ExternalTrust,RANCH,Rancho grande,90.00
+50,ExternalTrust,RATTC,Rattlesnake Canyon Grocery,90.00
+51,ExternalTrust,REGGC,Reggiani Caseifici,90.00
+52,ExternalTrust,ROMEY,Romero y tomillo,90.00
+53,ExternalTrust,SANTG,Santé Gourmet,90.00
+54,ExternalTrust,SEVES,Seven Seas Imports,90.00
+55,ExternalTrust,SIMOB,Simons bistro,90.00
+56,ExternalTrust,SPECD,Spécialités du monde,90.00
+57,ExternalTrust,SPLIR,Split Rail Beer & Ale,90.00
+58,ExternalTrust,SUPRD,Suprêmes délices,90.00
+59,ExternalTrust,THECR,The Cracker Box,90.00
+60,ExternalTrust,TOMSP,Toms Spezialitäten,90.00
+61,ExternalTrust,TRADH,Tradição Hipermercados,90.00
+62,ExternalTrust,TRAIH,Trail's Head Gourmet Provisioners,90.00
+63,ExternalTrust,VAFFE,Vaffeljernet,90.00
+64,ExternalTrust,VICTE,Victuailles en stock,90.00
+65,ExternalTrust,VINET,Vins et alcools Chevalier,90.00
+66,ExternalTrust,WANDK,Die Wandernde Kuh,90.00
+67,ExternalTrust,WARTH,Wartian Herkku,90.00
+68,ExternalTrust,WHITC,White Clover Markets,90.00
+69,ExternalTrust,WILMK,Wilman Kala,90.00
+70,ExternalTrust,WOLZA,Wolski  Zajazd,90.00

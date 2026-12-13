@@ -1,0 +1,9 @@
+ProductID,ProductName,CategoryID,UnitPrice,DepreciationExpense,SalvageValue
+5,Chef Anton's Gumbo Mix,2,21.3500,4.64,10.34
+9,Mishi Kobe Niku,6,97.0000,12.20,29.25
+17,Alice Mutton,6,39.0000,6.40,14.75
+24,Guaraná Fantástica,1,4.5000,2.95,6.13
+28,Rössle Sauerkraut,7,45.6000,7.06,16.40
+29,Thüringer Rostbratwurst,6,123.7900,14.88,35.95
+42,Singaporean Hokkien Fried Mee,5,14.0000,3.90,8.50
+53,Perth Pasties,6,32.8000,5.78,13.20

@@ -1,0 +1,73 @@
+ProductID,ProductName,CategoryID,UnitsInStock,EnergySurcharge,RecyclingFee
+1,Chai,1,39,18.12,13.18
+2,Chang,1,17,16.36,10.54
+3,Aniseed Syrup,2,13,16.04,10.06
+4,Chef Anton's Cajun Seasoning,2,53,19.24,14.86
+6,Grandma's Boysenberry Spread,2,120,24.60,22.90
+7,Uncle Bob's Organic Dried Pears,7,15,16.20,10.30
+8,Northwoods Cranberry Sauce,2,6,15.48,9.22
+9,Mishi Kobe Niku,6,29,17.32,11.98
+10,Ikura,8,31,17.48,12.22
+11,Queso Cabrales,4,22,16.76,11.14
+12,Queso Manchego La Pastora,4,86,21.88,18.82
+13,Konbu,8,24,16.92,11.38
+14,Tofu,7,35,17.80,12.70
+15,Genen Shouyu,2,39,18.12,13.18
+16,Pavlova,3,29,17.32,11.98
+18,Carnarvon Tigers,8,42,18.36,13.54
+19,Teatime Chocolate Biscuits,3,25,17.00,11.50
+20,Sir Rodney's Marmalade,3,40,18.20,13.30
+21,Sir Rodney's Scones,3,3,15.24,8.86
+22,Gustaf's Knäckebröd,5,104,23.32,20.98
+23,Tunnbröd,5,61,19.88,15.82
+24,Guaraná Fantástica,1,20,16.60,10.90
+25,NuNuCa Nuß-Nougat-Creme,3,76,21.08,17.62
+26,Gumbär Gummibärchen,3,15,16.20,10.30
+27,Schoggi Schokolade,3,49,18.92,14.38
+28,Rössle Sauerkraut,7,26,17.08,11.62
+30,Nord-Ost Matjeshering,8,10,15.80,9.70
+32,Mascarpone Fabioli,4,9,15.72,9.58
+33,Geitost,4,112,23.96,21.94
+34,Sasquatch Ale,1,111,23.88,21.82
+35,Steeleye Stout,1,20,16.60,10.90
+36,Inlagd Sill,8,112,23.96,21.94
+37,Gravad lax,8,11,15.88,9.82
+38,Côte de Blaye,1,17,16.36,10.54
+39,Chartreuse verte,1,69,20.52,16.78
+40,Boston Crab Meat,8,123,24.84,23.26
+41,Jack's New England Clam Chowder,8,85,21.80,18.70
+42,Singaporean Hokkien Fried Mee,5,26,17.08,11.62
+43,Ipoh Coffee,1,17,16.36,10.54
+44,Gula Malacca,2,27,17.16,11.74
+45,Rogede sild,8,5,15.40,9.10
+46,Spegesild,8,95,22.60,19.90
+47,Zaanse koeken,3,36,17.88,12.82
+48,Chocolade,3,15,16.20,10.30
+49,Maxilaku,3,10,15.80,9.70
+50,Valkoinen suklaa,3,65,20.20,16.30
+51,Manjimup Dried Apples,7,20,16.60,10.90
+52,Filo Mix,5,38,18.04,13.06
+54,Tourtière,6,21,16.68,11.02
+55,Pâté chinois,6,115,24.20,22.30
+56,Gnocchi di nonna Alice,5,21,16.68,11.02
+57,Ravioli Angelo,5,36,17.88,12.82
+58,Escargots de Bourgogne,8,62,19.96,15.94
+59,Raclette Courdavault,4,79,21.32,17.98
+60,Camembert Pierrot,4,19,16.52,10.78
+61,Sirop d'érable,2,113,24.04,22.06
+62,Tarte au sucre,3,17,16.36,10.54
+63,Vegie-spread,2,24,16.92,11.38
+64,Wimmers gute Semmelknödel,5,22,16.76,11.14
+65,Louisiana Fiery Hot Pepper Sauce,2,76,21.08,17.62
+66,Louisiana Hot Spiced Okra,2,4,15.32,8.98
+67,Laughing Lumberjack Lager,1,52,19.16,14.74
+68,Scottish Longbreads,3,6,15.48,9.22
+69,Gudbrandsdalsost,4,26,17.08,11.62
+70,Outback Lager,1,15,16.20,10.30
+71,Flotemysost,4,26,17.08,11.62
+72,Mozzarella di Giovanni,4,14,16.12,10.18
+73,Röd Kaviar,8,101,23.08,20.62
+74,Longlife Tofu,7,4,15.32,8.98
+75,Rhönbräu Klosterbier,1,125,25.00,23.50
+76,Lakkalikööri,1,57,19.56,15.34
+77,Original Frankfurter grüne Soße,2,32,17.56,12.34

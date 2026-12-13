@@ -1,0 +1,4 @@
+source,target,row_links
+Categories,Table_InventoryVelocityLedger,9
+Products,Table_InventoryVelocityLedger,9
+Suppliers,Table_InventoryVelocityLedger,9

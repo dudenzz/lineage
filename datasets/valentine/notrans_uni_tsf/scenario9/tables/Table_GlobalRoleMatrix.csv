@@ -1,0 +1,130 @@
+MatrixID,Domain,OriginalEntityID,JobTitle
+1,CustomerContact,ALFKI,Sales Representative
+2,CustomerContact,ANATR,Owner
+3,CustomerContact,ANTON,Owner
+4,CustomerContact,AROUT,Sales Representative
+5,CustomerContact,BERGS,Order Administrator
+6,CustomerContact,BLAUS,Sales Representative
+7,CustomerContact,BLONP,Marketing Manager
+8,CustomerContact,BOLID,Owner
+9,CustomerContact,BONAP,Owner
+10,CustomerContact,BOTTM,Accounting Manager
+11,CustomerContact,BSBEV,Sales Representative
+12,CustomerContact,CACTU,Sales Agent
+13,CustomerContact,CENTC,Marketing Manager
+14,CustomerContact,CHOPS,Owner
+15,CustomerContact,COMMI,Sales Associate
+16,CustomerContact,CONSH,Sales Representative
+17,CustomerContact,DRACD,Order Administrator
+18,CustomerContact,DUMON,Owner
+19,CustomerContact,EASTC,Sales Agent
+20,CustomerContact,ERNSH,Sales Manager
+21,CustomerContact,FAMIA,Marketing Assistant
+22,CustomerContact,FISSA,Accounting Manager
+23,CustomerContact,FOLIG,Assistant Sales Agent
+24,CustomerContact,FOLKO,Owner
+25,CustomerContact,FRANK,Marketing Manager
+26,CustomerContact,FRANR,Marketing Manager
+27,CustomerContact,FRANS,Sales Representative
+28,CustomerContact,FURIB,Sales Manager
+29,CustomerContact,GALED,Marketing Manager
+30,CustomerContact,GODOS,Sales Manager
+31,CustomerContact,GOURL,Sales Associate
+32,CustomerContact,GREAL,Marketing Manager
+33,CustomerContact,GROSR,Owner
+34,CustomerContact,HANAR,Accounting Manager
+35,CustomerContact,HILAA,Sales Representative
+36,CustomerContact,HUNGC,Sales Representative
+37,CustomerContact,HUNGO,Sales Associate
+38,CustomerContact,ISLAT,Marketing Manager
+39,CustomerContact,KOENE,Sales Associate
+40,CustomerContact,LACOR,Sales Representative
+41,CustomerContact,LAMAI,Sales Manager
+42,CustomerContact,LAUGB,Marketing Assistant
+43,CustomerContact,LAZYK,Marketing Manager
+44,CustomerContact,LEHMS,Sales Representative
+45,CustomerContact,LETSS,Owner
+46,CustomerContact,LILAS,Accounting Manager
+47,CustomerContact,LINOD,Owner
+48,CustomerContact,LONEP,Sales Manager
+49,CustomerContact,MAGAA,Marketing Manager
+50,CustomerContact,MAISD,Sales Agent
+51,CustomerContact,MEREP,Marketing Assistant
+52,CustomerContact,MORGK,Marketing Assistant
+53,CustomerContact,NORTS,Sales Associate
+54,CustomerContact,OCEAN,Sales Agent
+55,CustomerContact,OLDWO,Sales Representative
+56,CustomerContact,OTTIK,Owner
+57,CustomerContact,PARIS,Owner
+58,CustomerContact,PERIC,Sales Representative
+59,CustomerContact,PICCO,Sales Manager
+60,CustomerContact,PRINI,Sales Representative
+61,CustomerContact,QUEDE,Accounting Manager
+62,CustomerContact,QUEEN,Marketing Assistant
+63,CustomerContact,QUICK,Accounting Manager
+64,CustomerContact,RANCH,Sales Representative
+65,CustomerContact,RATTC,Assistant Sales Representative
+66,CustomerContact,REGGC,Sales Associate
+67,CustomerContact,RICAR,Assistant Sales Agent
+68,CustomerContact,RICSU,Sales Manager
+69,CustomerContact,ROMEY,Accounting Manager
+70,CustomerContact,SANTG,Owner
+71,CustomerContact,SAVEA,Sales Representative
+72,CustomerContact,SEVES,Sales Manager
+73,CustomerContact,SIMOB,Owner
+74,CustomerContact,SPECD,Marketing Manager
+75,CustomerContact,SPLIR,Sales Manager
+76,CustomerContact,SUPRD,Accounting Manager
+77,CustomerContact,THEBI,Marketing Manager
+78,CustomerContact,THECR,Marketing Assistant
+79,CustomerContact,TOMSP,Marketing Manager
+80,CustomerContact,TORTU,Owner
+81,CustomerContact,TRADH,Sales Representative
+82,CustomerContact,TRAIH,Sales Associate
+83,CustomerContact,VAFFE,Sales Manager
+84,CustomerContact,VICTE,Sales Agent
+85,CustomerContact,VINET,Accounting Manager
+86,CustomerContact,WANDK,Sales Representative
+87,CustomerContact,WARTH,Accounting Manager
+88,CustomerContact,WELLI,Sales Manager
+89,CustomerContact,WHITC,Owner
+90,CustomerContact,WILMK,Owner/Marketing Assistant
+91,CustomerContact,WOLZA,Owner
+92,SupplierContact,1,Purchasing Manager
+93,SupplierContact,2,Order Administrator
+94,SupplierContact,3,Sales Representative
+95,SupplierContact,4,Marketing Manager
+96,SupplierContact,5,Export Administrator
+97,SupplierContact,6,Marketing Representative
+98,SupplierContact,7,Marketing Manager
+99,SupplierContact,8,Sales Representative
+100,SupplierContact,9,Sales Agent
+101,SupplierContact,10,Marketing Manager
+102,SupplierContact,11,Sales Manager
+103,SupplierContact,12,International Marketing Mgr.
+104,SupplierContact,13,Coordinator Foreign Markets
+105,SupplierContact,14,Sales Representative
+106,SupplierContact,15,Marketing Manager
+107,SupplierContact,16,Regional Account Rep.
+108,SupplierContact,17,Sales Representative
+109,SupplierContact,18,Sales Manager
+110,SupplierContact,19,Wholesale Account Agent
+111,SupplierContact,20,Owner
+112,SupplierContact,21,Sales Manager
+113,SupplierContact,22,Accounting Manager
+114,SupplierContact,23,Product Manager
+115,SupplierContact,24,Sales Representative
+116,SupplierContact,25,Marketing Manager
+117,SupplierContact,26,Order Administrator
+118,SupplierContact,27,Sales Manager
+119,SupplierContact,28,Sales Representative
+120,SupplierContact,29,Accounting Manager
+121,InternalEmployee,1,Sales Representative
+122,InternalEmployee,2,"Vice President, Sales"
+123,InternalEmployee,3,Sales Representative
+124,InternalEmployee,4,Sales Representative
+125,InternalEmployee,5,Sales Manager
+126,InternalEmployee,6,Sales Representative
+127,InternalEmployee,7,Sales Representative
+128,InternalEmployee,8,Inside Sales Coordinator
+129,InternalEmployee,9,Sales Representative

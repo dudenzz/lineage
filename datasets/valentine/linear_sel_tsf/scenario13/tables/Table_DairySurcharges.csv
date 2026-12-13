@@ -1,0 +1,10 @@
+SurchargeID,OriginalProductID,ProductName,UnitsInStock,EnergySurcharge,RecyclingFee
+1,11,Queso Cabrales,22,16.76,11.14
+2,12,Queso Manchego La Pastora,86,21.88,18.82
+3,32,Mascarpone Fabioli,9,15.72,9.58
+4,33,Geitost,112,23.96,21.94
+5,59,Raclette Courdavault,79,21.32,17.98
+6,60,Camembert Pierrot,19,16.52,10.78
+7,69,Gudbrandsdalsost,26,17.08,11.62
+8,71,Flotemysost,26,17.08,11.62
+9,72,Mozzarella di Giovanni,14,16.12,10.18

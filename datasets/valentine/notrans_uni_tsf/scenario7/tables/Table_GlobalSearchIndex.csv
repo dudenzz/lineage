@@ -1,0 +1,89 @@
+SearchID,EntityDomain,OriginalEntityID,SearchableName
+1,Product,17,Alice Mutton
+2,Product,3,Aniseed Syrup
+3,Product,40,Boston Crab Meat
+4,Product,60,Camembert Pierrot
+5,Product,18,Carnarvon Tigers
+6,Product,1,Chai
+7,Product,2,Chang
+8,Product,39,Chartreuse verte
+9,Product,4,Chef Anton's Cajun Seasoning
+10,Product,5,Chef Anton's Gumbo Mix
+11,Product,48,Chocolade
+12,Product,38,Côte de Blaye
+13,Product,58,Escargots de Bourgogne
+14,Product,52,Filo Mix
+15,Product,71,Flotemysost
+16,Product,33,Geitost
+17,Product,15,Genen Shouyu
+18,Product,56,Gnocchi di nonna Alice
+19,Product,31,Gorgonzola Telino
+20,Product,6,Grandma's Boysenberry Spread
+21,Product,37,Gravad lax
+22,Product,24,Guaraná Fantástica
+23,Product,69,Gudbrandsdalsost
+24,Product,44,Gula Malacca
+25,Product,26,Gumbär Gummibärchen
+26,Product,22,Gustaf's Knäckebröd
+27,Product,10,Ikura
+28,Product,36,Inlagd Sill
+29,Product,43,Ipoh Coffee
+30,Product,41,Jack's New England Clam Chowder
+31,Product,13,Konbu
+32,Product,76,Lakkalikööri
+33,Product,67,Laughing Lumberjack Lager
+34,Product,74,Longlife Tofu
+35,Product,65,Louisiana Fiery Hot Pepper Sauce
+36,Product,66,Louisiana Hot Spiced Okra
+37,Product,51,Manjimup Dried Apples
+38,Product,32,Mascarpone Fabioli
+39,Product,49,Maxilaku
+40,Product,9,Mishi Kobe Niku
+41,Product,72,Mozzarella di Giovanni
+42,Product,30,Nord-Ost Matjeshering
+43,Product,8,Northwoods Cranberry Sauce
+44,Product,25,NuNuCa Nuß-Nougat-Creme
+45,Product,77,Original Frankfurter grüne Soße
+46,Product,70,Outback Lager
+47,Product,55,Pâté chinois
+48,Product,16,Pavlova
+49,Product,53,Perth Pasties
+50,Product,11,Queso Cabrales
+51,Product,12,Queso Manchego La Pastora
+52,Product,59,Raclette Courdavault
+53,Product,57,Ravioli Angelo
+54,Product,75,Rhönbräu Klosterbier
+55,Product,73,Röd Kaviar
+56,Product,45,Rogede sild
+57,Product,28,Rössle Sauerkraut
+58,Product,34,Sasquatch Ale
+59,Product,27,Schoggi Schokolade
+60,Product,68,Scottish Longbreads
+61,Product,42,Singaporean Hokkien Fried Mee
+62,Product,20,Sir Rodney's Marmalade
+63,Product,21,Sir Rodney's Scones
+64,Product,61,Sirop d'érable
+65,Product,46,Spegesild
+66,Product,35,Steeleye Stout
+67,Product,62,Tarte au sucre
+68,Product,19,Teatime Chocolate Biscuits
+69,Product,29,Thüringer Rostbratwurst
+70,Product,14,Tofu
+71,Product,54,Tourtière
+72,Product,23,Tunnbröd
+73,Product,7,Uncle Bob's Organic Dried Pears
+74,Product,50,Valkoinen suklaa
+75,Product,63,Vegie-spread
+76,Product,64,Wimmers gute Semmelknödel
+77,Product,47,Zaanse koeken
+78,Category,1,Beverages
+79,Category,2,Condiments
+80,Category,3,Confections
+81,Category,4,Dairy Products
+82,Category,5,Grains/Cereals
+83,Category,6,Meat/Poultry
+84,Category,7,Produce
+85,Category,8,Seafood
+86,Shipper,1,Speedy Express
+87,Shipper,2,United Package
+88,Shipper,3,Federal Shipping

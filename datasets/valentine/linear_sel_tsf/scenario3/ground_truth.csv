@@ -1,0 +1,5 @@
+source,target,row_links
+##TempInventoryBuffer,Final_InventoryCostsReport,6
+Products,vw_InventoryMetrics,72
+Table_SupplierInventory,##TempInventoryBuffer,6
+vw_InventoryMetrics,Table_SupplierInventory,6

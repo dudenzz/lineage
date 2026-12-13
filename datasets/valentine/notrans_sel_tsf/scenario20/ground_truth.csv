@@ -1,0 +1,5 @@
+source,target,row_links
+##TempArchiveBuffer,Final_FrenchHistoricalArchive,39
+Orders,vw_HistoricalOrders_1997,408
+Table_France_1997_Archive,##TempArchiveBuffer,39
+vw_HistoricalOrders_1997,Table_France_1997_Archive,39

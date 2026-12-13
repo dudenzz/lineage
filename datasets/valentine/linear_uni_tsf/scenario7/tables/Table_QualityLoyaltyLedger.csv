@@ -1,0 +1,20 @@
+EntryID,LedgerType,SourcePKID,Descriptor,WeightedMetric
+1,CustomerLoyalty,BLONP,Blondesddsl père et fils,500.00
+2,CustomerLoyalty,BONAP,Bon app',500.00
+3,CustomerLoyalty,DUMON,Du monde entier,500.00
+4,CustomerLoyalty,FOLIG,Folies gourmandes,500.00
+5,CustomerLoyalty,FRANR,France restauration,500.00
+6,CustomerLoyalty,LACOR,La corne d'abondance,500.00
+7,CustomerLoyalty,LAMAI,La maison d'Asie,500.00
+8,CustomerLoyalty,PARIS,Paris spécialités,500.00
+9,CustomerLoyalty,SPECD,Spécialités du monde,500.00
+10,CustomerLoyalty,VICTE,Victuailles en stock,500.00
+11,CustomerLoyalty,VINET,Vins et alcools Chevalier,500.00
+12,DiscontinuedAudit,5,Chef Anton's Gumbo Mix,8.75
+13,DiscontinuedAudit,9,Mishi Kobe Niku,11.75
+14,DiscontinuedAudit,17,Alice Mutton,17.75
+15,DiscontinuedAudit,24,Guaraná Fantástica,23.00
+16,DiscontinuedAudit,28,Rössle Sauerkraut,26.00
+17,DiscontinuedAudit,29,Thüringer Rostbratwurst,26.75
+18,DiscontinuedAudit,42,Singaporean Hokkien Fried Mee,36.50
+19,DiscontinuedAudit,53,Perth Pasties,44.75

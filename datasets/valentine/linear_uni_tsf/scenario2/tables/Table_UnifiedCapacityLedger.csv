@@ -1,0 +1,781 @@
+LedgerID,AssetType,OriginalPKID,ReferenceName,NormalizedUnits
+1,ShippingDemand,10248,Vins et alcools Chevalier,32.88
+2,ShippingDemand,10249,Toms Spezialitäten,12.11
+3,ShippingDemand,10250,Hanari Carnes,66.33
+4,ShippingDemand,10251,Victuailles en stock,41.84
+5,ShippingDemand,10252,Suprêmes délices,51.80
+6,ShippingDemand,10253,Hanari Carnes,58.67
+7,ShippingDemand,10254,Chop-suey Chinese,23.48
+8,ShippingDemand,10255,Richter Supermarkt,148.83
+9,ShippingDemand,10256,Wellington Importadora,14.47
+10,ShippingDemand,10257,HILARION-Abastos,82.41
+11,ShippingDemand,10258,Ernst Handel,141.01
+12,ShippingDemand,10259,Centro comercial Moctezuma,3.75
+13,ShippingDemand,10260,Ottilies Käseladen,55.59
+14,ShippingDemand,10261,Que Delícia,3.55
+15,ShippingDemand,10263,Ernst Handel,146.56
+16,ShippingDemand,10264,Folk och fä HB,4.17
+17,ShippingDemand,10265,Blondel père et fils,55.78
+18,ShippingDemand,10266,Wartian Herkku,26.23
+19,ShippingDemand,10267,Frankenversand,209.08
+20,ShippingDemand,10268,GROSELLA-Restaurante,66.79
+21,ShippingDemand,10270,Wartian Herkku,137.04
+22,ShippingDemand,10273,QUICK-Stop,76.57
+23,ShippingDemand,10274,Vins et alcools Chevalier,6.51
+24,ShippingDemand,10275,Magazzini Alimentari Riuniti,27.43
+25,ShippingDemand,10276,Tortuga Restaurante,14.34
+26,ShippingDemand,10277,Morgenstern Gesundkost,126.27
+27,ShippingDemand,10278,Berglunds snabbköp,93.19
+28,ShippingDemand,10279,Lehmanns Marktstand,26.33
+29,ShippingDemand,10280,Berglunds snabbköp,9.48
+30,ShippingDemand,10281,Romero y tomillo,3.44
+31,ShippingDemand,10282,Romero y tomillo,13.19
+32,ShippingDemand,10283,LILA-Supermercado,85.31
+33,ShippingDemand,10284,Lehmanns Marktstand,77.06
+34,ShippingDemand,10285,QUICK-Stop,77.33
+35,ShippingDemand,10286,QUICK-Stop,229.74
+36,ShippingDemand,10287,Ricardo Adocicados,13.26
+37,ShippingDemand,10288,Reggiani Caseifici,7.95
+38,ShippingDemand,10289,B's Beverages,23.27
+39,ShippingDemand,10290,Comércio Mineiro,80.20
+40,ShippingDemand,10291,Que Delícia,6.90
+41,ShippingDemand,10292,Tradiçao Hipermercados,1.85
+42,ShippingDemand,10293,Tortuga Restaurante,21.68
+43,ShippingDemand,10295,Vins et alcools Chevalier,1.65
+44,ShippingDemand,10296,LILA-Supermercado,0.62
+45,ShippingDemand,10297,Blondel père et fils,6.24
+46,ShippingDemand,10298,Hungry Owl All-Night Grocers,168.72
+47,ShippingDemand,10299,Ricardo Adocicados,30.26
+48,ShippingDemand,10300,Magazzini Alimentari Riuniti,18.18
+49,ShippingDemand,10301,Die Wandernde Kuh,45.58
+50,ShippingDemand,10302,Suprêmes délices,6.77
+51,ShippingDemand,10303,Godos Cocina Típica,108.33
+52,ShippingDemand,10304,Tortuga Restaurante,64.29
+53,ShippingDemand,10306,Romero y tomillo,8.06
+54,ShippingDemand,10308,Ana Trujillo Emparedados y helados,2.11
+55,ShippingDemand,10309,Hungry Owl All-Night Grocers,47.80
+56,ShippingDemand,10311,Du monde entier,25.19
+57,ShippingDemand,10312,Die Wandernde Kuh,40.76
+58,ShippingDemand,10313,QUICK-Stop,2.46
+59,ShippingDemand,10315,Island Trading,42.26
+60,ShippingDemand,10318,Island Trading,5.23
+61,ShippingDemand,10319,Tortuga Restaurante,65.00
+62,ShippingDemand,10320,Wartian Herkku,35.07
+63,ShippingDemand,10321,Island Trading,3.93
+64,ShippingDemand,10322,Pericles Comidas clásicas,0.90
+65,ShippingDemand,10323,Königlich Essen,5.38
+66,ShippingDemand,10325,Königlich Essen,65.36
+67,ShippingDemand,10326,Bólido Comidas preparadas,78.42
+68,ShippingDemand,10327,Folk och fä HB,63.86
+69,ShippingDemand,10328,Furia Bacalhau e Frutos do Mar,87.53
+70,ShippingDemand,10330,LILA-Supermercado,13.25
+71,ShippingDemand,10331,Bon app',10.69
+72,ShippingDemand,10332,Mère Paillarde,53.34
+73,ShippingDemand,10333,Wartian Herkku,1.09
+74,ShippingDemand,10334,Victuailles en stock,9.06
+75,ShippingDemand,10335,Hungry Owl All-Night Grocers,42.61
+76,ShippingDemand,10336,Princesa Isabel Vinhos,16.01
+77,ShippingDemand,10337,Frankenversand,108.76
+78,ShippingDemand,10339,Mère Paillarde,16.16
+79,ShippingDemand,10340,Bon app',166.81
+80,ShippingDemand,10341,Simons bistro,27.28
+81,ShippingDemand,10342,Frankenversand,55.33
+82,ShippingDemand,10343,Lehmanns Marktstand,110.87
+83,ShippingDemand,10345,QUICK-Stop,249.56
+84,ShippingDemand,10347,Familia Arquibaldo,3.60
+85,ShippingDemand,10348,Die Wandernde Kuh,1.28
+86,ShippingDemand,10350,La maison d'Asie,64.69
+87,ShippingDemand,10351,Ernst Handel,162.83
+88,ShippingDemand,10352,Furia Bacalhau e Frutos do Mar,1.80
+89,ShippingDemand,10353,Piccolo und mehr,361.13
+90,ShippingDemand,10354,Pericles Comidas clásicas,54.30
+91,ShippingDemand,10355,Around the Horn,42.45
+92,ShippingDemand,10356,Die Wandernde Kuh,37.21
+93,ShippingDemand,10357,LILA-Supermercado,35.38
+94,ShippingDemand,10358,La maison d'Asie,20.14
+95,ShippingDemand,10359,Seven Seas Imports,288.93
+96,ShippingDemand,10360,Blondel père et fils,132.20
+97,ShippingDemand,10361,QUICK-Stop,183.67
+98,ShippingDemand,10362,Bon app',96.54
+99,ShippingDemand,10363,Drachenblut Delikatessen,31.04
+100,ShippingDemand,10364,Eastern Connection,72.47
+101,ShippingDemand,10365,Antonio Moreno Taquería,22.50
+102,ShippingDemand,10366,Galería del gastronómo,10.64
+103,ShippingDemand,10367,Vaffeljernet,14.05
+104,ShippingDemand,10368,Ernst Handel,102.45
+105,ShippingDemand,10370,Chop-suey Chinese,1.67
+106,ShippingDemand,10371,La maison d'Asie,0.95
+107,ShippingDemand,10372,Queen Cozinha,891.28
+108,ShippingDemand,10373,Hungry Owl All-Night Grocers,124.62
+109,ShippingDemand,10374,Wolski Zajazd,4.44
+110,ShippingDemand,10376,Mère Paillarde,20.89
+111,ShippingDemand,10377,Seven Seas Imports,22.71
+112,ShippingDemand,10378,Folk och fä HB,5.94
+113,ShippingDemand,10379,Que Delícia,45.53
+114,ShippingDemand,10380,Hungry Owl All-Night Grocers,35.53
+115,ShippingDemand,10381,LILA-Supermercado,8.49
+116,ShippingDemand,10382,Ernst Handel,95.27
+117,ShippingDemand,10383,Around the Horn,34.74
+118,ShippingDemand,10384,Berglunds snabbköp,169.14
+119,ShippingDemand,10386,Familia Arquibaldo,14.49
+120,ShippingDemand,10387,Santé Gourmet,94.13
+121,ShippingDemand,10388,Seven Seas Imports,35.36
+122,ShippingDemand,10389,Bottom-Dollar Markets,47.92
+123,ShippingDemand,10390,Ernst Handel,126.88
+124,ShippingDemand,10391,Drachenblut Delikatessen,5.95
+125,ShippingDemand,10392,Piccolo und mehr,122.96
+126,ShippingDemand,10395,HILARION-Abastos,184.91
+127,ShippingDemand,10396,Frankenversand,135.85
+128,ShippingDemand,10397,Princesa Isabel Vinhos,60.76
+129,ShippingDemand,10399,Vaffeljernet,27.86
+130,ShippingDemand,10400,Eastern Connection,84.43
+131,ShippingDemand,10402,Ernst Handel,68.38
+132,ShippingDemand,10403,Ernst Handel,74.29
+133,ShippingDemand,10404,Magazzini Alimentari Riuniti,156.47
+134,ShippingDemand,10405,LINO-Delicateses,35.32
+135,ShippingDemand,10406,Queen Cozinha,108.54
+136,ShippingDemand,10407,Ottilies Käseladen,91.98
+137,ShippingDemand,10408,Folies gourmandes,11.76
+138,ShippingDemand,10409,Océano Atlántico Ltda.,30.33
+139,ShippingDemand,10410,Bottom-Dollar Markets,2.90
+140,ShippingDemand,10411,Bottom-Dollar Markets,24.15
+141,ShippingDemand,10412,Wartian Herkku,4.27
+142,ShippingDemand,10413,La maison d'Asie,96.16
+143,ShippingDemand,10414,Familia Arquibaldo,21.98
+144,ShippingDemand,10416,Wartian Herkku,23.22
+145,ShippingDemand,10417,Simons bistro,70.79
+146,ShippingDemand,10418,QUICK-Stop,18.05
+147,ShippingDemand,10419,Richter Supermarkt,137.85
+148,ShippingDemand,10420,Wellington Importadora,44.62
+149,ShippingDemand,10421,Que Delícia,99.73
+150,ShippingDemand,10422,Franchi S.p.A.,3.52
+151,ShippingDemand,10423,Gourmet Lanchonetes,25.00
+152,ShippingDemand,10424,Mère Paillarde,371.11
+153,ShippingDemand,10425,La maison d'Asie,8.43
+154,ShippingDemand,10426,Galería del gastronómo,19.19
+155,ShippingDemand,10427,Piccolo und mehr,31.79
+156,ShippingDemand,10428,Reggiani Caseifici,11.59
+157,ShippingDemand,10429,Hungry Owl All-Night Grocers,57.13
+158,ShippingDemand,10430,Ernst Handel,459.28
+159,ShippingDemand,10431,Bottom-Dollar Markets,44.67
+160,ShippingDemand,10433,Princesa Isabel Vinhos,74.33
+161,ShippingDemand,10434,Folk och fä HB,18.42
+162,ShippingDemand,10435,Consolidated Holdings,9.71
+163,ShippingDemand,10436,Blondel père et fils,157.16
+164,ShippingDemand,10437,Wartian Herkku,20.47
+165,ShippingDemand,10438,Toms Spezialitäten,8.74
+166,ShippingDemand,10439,Mère Paillarde,4.57
+167,ShippingDemand,10442,Ernst Handel,48.44
+168,ShippingDemand,10443,Reggiani Caseifici,14.45
+169,ShippingDemand,10444,Berglunds snabbköp,4.00
+170,ShippingDemand,10445,Berglunds snabbköp,9.80
+171,ShippingDemand,10446,Toms Spezialitäten,15.18
+172,ShippingDemand,10447,Ricardo Adocicados,69.16
+173,ShippingDemand,10448,Rancho grande,39.32
+174,ShippingDemand,10449,Blondel père et fils,53.80
+175,ShippingDemand,10450,Victuailles en stock,7.73
+176,ShippingDemand,10451,QUICK-Stop,189.59
+177,ShippingDemand,10453,Around the Horn,25.86
+178,ShippingDemand,10454,La maison d'Asie,3.24
+179,ShippingDemand,10455,Wartian Herkku,180.95
+180,ShippingDemand,10456,Königlich Essen,8.62
+181,ShippingDemand,10457,Königlich Essen,12.07
+182,ShippingDemand,10458,Suprêmes délices,147.56
+183,ShippingDemand,10459,Victuailles en stock,25.59
+184,ShippingDemand,10460,Folk och fä HB,16.77
+185,ShippingDemand,10461,LILA-Supermercado,149.11
+186,ShippingDemand,10462,Consolidated Holdings,6.67
+187,ShippingDemand,10463,Suprêmes délices,15.28
+188,ShippingDemand,10464,Furia Bacalhau e Frutos do Mar,89.50
+189,ShippingDemand,10465,Vaffeljernet,145.54
+190,ShippingDemand,10466,Comércio Mineiro,12.43
+191,ShippingDemand,10467,Magazzini Alimentari Riuniti,5.43
+192,ShippingDemand,10468,Königlich Essen,44.62
+193,ShippingDemand,10470,Bon app',65.06
+194,ShippingDemand,10471,B's Beverages,46.09
+195,ShippingDemand,10472,Seven Seas Imports,4.70
+196,ShippingDemand,10473,Island Trading,16.87
+197,ShippingDemand,10474,Pericles Comidas clásicas,83.99
+198,ShippingDemand,10475,Suprêmes délices,69.02
+199,ShippingDemand,10476,HILARION-Abastos,4.91
+200,ShippingDemand,10477,Princesa Isabel Vinhos,13.52
+201,ShippingDemand,10478,Victuailles en stock,5.31
+202,ShippingDemand,10480,Folies gourmandes,1.85
+203,ShippingDemand,10481,Ricardo Adocicados,64.83
+204,ShippingDemand,10484,B's Beverages,7.38
+205,ShippingDemand,10485,LINO-Delicateses,64.95
+206,ShippingDemand,10486,HILARION-Abastos,31.03
+207,ShippingDemand,10487,Queen Cozinha,71.57
+208,ShippingDemand,10488,Frankenversand,5.43
+209,ShippingDemand,10489,Piccolo und mehr,5.79
+210,ShippingDemand,10490,HILARION-Abastos,210.69
+211,ShippingDemand,10491,Furia Bacalhau e Frutos do Mar,17.46
+212,ShippingDemand,10492,Bottom-Dollar Markets,63.39
+213,ShippingDemand,10493,La maison d'Asie,11.14
+214,ShippingDemand,10494,Comércio Mineiro,66.49
+215,ShippingDemand,10495,Laughing Bacchus Wine Cellars,5.15
+216,ShippingDemand,10496,Tradiçao Hipermercados,47.27
+217,ShippingDemand,10497,Lehmanns Marktstand,36.71
+218,ShippingDemand,10498,HILARION-Abastos,30.25
+219,ShippingDemand,10499,LILA-Supermercado,102.52
+220,ShippingDemand,10500,La maison d'Asie,43.18
+221,ShippingDemand,10501,Blauer See Delikatessen,9.35
+222,ShippingDemand,10502,Pericles Comidas clásicas,69.82
+223,ShippingDemand,10503,Hungry Owl All-Night Grocers,17.24
+224,ShippingDemand,10505,Mère Paillarde,7.63
+225,ShippingDemand,10506,Königlich Essen,21.69
+226,ShippingDemand,10507,Antonio Moreno Taquería,47.95
+227,ShippingDemand,10508,Ottilies Käseladen,5.49
+228,ShippingDemand,10509,Blauer See Delikatessen,0.65
+229,ShippingDemand,10511,Bon app',351.14
+230,ShippingDemand,10512,Familia Arquibaldo,4.03
+231,ShippingDemand,10513,Die Wandernde Kuh,106.15
+232,ShippingDemand,10514,Ernst Handel,790.45
+233,ShippingDemand,10515,QUICK-Stop,204.97
+234,ShippingDemand,10516,Hungry Owl All-Night Grocers,63.28
+235,ShippingDemand,10517,North/South,32.57
+236,ShippingDemand,10518,Tortuga Restaurante,218.65
+237,ShippingDemand,10519,Chop-suey Chinese,92.26
+238,ShippingDemand,10520,Santé Gourmet,13.87
+239,ShippingDemand,10521,Cactus Comidas para llevar,17.72
+240,ShippingDemand,10522,Lehmanns Marktstand,45.83
+241,ShippingDemand,10523,Seven Seas Imports,78.13
+242,ShippingDemand,10524,Berglunds snabbköp,245.29
+243,ShippingDemand,10525,Bon app',11.56
+244,ShippingDemand,10526,Wartian Herkku,59.09
+245,ShippingDemand,10527,QUICK-Stop,42.40
+246,ShippingDemand,10529,Maison Dewey,67.19
+247,ShippingDemand,10530,Piccolo und mehr,339.72
+248,ShippingDemand,10531,Océano Atlántico Ltda.,8.62
+249,ShippingDemand,10532,Eastern Connection,74.96
+250,ShippingDemand,10533,Folk och fä HB,188.54
+251,ShippingDemand,10534,Lehmanns Marktstand,28.44
+252,ShippingDemand,10535,Antonio Moreno Taquería,16.14
+253,ShippingDemand,10536,Lehmanns Marktstand,59.38
+254,ShippingDemand,10537,Richter Supermarkt,79.35
+255,ShippingDemand,10538,B's Beverages,5.37
+256,ShippingDemand,10539,B's Beverages,12.86
+257,ShippingDemand,10540,QUICK-Stop,1008.14
+258,ShippingDemand,10541,Hanari Carnes,69.15
+259,ShippingDemand,10542,Königlich Essen,11.45
+260,ShippingDemand,10543,LILA-Supermercado,48.67
+261,ShippingDemand,10546,Victuailles en stock,195.22
+262,ShippingDemand,10547,Seven Seas Imports,178.93
+263,ShippingDemand,10548,Toms Spezialitäten,1.93
+264,ShippingDemand,10549,QUICK-Stop,171.74
+265,ShippingDemand,10550,Godos Cocina Típica,4.82
+266,ShippingDemand,10551,Furia Bacalhau e Frutos do Mar,73.45
+267,ShippingDemand,10552,HILARION-Abastos,83.72
+268,ShippingDemand,10553,Wartian Herkku,149.99
+269,ShippingDemand,10554,Ottilies Käseladen,121.47
+270,ShippingDemand,10556,Simons bistro,10.30
+271,ShippingDemand,10557,Lehmanns Marktstand,97.22
+272,ShippingDemand,10558,Around the Horn,73.47
+273,ShippingDemand,10559,Blondel père et fils,8.55
+274,ShippingDemand,10560,Frankenversand,37.15
+275,ShippingDemand,10561,Folk och fä HB,242.71
+276,ShippingDemand,10562,Reggiani Caseifici,23.45
+277,ShippingDemand,10563,Ricardo Adocicados,60.93
+278,ShippingDemand,10565,Mère Paillarde,7.65
+279,ShippingDemand,10566,Blondel père et fils,88.90
+280,ShippingDemand,10567,Hungry Owl All-Night Grocers,34.47
+281,ShippingDemand,10568,Galería del gastronómo,7.04
+282,ShippingDemand,10570,Mère Paillarde,189.49
+283,ShippingDemand,10571,Ernst Handel,26.56
+284,ShippingDemand,10572,Berglunds snabbköp,116.93
+285,ShippingDemand,10573,Antonio Moreno Taquería,85.34
+286,ShippingDemand,10575,Morgenstern Gesundkost,127.84
+287,ShippingDemand,10576,Tortuga Restaurante,19.06
+288,ShippingDemand,10578,B's Beverages,30.10
+289,ShippingDemand,10580,Ottilies Käseladen,76.39
+290,ShippingDemand,10581,Familia Arquibaldo,3.51
+291,ShippingDemand,10582,Blauer See Delikatessen,28.21
+292,ShippingDemand,10583,Wartian Herkku,7.78
+293,ShippingDemand,10584,Blondel père et fils,59.64
+294,ShippingDemand,10585,Wellington Importadora,13.91
+295,ShippingDemand,10586,Reggiani Caseifici,0.98
+296,ShippingDemand,10587,Que Delícia,63.02
+297,ShippingDemand,10588,QUICK-Stop,195.17
+298,ShippingDemand,10590,Mère Paillarde,45.27
+299,ShippingDemand,10591,Vaffeljernet,56.42
+300,ShippingDemand,10592,Lehmanns Marktstand,32.60
+301,ShippingDemand,10593,Lehmanns Marktstand,174.70
+302,ShippingDemand,10595,Ernst Handel,97.28
+303,ShippingDemand,10597,Piccolo und mehr,35.62
+304,ShippingDemand,10599,B's Beverages,30.48
+305,ShippingDemand,10601,HILARION-Abastos,58.80
+306,ShippingDemand,10602,Vaffeljernet,3.42
+307,ShippingDemand,10604,Furia Bacalhau e Frutos do Mar,7.96
+308,ShippingDemand,10605,Mère Paillarde,379.63
+309,ShippingDemand,10606,Tradiçao Hipermercados,79.90
+310,ShippingDemand,10608,Toms Spezialitäten,28.29
+311,ShippingDemand,10609,Du monde entier,2.35
+312,ShippingDemand,10610,La maison d'Asie,27.28
+313,ShippingDemand,10611,Wolski Zajazd,81.15
+314,ShippingDemand,10613,HILARION-Abastos,8.61
+315,ShippingDemand,10614,Blauer See Delikatessen,2.43
+316,ShippingDemand,10615,Wilman Kala,1.25
+317,ShippingDemand,10618,Mère Paillarde,155.18
+318,ShippingDemand,10619,Mère Paillarde,91.55
+319,ShippingDemand,10620,Laughing Bacchus Wine Cellars,1.44
+320,ShippingDemand,10621,Island Trading,24.23
+321,ShippingDemand,10622,Ricardo Adocicados,51.47
+322,ShippingDemand,10623,Frankenversand,97.68
+323,ShippingDemand,10625,Ana Trujillo Emparedados y helados,44.40
+324,ShippingDemand,10626,Berglunds snabbköp,139.19
+325,ShippingDemand,10628,Blondel père et fils,30.86
+326,ShippingDemand,10629,Godos Cocina Típica,85.96
+327,ShippingDemand,10630,Königlich Essen,32.85
+328,ShippingDemand,10631,La maison d'Asie,1.37
+329,ShippingDemand,10632,Die Wandernde Kuh,41.88
+330,ShippingDemand,10633,Ernst Handel,478.40
+331,ShippingDemand,10634,Folies gourmandes,487.88
+332,ShippingDemand,10635,Magazzini Alimentari Riuniti,47.96
+333,ShippingDemand,10636,Wartian Herkku,1.65
+334,ShippingDemand,10637,Queen Cozinha,201.79
+335,ShippingDemand,10638,LINO-Delicateses,158.94
+336,ShippingDemand,10639,Santé Gourmet,39.14
+337,ShippingDemand,10640,Die Wandernde Kuh,24.05
+338,ShippingDemand,10641,HILARION-Abastos,180.11
+339,ShippingDemand,10642,Simons bistro,42.39
+340,ShippingDemand,10643,Alfreds Futterkiste,29.96
+341,ShippingDemand,10644,Wellington Importadora,0.64
+342,ShippingDemand,10645,Hanari Carnes,12.91
+343,ShippingDemand,10646,Hungry Owl All-Night Grocers,142.83
+344,ShippingDemand,10647,Que Delícia,46.04
+345,ShippingDemand,10648,Ricardo Adocicados,14.75
+346,ShippingDemand,10649,Maison Dewey,6.70
+347,ShippingDemand,10650,Familia Arquibaldo,177.31
+348,ShippingDemand,10651,Die Wandernde Kuh,21.10
+349,ShippingDemand,10652,Gourmet Lanchonetes,7.64
+350,ShippingDemand,10653,Frankenversand,93.75
+351,ShippingDemand,10654,Berglunds snabbköp,55.76
+352,ShippingDemand,10655,Reggiani Caseifici,4.91
+353,ShippingDemand,10658,QUICK-Stop,364.65
+354,ShippingDemand,10659,Queen Cozinha,106.31
+355,ShippingDemand,10661,Hungry Owl All-Night Grocers,18.05
+356,ShippingDemand,10663,Bon app',113.65
+357,ShippingDemand,10664,Furia Bacalhau e Frutos do Mar,1.77
+358,ShippingDemand,10666,Richter Supermarkt,232.92
+359,ShippingDemand,10667,Ernst Handel,78.59
+360,ShippingDemand,10668,Die Wandernde Kuh,47.72
+361,ShippingDemand,10669,Simons bistro,24.89
+362,ShippingDemand,10670,Frankenversand,203.98
+363,ShippingDemand,10671,France restauration,30.84
+364,ShippingDemand,10672,Berglunds snabbköp,96.25
+365,ShippingDemand,10673,Wilman Kala,23.26
+366,ShippingDemand,10674,Island Trading,1.40
+367,ShippingDemand,10675,Frankenversand,32.35
+368,ShippingDemand,10676,Tortuga Restaurante,2.51
+369,ShippingDemand,10677,Antonio Moreno Taquería,4.53
+370,ShippingDemand,10679,Blondel père et fils,28.44
+371,ShippingDemand,10682,Antonio Moreno Taquería,36.63
+372,ShippingDemand,10683,Du monde entier,4.90
+373,ShippingDemand,10684,Ottilies Käseladen,146.13
+374,ShippingDemand,10685,Gourmet Lanchonetes,34.25
+375,ShippingDemand,10686,Piccolo und mehr,97.00
+376,ShippingDemand,10687,Hungry Owl All-Night Grocers,296.93
+377,ShippingDemand,10688,Vaffeljernet,299.59
+378,ShippingDemand,10689,Berglunds snabbköp,13.92
+379,ShippingDemand,10690,Hanari Carnes,16.30
+380,ShippingDemand,10691,QUICK-Stop,810.55
+381,ShippingDemand,10692,Alfred's Futterkiste,61.52
+382,ShippingDemand,10694,QUICK-Stop,398.86
+383,ShippingDemand,10695,Wilman Kala,17.22
+384,ShippingDemand,10697,LINO-Delicateses,46.02
+385,ShippingDemand,10698,Ernst Handel,272.97
+386,ShippingDemand,10699,Morgenstern Gesundkost,1.08
+387,ShippingDemand,10701,Hungry Owl All-Night Grocers,220.81
+388,ShippingDemand,10702,Alfred's Futterkiste,24.44
+389,ShippingDemand,10703,Folk och fä HB,152.80
+390,ShippingDemand,10704,Queen Cozinha,5.28
+391,ShippingDemand,10705,HILARION-Abastos,4.02
+392,ShippingDemand,10707,Around the Horn,22.24
+393,ShippingDemand,10709,Gourmet Lanchonetes,211.30
+394,ShippingDemand,10710,Franchi S.p.A.,5.48
+395,ShippingDemand,10712,Hungry Owl All-Night Grocers,90.43
+396,ShippingDemand,10715,Bon app',63.70
+397,ShippingDemand,10716,Rancho grande,23.07
+398,ShippingDemand,10717,Frankenversand,59.75
+399,ShippingDemand,10718,Königlich Essen,171.38
+400,ShippingDemand,10720,Que Delícia,10.03
+401,ShippingDemand,10721,QUICK-Stop,49.42
+402,ShippingDemand,10724,Mère Paillarde,58.25
+403,ShippingDemand,10725,Familia Arquibaldo,11.33
+404,ShippingDemand,10726,Eastern Connection,17.06
+405,ShippingDemand,10727,Reggiani Caseifici,90.40
+406,ShippingDemand,10728,Queen Cozinha,58.83
+407,ShippingDemand,10729,LINO-Delicateses,141.56
+408,ShippingDemand,10730,Bon app',20.62
+409,ShippingDemand,10731,Chop-suey Chinese,97.15
+410,ShippingDemand,10732,Bon app',17.47
+411,ShippingDemand,10733,Berglunds snabbköp,110.61
+412,ShippingDemand,10734,Gourmet Lanchonetes,2.13
+413,ShippingDemand,10736,Hungry Owl All-Night Grocers,44.60
+414,ShippingDemand,10737,Vins et alcools Chevalier,8.29
+415,ShippingDemand,10738,Spécialités du monde,3.41
+416,ShippingDemand,10739,Vins et alcools Chevalier,11.58
+417,ShippingDemand,10741,Around the Horn,11.46
+418,ShippingDemand,10742,Bottom-Dollar Markets,244.23
+419,ShippingDemand,10743,Around the Horn,24.22
+420,ShippingDemand,10744,Vaffeljernet,69.69
+421,ShippingDemand,10745,QUICK-Stop,4.02
+422,ShippingDemand,10746,Chop-suey Chinese,31.93
+423,ShippingDemand,10747,Piccolo und mehr,117.83
+424,ShippingDemand,10749,Island Trading,62.03
+425,ShippingDemand,10750,Wartian Herkku,79.80
+426,ShippingDemand,10751,Richter Supermarkt,131.29
+427,ShippingDemand,10752,North/South,1.89
+428,ShippingDemand,10753,Franchi S.p.A.,8.20
+429,ShippingDemand,10754,Magazzini Alimentari Riuniti,2.88
+430,ShippingDemand,10755,Bon app',17.21
+431,ShippingDemand,10758,Richter Supermarkt,138.67
+432,ShippingDemand,10759,Ana Trujillo Emparedados y helados,12.49
+433,ShippingDemand,10760,Maison Dewey,156.14
+434,ShippingDemand,10762,Folk och fä HB,329.24
+435,ShippingDemand,10763,Folies gourmandes,37.85
+436,ShippingDemand,10764,Ernst Handel,145.95
+437,ShippingDemand,10765,QUICK-Stop,43.24
+438,ShippingDemand,10766,Ottilies Käseladen,158.05
+439,ShippingDemand,10767,Suprêmes délices,2.09
+440,ShippingDemand,10768,Around the Horn,146.82
+441,ShippingDemand,10769,Vaffeljernet,65.56
+442,ShippingDemand,10770,Hanari Carnes,5.82
+443,ShippingDemand,10771,Ernst Handel,11.69
+444,ShippingDemand,10772,Lehmanns Marktstand,91.78
+445,ShippingDemand,10773,Ernst Handel,96.93
+446,ShippingDemand,10774,Folk och fä HB,48.70
+447,ShippingDemand,10776,Ernst Handel,352.03
+448,ShippingDemand,10777,Gourmet Lanchonetes,3.51
+449,ShippingDemand,10778,Berglunds snabbköp,7.29
+450,ShippingDemand,10779,Morgenstern Gesundkost,58.63
+451,ShippingDemand,10780,LILA-Supermercado,42.63
+452,ShippingDemand,10781,Wartian Herkku,73.66
+453,ShippingDemand,10782,Cactus Comidas para llevar,1.60
+454,ShippingDemand,10783,Hanari Carnes,125.48
+455,ShippingDemand,10784,Magazzini Alimentari Riuniti,70.59
+456,ShippingDemand,10785,GROSELLA-Restaurante,2.01
+457,ShippingDemand,10786,Queen Cozinha,111.37
+458,ShippingDemand,10787,La maison d'Asie,250.43
+459,ShippingDemand,10788,QUICK-Stop,43.20
+460,ShippingDemand,10789,Folies gourmandes,101.10
+461,ShippingDemand,10790,Gourmet Lanchonetes,28.73
+462,ShippingDemand,10791,Frankenversand,17.35
+463,ShippingDemand,10792,Wolski Zajazd,24.29
+464,ShippingDemand,10793,Around the Horn,5.02
+465,ShippingDemand,10794,Que Delícia,21.99
+466,ShippingDemand,10795,Ernst Handel,127.16
+467,ShippingDemand,10796,HILARION-Abastos,27.02
+468,ShippingDemand,10797,Drachenblut Delikatessen,33.85
+469,ShippingDemand,10798,Island Trading,2.83
+470,ShippingDemand,10799,Königlich Essen,31.26
+471,ShippingDemand,10800,Seven Seas Imports,137.94
+472,ShippingDemand,10801,Bólido Comidas preparadas,97.59
+473,ShippingDemand,10802,Simons bistro,257.76
+474,ShippingDemand,10803,Wellington Importadora,55.73
+475,ShippingDemand,10804,Seven Seas Imports,27.83
+476,ShippingDemand,10806,Victuailles en stock,22.61
+477,ShippingDemand,10807,Franchi S.p.A.,1.86
+478,ShippingDemand,10809,Wellington Importadora,5.37
+479,ShippingDemand,10810,Laughing Bacchus Wine Cellars,4.83
+480,ShippingDemand,10811,LINO-Delicateses,31.72
+481,ShippingDemand,10812,Reggiani Caseifici,60.28
+482,ShippingDemand,10813,Ricardo Adocicados,47.88
+483,ShippingDemand,10814,Victuailles en stock,131.44
+484,ShippingDemand,10817,Königlich Essen,306.57
+485,ShippingDemand,10818,Magazzini Alimentari Riuniti,65.98
+486,ShippingDemand,10819,Cactus Comidas para llevar,20.26
+487,ShippingDemand,10823,LILA-Supermercado,164.47
+488,ShippingDemand,10824,Folk och fä HB,1.73
+489,ShippingDemand,10825,Drachenblut Delikatessen,79.75
+490,ShippingDemand,10826,Blondel père et fils,7.59
+491,ShippingDemand,10827,Bon app',64.04
+492,ShippingDemand,10828,Rancho grande,91.35
+493,ShippingDemand,10829,Island Trading,155.22
+494,ShippingDemand,10830,Tradiçao Hipermercados,82.33
+495,ShippingDemand,10831,Santé Gourmet,72.69
+496,ShippingDemand,10832,La maison d'Asie,43.76
+497,ShippingDemand,10833,Ottilies Käseladen,71.99
+498,ShippingDemand,10834,Tradiçao Hipermercados,30.28
+499,ShippingDemand,10835,Alfred's Futterkiste,70.03
+500,ShippingDemand,10836,Ernst Handel,412.38
+501,ShippingDemand,10837,Berglunds snabbköp,13.82
+502,ShippingDemand,10838,LINO-Delicateses,59.78
+503,ShippingDemand,10839,Tradiçao Hipermercados,35.93
+504,ShippingDemand,10840,LINO-Delicateses,3.21
+505,ShippingDemand,10841,Suprêmes délices,424.80
+506,ShippingDemand,10842,Tortuga Restaurante,54.92
+507,ShippingDemand,10843,Victuailles en stock,9.76
+508,ShippingDemand,10844,Piccolo und mehr,25.72
+509,ShippingDemand,10845,QUICK-Stop,213.48
+510,ShippingDemand,10846,Suprêmes délices,56.96
+511,ShippingDemand,10848,Consolidated Holdings,38.74
+512,ShippingDemand,10849,Königlich Essen,1.06
+513,ShippingDemand,10850,Victuailles en stock,49.69
+514,ShippingDemand,10851,Ricardo Adocicados,161.05
+515,ShippingDemand,10853,Blauer See Delikatessen,54.33
+516,ShippingDemand,10854,Ernst Handel,100.72
+517,ShippingDemand,10856,Antonio Moreno Taquería,58.93
+518,ShippingDemand,10857,Berglunds snabbköp,189.35
+519,ShippingDemand,10858,La corne d'abondance,53.01
+520,ShippingDemand,10859,Frankenversand,76.60
+521,ShippingDemand,10860,France restauration,19.76
+522,ShippingDemand,10862,Lehmanns Marktstand,53.73
+523,ShippingDemand,10863,HILARION-Abastos,30.76
+524,ShippingDemand,10864,Around the Horn,3.54
+525,ShippingDemand,10865,QUICK-Stop,348.64
+526,ShippingDemand,10866,Berglunds snabbköp,109.61
+527,ShippingDemand,10868,Queen Cozinha,191.77
+528,ShippingDemand,10869,Seven Seas Imports,143.78
+529,ShippingDemand,10870,Wolski Zajazd,12.54
+530,ShippingDemand,10871,Bon app',112.77
+531,ShippingDemand,10872,Godos Cocina Típica,175.82
+532,ShippingDemand,10873,Wilman Kala,1.32
+533,ShippingDemand,10874,Godos Cocina Típica,20.08
+534,ShippingDemand,10875,Berglunds snabbköp,32.87
+535,ShippingDemand,10876,Bon app',60.92
+536,ShippingDemand,10877,Ricardo Adocicados,38.56
+537,ShippingDemand,10878,QUICK-Stop,47.19
+538,ShippingDemand,10879,Wilman Kala,9.00
+539,ShippingDemand,10880,Folk och fä HB,88.51
+540,ShippingDemand,10881,Cactus Comidas para llevar,3.34
+541,ShippingDemand,10885,Suprêmes délices,6.14
+542,ShippingDemand,10886,Hanari Carnes,5.49
+543,ShippingDemand,10887,Galería del gastronómo,1.75
+544,ShippingDemand,10888,Godos Cocina Típica,52.37
+545,ShippingDemand,10890,Du monde entier,33.26
+546,ShippingDemand,10891,Lehmanns Marktstand,20.87
+547,ShippingDemand,10892,Maison Dewey,120.77
+548,ShippingDemand,10893,Königlich Essen,78.28
+549,ShippingDemand,10895,Ernst Handel,163.25
+550,ShippingDemand,10896,Maison Dewey,32.95
+551,ShippingDemand,10897,Hungry Owl All-Night Grocers,604.04
+552,ShippingDemand,10898,Océano Atlántico Ltda.,1.77
+553,ShippingDemand,10899,LILA-Supermercado,1.71
+554,ShippingDemand,10900,Wellington Importadora,2.16
+555,ShippingDemand,10901,HILARION-Abastos,62.59
+556,ShippingDemand,10902,Folk och fä HB,44.65
+557,ShippingDemand,10903,Hanari Carnes,37.21
+558,ShippingDemand,10905,Wellington Importadora,14.22
+559,ShippingDemand,10906,Wolski Zajazd,26.79
+560,ShippingDemand,10907,Spécialités du monde,9.69
+561,ShippingDemand,10908,Reggiani Caseifici,33.46
+562,ShippingDemand,10909,Santé Gourmet,53.55
+563,ShippingDemand,10910,Wilman Kala,38.61
+564,ShippingDemand,10911,Godos Cocina Típica,38.69
+565,ShippingDemand,10912,Hungry Owl All-Night Grocers,581.41
+566,ShippingDemand,10913,Queen Cozinha,33.55
+567,ShippingDemand,10914,Queen Cozinha,21.69
+568,ShippingDemand,10915,Tortuga Restaurante,4.01
+569,ShippingDemand,10916,Rancho grande,64.27
+570,ShippingDemand,10917,Romero y tomillo,8.79
+571,ShippingDemand,10918,Bottom-Dollar Markets,49.33
+572,ShippingDemand,10919,LINO-Delicateses,20.30
+573,ShippingDemand,10920,Around the Horn,30.11
+574,ShippingDemand,10921,Vaffeljernet,176.98
+575,ShippingDemand,10922,Hanari Carnes,63.24
+576,ShippingDemand,10923,La maison d'Asie,68.76
+577,ShippingDemand,10924,Berglunds snabbköp,152.02
+578,ShippingDemand,10925,Hanari Carnes,2.77
+579,ShippingDemand,10926,Ana Trujillo Emparedados y helados,40.42
+580,ShippingDemand,10927,La corne d'abondance,20.29
+581,ShippingDemand,10928,Galería del gastronómo,1.86
+582,ShippingDemand,10929,Frankenversand,34.43
+583,ShippingDemand,10930,Suprêmes délices,16.05
+584,ShippingDemand,10931,Richter Supermarkt,14.10
+585,ShippingDemand,10932,Bon app',135.14
+586,ShippingDemand,10933,Island Trading,54.65
+587,ShippingDemand,10934,Lehmanns Marktstand,32.51
+588,ShippingDemand,10935,Wellington Importadora,48.09
+589,ShippingDemand,10937,Cactus Comidas para llevar,32.01
+590,ShippingDemand,10938,QUICK-Stop,32.39
+591,ShippingDemand,10939,Magazzini Alimentari Riuniti,76.83
+592,ShippingDemand,10940,Bon app',20.27
+593,ShippingDemand,10942,Reggiani Caseifici,18.45
+594,ShippingDemand,10943,B's Beverages,2.67
+595,ShippingDemand,10944,Bottom-Dollar Markets,53.42
+596,ShippingDemand,10945,Morgenstern Gesundkost,10.72
+597,ShippingDemand,10946,Vaffeljernet,27.70
+598,ShippingDemand,10947,B's Beverages,3.76
+599,ShippingDemand,10948,Godos Cocina Típica,23.89
+600,ShippingDemand,10949,Bottom-Dollar Markets,74.94
+601,ShippingDemand,10950,Magazzini Alimentari Riuniti,3.00
+602,ShippingDemand,10951,Richter Supermarkt,31.35
+603,ShippingDemand,10952,Alfred's Futterkiste,40.92
+604,ShippingDemand,10953,Around the Horn,24.22
+605,ShippingDemand,10954,LINO-Delicateses,28.41
+606,ShippingDemand,10955,Folk och fä HB,3.76
+607,ShippingDemand,10956,Blauer See Delikatessen,45.15
+608,ShippingDemand,10957,HILARION-Abastos,105.86
+609,ShippingDemand,10958,Océano Atlántico Ltda.,50.06
+610,ShippingDemand,10959,Gourmet Lanchonetes,5.48
+611,ShippingDemand,10960,HILARION-Abastos,2.58
+612,ShippingDemand,10961,Queen Cozinha,104.97
+613,ShippingDemand,10962,QUICK-Stop,276.29
+614,ShippingDemand,10963,Furia Bacalhau e Frutos do Mar,3.20
+615,ShippingDemand,10964,Spécialités du monde,87.88
+616,ShippingDemand,10966,Chop-suey Chinese,27.69
+617,ShippingDemand,10967,Toms Spezialitäten,62.72
+618,ShippingDemand,10968,Ernst Handel,75.10
+619,ShippingDemand,10969,Comércio Mineiro,0.71
+620,ShippingDemand,10970,Bólido Comidas preparadas,16.66
+621,ShippingDemand,10971,France restauration,122.32
+622,ShippingDemand,10972,La corne d'abondance,0.52
+623,ShippingDemand,10973,La corne d'abondance,15.67
+624,ShippingDemand,10975,Bottom-Dollar Markets,32.77
+625,ShippingDemand,10976,HILARION-Abastos,38.47
+626,ShippingDemand,10977,Folk och fä HB,209.00
+627,ShippingDemand,10978,Maison Dewey,33.32
+628,ShippingDemand,10979,Ernst Handel,353.57
+629,ShippingDemand,10980,Folk och fä HB,1.76
+630,ShippingDemand,10981,Hanari Carnes,193.87
+631,ShippingDemand,10982,Bottom-Dollar Markets,14.51
+632,ShippingDemand,10985,Hungry Owl All-Night Grocers,92.01
+633,ShippingDemand,10986,Océano Atlántico Ltda.,218.36
+634,ShippingDemand,10987,Eastern Connection,185.98
+635,ShippingDemand,10989,Que Delícia,35.26
+636,ShippingDemand,10990,Ernst Handel,118.11
+637,ShippingDemand,10991,QUICK-Stop,39.01
+638,ShippingDemand,10993,Folk och fä HB,9.31
+639,ShippingDemand,10994,Vaffeljernet,66.03
+640,ShippingDemand,10995,Pericles Comidas clásicas,46.50
+641,ShippingDemand,10996,QUICK-Stop,1.62
+642,ShippingDemand,10997,LILA-Supermercado,74.41
+643,ShippingDemand,10998,Wolski Zajazd,20.81
+644,ShippingDemand,10999,Ottilies Käseladen,96.85
+645,ShippingDemand,11001,Folk och fä HB,197.80
+646,ShippingDemand,11004,Maison Dewey,45.34
+647,ShippingDemand,11005,Wilman Kala,1.25
+648,ShippingDemand,11007,Princesa Isabel Vinhos,202.74
+649,ShippingDemand,11008,Ernst Handel,79.96
+650,ShippingDemand,11009,Godos Cocina Típica,59.61
+651,ShippingDemand,11010,Reggiani Caseifici,29.21
+652,ShippingDemand,11011,Alfred's Futterkiste,1.71
+653,ShippingDemand,11012,Frankenversand,243.45
+654,ShippingDemand,11013,Romero y tomillo,33.49
+655,ShippingDemand,11014,LINO-Delicateses,24.10
+656,ShippingDemand,11015,Santé Gourmet,5.12
+657,ShippingDemand,11016,Around the Horn,34.30
+658,ShippingDemand,11017,Ernst Handel,754.76
+659,ShippingDemand,11019,Rancho grande,3.67
+660,ShippingDemand,11020,Ottilies Käseladen,43.80
+661,ShippingDemand,11021,QUICK-Stop,297.68
+662,ShippingDemand,11022,Hanari Carnes,6.77
+663,ShippingDemand,11023,B's Beverages,124.33
+664,ShippingDemand,11024,Eastern Connection,74.86
+665,ShippingDemand,11025,Wartian Herkku,29.67
+666,ShippingDemand,11026,Franchi S.p.A.,47.59
+667,ShippingDemand,11027,Bottom-Dollar Markets,53.02
+668,ShippingDemand,11028,Königlich Essen,30.09
+669,ShippingDemand,11029,Chop-suey Chinese,48.34
+670,ShippingDemand,11033,Richter Supermarkt,85.24
+671,ShippingDemand,11035,Suprêmes délices,0.67
+672,ShippingDemand,11036,Drachenblut Delikatessen,149.97
+673,ShippingDemand,11037,Godos Cocina Típica,3.70
+674,ShippingDemand,11038,Suprêmes délices,30.09
+675,ShippingDemand,11039,LINO-Delicateses,65.50
+676,ShippingDemand,11041,Chop-suey Chinese,48.72
+677,ShippingDemand,11042,Comércio Mineiro,30.49
+678,ShippingDemand,11043,Spécialités du monde,9.30
+679,ShippingDemand,11044,Wolski Zajazd,9.22
+680,ShippingDemand,11045,Bottom-Dollar Markets,71.08
+681,ShippingDemand,11046,Die Wandernde Kuh,72.14
+682,ShippingDemand,11047,Eastern Connection,47.12
+683,ShippingDemand,11048,Bottom-Dollar Markets,24.62
+684,ShippingDemand,11049,Gourmet Lanchonetes,8.84
+685,ShippingDemand,11050,Folk och fä HB,59.91
+686,ShippingDemand,11051,La maison d'Asie,3.29
+687,ShippingDemand,11052,Hanari Carnes,67.76
+688,ShippingDemand,11053,Piccolo und mehr,53.55
+689,ShippingDemand,11054,Cactus Comidas para llevar,0.83
+690,ShippingDemand,11055,HILARION-Abastos,121.42
+691,ShippingDemand,11056,Eastern Connection,279.46
+692,ShippingDemand,11057,North/South,4.63
+693,ShippingDemand,11058,Blauer See Delikatessen,31.64
+694,ShippingDemand,11059,Ricardo Adocicados,86.30
+695,ShippingDemand,11060,Franchi S.p.A.,11.48
+696,ShippingDemand,11062,Reggiani Caseifici,30.43
+697,ShippingDemand,11063,Hungry Owl All-Night Grocers,82.23
+698,ShippingDemand,11065,LILA-Supermercado,13.41
+699,ShippingDemand,11067,Drachenblut Delikatessen,8.48
+700,ShippingDemand,11068,Queen Cozinha,82.25
+701,ShippingDemand,11069,Tortuga Restaurante,16.17
+702,ShippingDemand,11070,Lehmanns Marktstand,136.50
+703,ShippingDemand,11071,LILA-Supermercado,1.43
+704,ShippingDemand,11072,Ernst Handel,259.14
+705,ShippingDemand,11073,Pericles Comidas clásicas,25.45
+706,ShippingDemand,11074,Simons bistro,18.94
+707,ShippingDemand,11075,Richter Supermarkt,6.69
+708,ShippingDemand,11076,Bon app',38.78
+709,WarehouseSupply,1,Chai,97.75
+710,WarehouseSupply,2,Chang,48.25
+711,WarehouseSupply,3,Aniseed Syrup,39.25
+712,WarehouseSupply,4,Chef Anton's Cajun Seasoning,129.25
+713,WarehouseSupply,6,Grandma's Boysenberry Spread,280.00
+714,WarehouseSupply,7,Uncle Bob's Organic Dried Pears,43.75
+715,WarehouseSupply,8,Northwoods Cranberry Sauce,23.50
+716,WarehouseSupply,9,Mishi Kobe Niku,75.25
+717,WarehouseSupply,10,Ikura,79.75
+718,WarehouseSupply,11,Queso Cabrales,59.50
+719,WarehouseSupply,12,Queso Manchego La Pastora,203.50
+720,WarehouseSupply,13,Konbu,64.00
+721,WarehouseSupply,14,Tofu,88.75
+722,WarehouseSupply,15,Genen Shouyu,97.75
+723,WarehouseSupply,16,Pavlova,75.25
+724,WarehouseSupply,18,Carnarvon Tigers,104.50
+725,WarehouseSupply,19,Teatime Chocolate Biscuits,66.25
+726,WarehouseSupply,20,Sir Rodney's Marmalade,100.00
+727,WarehouseSupply,21,Sir Rodney's Scones,16.75
+728,WarehouseSupply,22,Gustaf's Knäckebröd,244.00
+729,WarehouseSupply,23,Tunnbröd,147.25
+730,WarehouseSupply,24,Guaraná Fantástica,55.00
+731,WarehouseSupply,25,NuNuCa Nuß-Nougat-Creme,181.00
+732,WarehouseSupply,26,Gumbär Gummibärchen,43.75
+733,WarehouseSupply,27,Schoggi Schokolade,120.25
+734,WarehouseSupply,28,Rössle Sauerkraut,68.50
+735,WarehouseSupply,30,Nord-Ost Matjeshering,32.50
+736,WarehouseSupply,32,Mascarpone Fabioli,30.25
+737,WarehouseSupply,33,Geitost,262.00
+738,WarehouseSupply,34,Sasquatch Ale,259.75
+739,WarehouseSupply,35,Steeleye Stout,55.00
+740,WarehouseSupply,36,Inlagd Sill,262.00
+741,WarehouseSupply,37,Gravad lax,34.75
+742,WarehouseSupply,38,Côte de Blaye,48.25
+743,WarehouseSupply,39,Chartreuse verte,165.25
+744,WarehouseSupply,40,Boston Crab Meat,286.75
+745,WarehouseSupply,41,Jack's New England Clam Chowder,201.25
+746,WarehouseSupply,42,Singaporean Hokkien Fried Mee,68.50
+747,WarehouseSupply,43,Ipoh Coffee,48.25
+748,WarehouseSupply,44,Gula Malacca,70.75
+749,WarehouseSupply,45,Rogede sild,21.25
+750,WarehouseSupply,46,Spegesild,223.75
+751,WarehouseSupply,47,Zaanse koeken,91.00
+752,WarehouseSupply,48,Chocolade,43.75
+753,WarehouseSupply,49,Maxilaku,32.50
+754,WarehouseSupply,50,Valkoinen suklaa,156.25
+755,WarehouseSupply,51,Manjimup Dried Apples,55.00
+756,WarehouseSupply,52,Filo Mix,95.50
+757,WarehouseSupply,54,Tourtière,57.25
+758,WarehouseSupply,55,Pâté chinois,268.75
+759,WarehouseSupply,56,Gnocchi di nonna Alice,57.25
+760,WarehouseSupply,57,Ravioli Angelo,91.00
+761,WarehouseSupply,58,Escargots de Bourgogne,149.50
+762,WarehouseSupply,59,Raclette Courdavault,187.75
+763,WarehouseSupply,60,Camembert Pierrot,52.75
+764,WarehouseSupply,61,Sirop d'érable,264.25
+765,WarehouseSupply,62,Tarte au sucre,48.25
+766,WarehouseSupply,63,Vegie-spread,64.00
+767,WarehouseSupply,64,Wimmers gute Semmelknödel,59.50
+768,WarehouseSupply,65,Louisiana Fiery Hot Pepper Sauce,181.00
+769,WarehouseSupply,66,Louisiana Hot Spiced Okra,19.00
+770,WarehouseSupply,67,Laughing Lumberjack Lager,127.00
+771,WarehouseSupply,68,Scottish Longbreads,23.50
+772,WarehouseSupply,69,Gudbrandsdalsost,68.50
+773,WarehouseSupply,70,Outback Lager,43.75
+774,WarehouseSupply,71,Flotemysost,68.50
+775,WarehouseSupply,72,Mozzarella di Giovanni,41.50
+776,WarehouseSupply,73,Röd Kaviar,237.25
+777,WarehouseSupply,74,Longlife Tofu,19.00
+778,WarehouseSupply,75,Rhönbräu Klosterbier,291.25
+779,WarehouseSupply,76,Lakkalikööri,138.25
+780,WarehouseSupply,77,Original Frankfurter grüne Soße,82.00

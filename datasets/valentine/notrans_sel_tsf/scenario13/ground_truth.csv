@@ -1,0 +1,5 @@
+source,target,row_links
+##TempPremiumBuffer,Final_VIPCatalog,1
+Products,vw_PremiumProducts,7
+Table_Premium_Confections,##TempPremiumBuffer,1
+vw_PremiumProducts,Table_Premium_Confections,1
