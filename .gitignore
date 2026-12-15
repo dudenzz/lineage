@@ -32,3 +32,4 @@ src/benchmark_tool/__pycache__/database.cpython-312.pyc
 src/benchmark_tool/__pycache__/helpers.cpython-312.pyc
 src/benchmark_tool/__pycache__/knowledge_graph.cpython-312.pyc
 src/benchmark_tool/__pycache__/queries.cpython-312.pyc
+linux_gpu_venv/*
